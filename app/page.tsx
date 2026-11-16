@@ -7,7 +7,6 @@ import {
   Instagram, Layers3, Mail, Menu, Play, ShoppingBag, Video, X,
   Plus, Trash2, ExternalLink, Check, FolderKanban, ShieldCheck
 } from "lucide-react";
-import Scene3D from "@/components/Scene3D";
 import ProjectModal from "@/components/ProjectModal";
 import AddProjectModal from "@/components/AddProjectModal";
 import AddProductModal from "@/components/AddProductModal";
@@ -139,18 +138,42 @@ export default function Home() {
           <div className="eyebrow">
             <span className="eyebrow-dot" /> PORTOFOLIO PRIBADI <span className="eyebrow-cross">×</span> 个人作品集 <span className="eyebrow-cross">×</span> FERNOVA
           </div>
-          <h1>
-            Halo, Saya<br />
-            <span className="orange">Ferdinand</span><br />
-            Leandro<span className="orange">.</span>
-            <span className="hero-chinese-name">费迪南 · 莱安德罗</span>
-          </h1>
 
-          <div className="name-bilingual-badge">
+          <motion.h1
+            initial={{ opacity: 0, y: 22 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+          >
+            Halo, Saya<br />
+            <span className="animated-gradient-name">
+              {"Ferdinand".split("").map((char, index) => (
+                <span key={index} className="letter-span">
+                  {char}
+                </span>
+              ))}
+            </span>
+            <br />
+            <span>
+              {"Leandro".split("").map((char, index) => (
+                <span key={index} className="letter-span">
+                  {char}
+                </span>
+              ))}
+            </span>
+            <span className="orange-dot">.</span>
+            <span className="hero-chinese-name">费迪南 · 莱安德罗</span>
+          </motion.h1>
+
+          <motion.div
+            className="name-bilingual-badge"
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ delay: 0.25, duration: 0.4 }}
+          >
             <span>🇮🇩 Ferdinand Leandro</span>
             <span className="dot">•</span>
             <span>🇨🇳 费迪南 · 莱安德罗</span>
-          </div>
+          </motion.div>
 
           <p className="hero-lead">
             Kreator Multimedia, Pengembang Web, dan Produser Acara yang membangun pengalaman digital bermakna melalui perpaduan teknologi dan seni visual.
@@ -181,9 +204,35 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="hero-visual" aria-label="Decorative interactive 3D sculpture">
+        <div className="hero-visual" aria-label="Ferdinand Leandro portrait showcase">
           <div className="visual-glow" />
-          <Scene3D />
+          <motion.div
+            className="hero-portrait-card"
+            initial={{ opacity: 0, scale: 0.92, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <img
+              src="/images/avatar/ferdinand.jpg"
+              alt="Ferdinand Leandro"
+              className="hero-portrait-img"
+              onError={(e) => {
+                (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
+              }}
+            />
+            <div className="hero-portrait-overlay" />
+            <div className="hero-card-status">
+              <span className="dot pulse-cyan" /> ONLINE // CREATOR
+            </div>
+            <div className="hero-card-badge-bottom">
+              <div>
+                <h4>Ferdinand Leandro</h4>
+                <p>FERNOVA STUDIO</p>
+              </div>
+              <span style={{ fontSize: "11px", color: "#aaa", fontFamily: "'Space Grotesk', monospace" }}>2026 // ID</span>
+            </div>
+          </motion.div>
+
           <div className="floating-label label-top">
             <Code2 size={17} />
             <span>Digital Development</span>
@@ -192,7 +241,7 @@ export default function Home() {
             <Video size={17} />
             <span>Creative Production</span>
           </div>
-          <div className="visual-index">FIG. 01 <span>—</span> DIGITAL FORM</div>
+          <div className="visual-index">FIG. 01 <span>—</span> FERNOVA ID</div>
         </div>
 
         <div className="hero-bottom-note">
