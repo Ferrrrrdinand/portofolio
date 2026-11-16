@@ -78,32 +78,90 @@ h1,h2 { font-family:'Space Grotesk',sans-serif; letter-spacing:-2.8px; }
   height: 470px;
   border-radius: 22px;
   overflow: hidden;
-  background: #111116;
+  background: #0d0d12;
   border: 1px solid rgba(255, 113, 56, 0.3);
   box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 40px rgba(255, 113, 56, 0.14);
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
   z-index: 2;
+  cursor: pointer;
 }
 .hero-portrait-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(255, 113, 56, 0.65);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8), 0 0 50px rgba(255, 113, 56, 0.22);
+  transform: translateY(-8px);
+  border-color: rgba(255, 113, 56, 0.75);
+  box-shadow: 0 30px 75px rgba(0, 0, 0, 0.85), 0 0 50px rgba(255, 113, 56, 0.3), 0 0 30px rgba(0, 240, 255, 0.2);
 }
 .hero-portrait-img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 25%;
-  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1), filter 0.5s ease;
+  will-change: opacity, transform;
 }
-.hero-portrait-card:hover .hero-portrait-img {
-  transform: scale(1.04);
+.hero-portrait-img.primary {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 1;
+}
+.hero-portrait-card:hover .hero-portrait-img.primary {
+  opacity: 0;
+  transform: scale(0.96);
+}
+.hero-portrait-img.secondary {
+  opacity: 0;
+  transform: scale(1.08);
+  z-index: 1;
+}
+.hero-portrait-card:hover .hero-portrait-img.secondary {
+  opacity: 1;
+  transform: scale(1);
+}
+.hero-portrait-blend {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 113, 56, 0.42) 0%,
+    rgba(255, 60, 0, 0.18) 35%,
+    rgba(139, 92, 246, 0.28) 65%,
+    rgba(0, 240, 255, 0.35) 100%
+  );
+  mix-blend-mode: overlay;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 0.6s ease, background 0.6s ease;
+}
+.hero-portrait-card:hover .hero-portrait-blend {
+  opacity: 0.9;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 113, 56, 0.35) 0%,
+    rgba(0, 240, 255, 0.4) 50%,
+    rgba(16, 185, 129, 0.28) 100%
+  );
+}
+.hero-portrait-color-tone {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 75% 25%, rgba(255, 113, 56, 0.4), transparent 55%),
+              radial-gradient(circle at 25% 75%, rgba(0, 240, 255, 0.3), transparent 60%);
+  mix-blend-mode: color-dodge;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.65;
+  transition: opacity 0.5s ease;
+}
+.hero-portrait-card:hover .hero-portrait-color-tone {
+  opacity: 0.85;
 }
 .hero-portrait-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, transparent 40%, rgba(9, 9, 12, 0.88) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.12) 0%, transparent 40%, rgba(9, 9, 12, 0.88) 100%);
   pointer-events: none;
+  z-index: 2;
 }
 .hero-card-status {
   position: absolute;
@@ -122,6 +180,35 @@ h1,h2 { font-family:'Space Grotesk',sans-serif; letter-spacing:-2.8px; }
   font-weight: 700;
   letter-spacing: 1px;
   color: #34d399;
+}
+.hero-card-status .status-label.hover-text {
+  display: none;
+}
+.hero-portrait-card:hover .hero-card-status .status-label.default {
+  display: none;
+}
+.hero-portrait-card:hover .hero-card-status .status-label.hover-text {
+  display: inline;
+  color: #ff9d75;
+}
+.hero-card-hint {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 3;
+  background: rgba(12, 12, 16, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: #888;
+  transition: all 0.3s ease;
+}
+.hero-portrait-card:hover .hero-card-hint {
+  color: #ff8b54;
+  border-color: rgba(255, 113, 56, 0.4);
 }
 .hero-card-badge-bottom {
   position: absolute;

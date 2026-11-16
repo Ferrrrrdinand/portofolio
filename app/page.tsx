@@ -212,18 +212,43 @@ export default function Home() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
+            {/* Primary Portrait Image (Default) */}
             <img
               src="/images/avatar/ferdinand.jpg"
               alt="Ferdinand Leandro"
-              className="hero-portrait-img"
+              className="hero-portrait-img primary"
               onError={(e) => {
                 (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
               }}
             />
+
+            {/* Secondary Portrait Image (Revealed on Hover) */}
+            <img
+              src="/images/avatar/ferdinand-hover.jpg"
+              alt="Ferdinand Leandro in Action"
+              className="hero-portrait-img secondary"
+              onError={(e) => {
+                (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
+              }}
+            />
+
+            {/* Cybernetic Multi-Color Blend Overlays */}
+            <div className="hero-portrait-blend" />
+            <div className="hero-portrait-color-tone" />
             <div className="hero-portrait-overlay" />
+
+            {/* Interactive Status Indicator */}
             <div className="hero-card-status">
-              <span className="dot pulse-cyan" /> ONLINE // CREATOR
+              <span className="dot pulse-cyan" />
+              <span className="status-label default">ONLINE // CREATOR</span>
+              <span className="status-label hover-text">⚡ IN ACTION // OWNER</span>
             </div>
+
+            {/* Hover Hint */}
+            <div className="hero-card-hint">
+              <span>HOVER TO REVEAL</span>
+            </div>
+
             <div className="hero-card-badge-bottom">
               <div>
                 <h4>Ferdinand Leandro</h4>
