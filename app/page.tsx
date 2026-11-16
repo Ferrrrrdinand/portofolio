@@ -227,7 +227,7 @@ export default function Home() {
             <div className="hero-card-badge-bottom">
               <div>
                 <h4>Ferdinand Leandro</h4>
-                <p>FERNOVA STUDIO</p>
+                <p>OWNER &amp; FOUNDER OF FERNOVA</p>
               </div>
               <span style={{ fontSize: "11px", color: "#aaa", fontFamily: "'Space Grotesk', monospace" }}>2026 // ID</span>
             </div>
@@ -313,8 +313,8 @@ export default function Home() {
                 <strong>Fullstack & 3D</strong>
               </div>
               <div className="dossier-stat-item">
-                <span>Studio Kreatif</span>
-                <strong>FERNOVA.</strong>
+                <span>Peran &amp; Studio</span>
+                <strong>Owner of FERNOVA</strong>
               </div>
               <div className="dossier-stat-item">
                 <span>Lokasi Operasional</span>
