@@ -530,7 +530,16 @@ export default function WebsiteBuilderModal({
     const borderColor = curTheme.border;
     const accent = data.accentColor || "#3B82F6";
 
-    return `<!DOCTYPE html>
+    return `<!--
+================================================================================
+FERNOVA DIGITAL ECOSYSTEM — LICENSED PERSONAL WEBSITE
+Crafted with FERNOVA Instant Web Studio by Ferdinand Leandro
+Licensed for: ${data.name} (${data.title})
+Official Studio & Deployment Support: https://wa.me/6281234567890
+© 2026 FERNOVA. "Satu Nama, Banyak Kemungkinan." All rights reserved.
+================================================================================
+-->
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
@@ -2086,7 +2095,7 @@ export default function WebsiteBuilderModal({
           <div className="flex items-center gap-2 text-slate-400 text-xs">
             <ShieldCheck size={16} className="text-emerald-400" />
             <span className="hidden sm:inline">
-              100% Mandiri &amp; Bebas Diunduh — Tanpa Biaya Tersembunyi
+              Lisensi Komersial FERNOVA Studio — Siap Deploy &amp; Kustomisasi Resmi
             </span>
           </div>
 

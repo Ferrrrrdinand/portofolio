@@ -141,6 +141,90 @@ const brandPalette = [
   { name: "Charcoal", hex: "#1F2937", desc: "Kekuatan • Elegan • Serius", bg: "#1F2937" }
 ];
 
+// Data Mockup Interaktif untuk Gambaran Website Real-time
+const previewPresets: Record<string, {
+  title: string;
+  bio: string;
+  tagline: string;
+  skills: string[];
+  projects: { title: string; desc: string; tag: string }[];
+  avatar: string;
+  accent: string;
+}> = {
+  developer: {
+    title: "Fullstack Web & Mobile Developer",
+    bio: "Membangun solusi digital modern berkinerja tinggi dengan arsitektur web terkini, clean code, dan pengalaman interaktif berdaya jangkau luas.",
+    tagline: "VERIFIED // FULLSTACK DEVELOPER",
+    skills: ["React & Next.js", "TypeScript", "Node.js", "Cloud Architecture", "Tailwind CSS"],
+    projects: [
+      { title: "SaaS Analytics Dashboard", desc: "Visualisasi metrik real-time & grafik transaksi.", tag: "Next.js • SaaS" },
+      { title: "E-Commerce Digital Store", desc: "Checkout payment gateway instan & auto-invoice.", tag: "Fullstack • Stripe" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    accent: "#3B82F6"
+  },
+  designer: {
+    title: "Senior UI/UX & Brand Director",
+    bio: "Merancang antarmuka visual bernilai estetika tinggi, sistem desain modular, dan pengalaman digital berpusat pada kenyamanan pengguna.",
+    tagline: "AWWWARDS STYLE // UI/UX DESIGNER",
+    skills: ["Figma Systems", "Design Systems", "3D Blender", "Interactive Prototyping", "Branding"],
+    projects: [
+      { title: "Luxe Mobile Banking UI", desc: "Redesain menyeluruh aplikasi perbankan digital.", tag: "Figma • Mobile UI" },
+      { title: "Brand Identity Guideline", desc: "Panduan identitas visual komprehensif startup.", tag: "Branding • 3D" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
+    accent: "#EC4899"
+  },
+  creator: {
+    title: "Multimedia Producer & Content Creator",
+    bio: "Memproduksi video sinematik berkualitas tinggi, motion graphics dinamis, dan narasi visual kreatif yang memikat audiens digital.",
+    tagline: "CREATIVE // MULTIMEDIA PRODUCER",
+    skills: ["DaVinci Resolve", "Premiere Pro", "Cinematography", "Color Grading", "Sound Design"],
+    projects: [
+      { title: "Festival Musik Aftermovie 4K", desc: "Dokumentasi konser dengan grading sinematik.", tag: "Cinematic • 4K" },
+      { title: "Commercial Brand Campaign", desc: "Iklan komersial 60 detik dengan visual CGI.", tag: "Commercial • Motion" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80",
+    accent: "#F59E0B"
+  },
+  business: {
+    title: "Founder & Digital Business Strategist",
+    bio: "Membimbing akselerasi bisnis modern, optimalisasi operasional, dan pertumbuhan pasar digital melalui integrasi teknologi tepat sasaran.",
+    tagline: "EXECUTIVE // BUSINESS LEADER",
+    skills: ["Business Growth", "E-Commerce Strategy", "Financial Modeling", "Market Expansion", "Operations"],
+    projects: [
+      { title: "Ekspansi Retail Omnichannel", desc: "Meningkatkan omzet bisnis 280% pasca transformasi.", tag: "Strategy • Growth" },
+      { title: "Distribusi FMCG Terpadu", desc: "Modernisasi rantai pasok dengan sistem digital.", tag: "Operations • Supply" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    accent: "#10B981"
+  },
+  photographer: {
+    title: "Commercial & Fashion Photographer",
+    bio: "Menangkap momen esensial dan narasi visual mendalam melalui komposisi pencahayaan berstandar majalah editorial internasional.",
+    tagline: "EDITORIAL // COMMERCIAL PHOTO",
+    skills: ["Fashion Editorial", "Studio Lighting", "Commercial Portrait", "High-End Retouch", "Art Direction"],
+    projects: [
+      { title: "Editorial Lookbook Haute Couture", desc: "Sesi pemotretan busana untuk publikasi global.", tag: "Fashion • Editorial" },
+      { title: "Arsitektur Residensial Tropis", desc: "Fotografi interior dan arsitektur hunian di Bali.", tag: "Architecture • Interior" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+    accent: "#8B5CF6"
+  },
+  consultant: {
+    title: "Corporate Advisor & Management Consultant",
+    bio: "Memberikan panduan strategis bagi perusahaan korporat, efisiensi operasional, dan transformasi model bisnis berdaya saing tinggi.",
+    tagline: "ADVISORY // MANAGEMENT CONSULTANT",
+    skills: ["Strategic Advisory", "Corporate Governance", "Change Management", "M&A Advisory", "Risk Analysis"],
+    projects: [
+      { title: "Restrukturisasi Korporat BUMN", desc: "Efisiensi alur kerja & mitigasi risiko komersial.", tag: "Advisory • Enterprise" },
+      { title: "Framework ESG & Sustainability", desc: "Penerapan tata kelola ramah lingkungan.", tag: "Governance • ESG" }
+    ],
+    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    accent: "#0EA5E9"
+  }
+};
+
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [portfolioItems, setPortfolioItems] = useState<PortfolioItem[]>(initialPortfolioData as PortfolioItem[]);
@@ -600,83 +684,31 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* Flagship Feature: FERNOVA 1-Click Personal Website Generator */}
+      {/* Flagship Feature: FERNOVA 1-Click Personal Website Generator with Live Browser Mockup */}
       <section className="web-builder-section" id="web-builder">
         <div className="section-shell web-builder-grid">
-          {/* Left Column: Value Proposition & Information */}
-          <div>
+          {/* Left Column: Quick Interactive Controls & Form */}
+          <div className="quick-generator-sidebar">
             <div className="eyebrow" style={{ borderColor: "rgba(59, 130, 246, 0.4)", background: "rgba(59, 130, 246, 0.08)", color: "#93c5fd" }}>
               <span className="eyebrow-dot" style={{ background: "#3b82f6", boxShadow: "0 0 12px #3b82f6" }} />
               LAYANAN UTAMA FERNOVA <span className="eyebrow-cross">×</span> 1-CLICK WEB STUDIO
             </div>
 
-            <h2 style={{ fontSize: "clamp(34px, 4.2vw, 54px)", fontWeight: 800, lineHeight: 1.05, margin: "20px 0 16px", color: "#fff", letterSpacing: "-1.5px" }}>
+            <h2 style={{ fontSize: "clamp(30px, 3.8vw, 48px)", fontWeight: 800, lineHeight: 1.1, margin: "18px 0 14px", color: "#fff", letterSpacing: "-1.2px" }}>
               Buat Website Pribadi Anda <br />
               <span className="gradient-highlight" style={{ background: "linear-gradient(110deg, #3b82f6 0%, #60a5fa 35%, #ff8a3d 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
                 Hanya Dalam 1 Klik.
               </span>
             </h2>
 
-            <p style={{ color: "#94a3b8", fontSize: "14px", lineHeight: 1.8, maxWidth: "520px", margin: "0 0 24px" }}>
-              Layanan unggulan FERNOVA menghadirkan studio web cerdas. Cukup pilih kategori profesi Anda, masukkan nama, dan dapatkan website pribadi profesional berdesain responsif yang siap dikustomisasi dan dipesan secara resmi melalui ekosistem FERNOVA.
+            <p style={{ color: "#94a3b8", fontSize: "13.5px", lineHeight: 1.75, maxWidth: "500px", margin: "0 0 20px" }}>
+              Ketik nama dan pilih profesi Anda di bawah — gambaran website di samping akan langsung ter-generate secara real-time. Siap dikustomisasi penuh dan dideploy bersama FERNOVA.
             </p>
-
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "30px" }}>
-              <span className="builder-feature-pill">
-                <Check size={14} /> 100% Bebas Kustomisasi
-              </span>
-              <span className="builder-feature-pill">
-                <Check size={14} /> Pratinjau Real-Time (HP &amp; Laptop)
-              </span>
-              <span className="builder-feature-pill">
-                <Check size={14} /> Unduh File HTML Mandiri
-              </span>
-              <span className="builder-feature-pill">
-                <Check size={14} /> Siap Deploy / Custom Domain
-              </span>
-            </div>
-
-            <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
-              <button
-                type="button"
-                onClick={() => setIsBuilderOpen(true)}
-                className="button"
-                style={{
-                  background: "linear-gradient(135deg, #FF8A3D 0%, #FF6A1A 100%)",
-                  boxShadow: "0 8px 28px rgba(255, 138, 61, 0.35)",
-                  borderColor: "rgba(255, 138, 61, 0.8)",
-                  color: "#0b1f44",
-                  fontWeight: 800
-                }}
-              >
-                <Sparkles size={16} /> Buka Studio Builder Lengkap <ArrowRight size={16} />
-              </button>
-              <a href="#services" className="button button-outline" style={{ fontSize: "12px" }}>
-                Pelajari 9 Layanan Web
-              </a>
-            </div>
-          </div>
-
-          {/* Right Column: Quick Interactive 1-Click Generator Box */}
-          <div className="quick-generator-card">
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "20px" }}>
-              <div>
-                <span style={{ fontSize: "9.5px", color: "#60A5FA", fontWeight: 700, letterSpacing: "1.5px", textTransform: "uppercase" }}>
-                  INTERACTIVE QUICK WIDGET
-                </span>
-                <h3 style={{ margin: "4px 0 0", fontSize: "18px", color: "#fff", fontWeight: 700, fontFamily: "'Space Grotesk', sans-serif" }}>
-                  Generate Website Instan
-                </h3>
-              </div>
-              <span style={{ padding: "4px 10px", borderRadius: "20px", background: "rgba(255, 138, 61, 0.15)", border: "1px solid rgba(255, 138, 61, 0.35)", color: "#FFA05C", fontSize: "10px", fontWeight: 700 }}>
-                PREMIUM // 1-KLIK GENERATOR
-              </span>
-            </div>
 
             {/* Step 1: Pick Category */}
             <div style={{ marginBottom: "16px" }}>
-              <label style={{ display: "block", fontSize: "11px", color: "#94a3b8", marginBottom: "8px", fontWeight: 600 }}>
-                1. Pilih Kategori Profesi Anda:
+              <label style={{ display: "block", fontSize: "11px", color: "#e2e8f0", marginBottom: "8px", fontWeight: 700 }}>
+                1. Pilih Kategori Profesi:
               </label>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "8px" }}>
                 {[
@@ -685,26 +717,27 @@ export default function Home() {
                   { id: "creator", label: "🎥 Creator", sub: "Video & Media" },
                   { id: "business", label: "💼 Bisnis", sub: "Toko & Scale" },
                   { id: "photographer", label: "📷 Fotografer", sub: "Studio & Mode" },
-                  { id: "consultant", label: "📊 Konsultan", sub: "Coach & BUMN" }
+                  { id: "consultant", label: "📊 Konsultan", sub: "Coach & Advisory" }
                 ].map((item) => (
                   <button
                     key={item.id}
                     type="button"
                     onClick={() => setQuickBuilderCategory(item.id)}
                     style={{
-                      padding: "10px 12px",
+                      padding: "9px 10px",
                       borderRadius: "10px",
                       textAlign: "left",
                       cursor: "pointer",
                       border: quickBuilderCategory === item.id ? "1px solid #3b82f6" : "1px solid rgba(255, 255, 255, 0.08)",
-                      background: quickBuilderCategory === item.id ? "rgba(59, 130, 246, 0.18)" : "rgba(255, 255, 255, 0.02)",
+                      background: quickBuilderCategory === item.id ? "rgba(59, 130, 246, 0.22)" : "rgba(255, 255, 255, 0.025)",
+                      boxShadow: quickBuilderCategory === item.id ? "0 0 15px rgba(59, 130, 246, 0.25)" : "none",
                       transition: "all 0.2s ease"
                     }}
                   >
-                    <div style={{ fontSize: "12px", fontWeight: 700, color: quickBuilderCategory === item.id ? "#fff" : "#cbd5e1" }}>
+                    <div style={{ fontSize: "11.5px", fontWeight: 700, color: quickBuilderCategory === item.id ? "#fff" : "#cbd5e1" }}>
                       {item.label}
                     </div>
-                    <div style={{ fontSize: "9.5px", color: "#64748b" }}>{item.sub}</div>
+                    <div style={{ fontSize: "9px", color: "#64748b" }}>{item.sub}</div>
                   </button>
                 ))}
               </div>
@@ -712,20 +745,20 @@ export default function Home() {
 
             {/* Step 2: Name Input */}
             <div style={{ marginBottom: "20px" }}>
-              <label style={{ display: "block", fontSize: "11px", color: "#94a3b8", marginBottom: "8px", fontWeight: 600 }}>
+              <label style={{ display: "block", fontSize: "11px", color: "#e2e8f0", marginBottom: "8px", fontWeight: 700 }}>
                 2. Masukkan Nama Lengkap Anda:
               </label>
               <input
                 type="text"
                 value={quickBuilderName}
                 onChange={(e) => setQuickBuilderName(e.target.value)}
-                placeholder="Contoh: Ferdinand Leandro / Nama Anda..."
+                placeholder="Ketik nama Anda (Contoh: Alex Pratama)..."
                 style={{
                   width: "100%",
                   padding: "12px 14px",
                   borderRadius: "10px",
                   background: "#060b17",
-                  border: "1px solid rgba(59, 130, 246, 0.3)",
+                  border: "1px solid rgba(59, 130, 246, 0.35)",
                   color: "#ffffff",
                   fontSize: "13px",
                   outline: "none"
@@ -733,36 +766,186 @@ export default function Home() {
               />
             </div>
 
-            {/* Step 3: Big 1-Click Launch Button */}
-            <button
-              type="button"
-              onClick={() => setIsBuilderOpen(true)}
-              style={{
-                width: "100%",
-                padding: "15px",
-                borderRadius: "12px",
-                background: "linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)",
-                border: "1px solid rgba(59, 130, 246, 0.8)",
-                color: "#ffffff",
-                fontSize: "13px",
-                fontWeight: 800,
-                cursor: "pointer",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: "9px",
-                boxShadow: "0 10px 30px rgba(59, 130, 246, 0.35)",
-                transition: "transform 0.2s, box-shadow 0.2s"
-              }}
-            >
-              <Sparkles size={17} /> ⚡ Generate Website Saya Sekarang (1-Click)
-            </button>
+            {/* Step 3: Action Buttons */}
+            <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
+              <button
+                type="button"
+                onClick={() => setIsBuilderOpen(true)}
+                className="button button-primary-glow"
+                style={{
+                  width: "100%",
+                  padding: "14px",
+                  borderRadius: "12px",
+                  fontSize: "13px",
+                  fontWeight: 800,
+                  justifyContent: "center",
+                  gap: "9px"
+                }}
+              >
+                <Sparkles size={17} /> Buka Studio Builder Lengkap (1-Klik) <ArrowRight size={16} />
+              </button>
 
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "14px", fontSize: "10px", color: "#64748b" }}>
-              <span>✓ Langsung Jadi &bull; Bebas Kustomisasi</span>
-              <span>✓ Powered by FERNOVA Web Studio</span>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "10.5px", color: "#64748b", padding: "0 4px" }}>
+                <span>✓ Pratinjau Real-Time di Sebelah Kanan</span>
+                <span>✓ 100% Siap Dikustomisasi</span>
+              </div>
             </div>
           </div>
+
+          {/* Right Column: Realistic Live Browser Mockup Frame */}
+          {(() => {
+            const defaultNames: Record<string, string> = {
+              developer: "Alex Pratama",
+              designer: "Clara Jessica",
+              creator: "Rian Danuarta",
+              business: "Hendrik Wijaya",
+              photographer: "David Kurniawan",
+              consultant: "Dr. Nadia Rahma"
+            };
+            const displayName = quickBuilderName.trim() || defaultNames[quickBuilderCategory] || "Alex Pratama";
+            const urlSlug = displayName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "alex-pratama";
+            const curMockup = previewPresets[quickBuilderCategory] || previewPresets.developer;
+
+            return (
+              <div className="live-mockup-frame">
+                {/* Mac Chrome Top Bar */}
+                <div className="mockup-chrome-bar">
+                  <div className="mockup-traffic-dots">
+                    <span className="dot dot-red" />
+                    <span className="dot dot-yellow" />
+                    <span className="dot dot-green" />
+                  </div>
+                  <div className="mockup-url-pill">
+                    <span className="lock-icon">🔒</span>
+                    <span className="url-text">https://{urlSlug}.fernova.site</span>
+                  </div>
+                  <div className="mockup-status-live">
+                    <span className="pulse-dot" />
+                    <span>LIVE PREVIEW</span>
+                  </div>
+                </div>
+
+                {/* Browser Viewport with Realistic Rendered Website */}
+                <div className="mockup-viewport">
+                  {/* Mini Web Header */}
+                  <div className="mockup-site-header">
+                    <div className="site-brand">
+                      <div className="brand-avatar-badge" style={{ background: curMockup.accent }}>
+                        {displayName[0] || "F"}
+                      </div>
+                      <span className="brand-title">{displayName}</span>
+                    </div>
+                    <div className="site-links">
+                      <span>Proyek</span>
+                      <span>Keahlian</span>
+                      <span>Tentang</span>
+                      <span className="contact-pill" style={{ borderColor: `${curMockup.accent}60`, color: curMockup.accent }}>
+                        Kontak
+                      </span>
+                    </div>
+                  </div>
+
+                  {/* Hero Showcase Area */}
+                  <div className="mockup-hero-area">
+                    <div className="hero-left">
+                      <div className="mockup-verified-tag" style={{ borderColor: `${curMockup.accent}40`, color: curMockup.accent, background: `${curMockup.accent}12` }}>
+                        <span className="tag-spark">✦</span> {curMockup.tagline}
+                      </div>
+
+                      <h1 className="mockup-hero-headline">
+                        Halo, Saya <span style={{ color: curMockup.accent }}>{displayName}</span>
+                      </h1>
+
+                      <div className="mockup-hero-sub">
+                        {curMockup.title}
+                      </div>
+
+                      <p className="mockup-hero-bio">
+                        {curMockup.bio}
+                      </p>
+
+                      <div className="mockup-hero-btns">
+                        <button
+                          type="button"
+                          className="mockup-btn-primary"
+                          style={{ background: curMockup.accent }}
+                          onClick={() => setIsBuilderOpen(true)}
+                        >
+                          Hubungi via WhatsApp →
+                        </button>
+                        <button
+                          type="button"
+                          className="mockup-btn-secondary"
+                          onClick={() => setIsBuilderOpen(true)}
+                        >
+                          Kirim Email
+                        </button>
+                      </div>
+                    </div>
+
+                    <div className="hero-right-avatar">
+                      <div className="avatar-ring" style={{ borderColor: curMockup.accent, boxShadow: `0 0 25px ${curMockup.accent}40` }}>
+                        <img
+                          src={curMockup.avatar}
+                          alt={displayName}
+                          className="avatar-photo"
+                        />
+                        <span className="online-beacon" />
+                      </div>
+                    </div>
+                  </div>
+
+                  {/* Skills Pills Section */}
+                  <div className="mockup-skills-section">
+                    <div className="section-label" style={{ color: curMockup.accent }}>
+                      KEAHLIAN &amp; LAYANAN UTAMA
+                    </div>
+                    <div className="skills-pill-wrap">
+                      {curMockup.skills.map((skill) => (
+                        <span key={skill} className="skill-pill">
+                          {skill}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Bento Featured Projects */}
+                  <div className="mockup-projects-section">
+                    <div className="section-label" style={{ color: curMockup.accent }}>
+                      PROYEK PILIHAN
+                    </div>
+                    <div className="bento-grid">
+                      {curMockup.projects.map((proj, idx) => (
+                        <div key={idx} className="bento-card">
+                          <div className="bento-card-top">
+                            <span className="bento-card-tag">{proj.tag}</span>
+                            <span className="bento-card-arrow">↗</span>
+                          </div>
+                          <h4 className="bento-card-title">{proj.title}</h4>
+                          <p className="bento-card-desc">{proj.desc}</p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  {/* Bottom Interactive Bar inside Mockup */}
+                  <div className="mockup-bottom-cta-strip">
+                    <div className="cta-strip-text">
+                      <span className="star-icon">✦</span>
+                      <span>Suka dengan gambaran website ini? Buka studio untuk kustomisasi font, tema, dan proyek Anda!</span>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setIsBuilderOpen(true)}
+                      className="cta-strip-btn"
+                    >
+                      Kustomisasi di Studio →
+                    </button>
+                  </div>
+                </div>
+              </div>
+            );
+          })()}
         </div>
       </section>
 
