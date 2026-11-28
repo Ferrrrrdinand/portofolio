@@ -255,7 +255,7 @@ export default function Home() {
     ["Web Studio", "#web-builder"],
     ["Templates", "#templates"],
     ["Portfolio", "#portfolio"],
-    ["Ekosistem", "#fernova"],
+    ["Ecosystem", "#fernova"],
     ["Store", "#store"],
     ["Contact", "#contact"]
   ];
@@ -418,40 +418,75 @@ export default function Home() {
         }}
       />
 
-      {/* Header */}
-      <header className="site-header">
-        <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
-          <FernovaLogo variant="horizontal" size={38} glow={false} />
-        </a>
-
-        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
-          {menuOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
-
-        <nav className={menuOpen ? "nav-links open" : "nav-links"}>
-          {nav.map(([label, href]) => (
-            <a key={label} href={href} onClick={() => setMenuOpen(false)}>
-              {label}
-            </a>
-          ))}
-        </nav>
-
-        <div className="header-actions">
-          <button
-            type="button"
-            onClick={() => setIsBuilderOpen(true)}
-            className="header-btn-studio"
-            title="Buka Studio Web 1-Klik"
-          >
-            <Sparkles size={13} className="text-[#3b82f6]" />
-            <span>Studio 1-Klik</span>
-          </button>
-          <a className="header-btn-primary" href="#contact">
-            <span>Konsultasi</span>
-            <ArrowRight size={13} />
+      {/* Floating Metropolis Glass Island Header */}
+      <div className="site-header-wrapper">
+        <header className="site-header">
+          <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
+            <FernovaLogo variant="horizontal" size={38} glow={false} />
           </a>
+
+          <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
+            {menuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+
+          <nav className={menuOpen ? "nav-links open" : "nav-links"}>
+            {nav.map(([label, href]) => (
+              <a key={label} href={href} onClick={() => setMenuOpen(false)}>
+                {label}
+              </a>
+            ))}
+          </nav>
+
+          <div className="header-actions">
+            <button
+              type="button"
+              onClick={() => setIsBuilderOpen(true)}
+              className="header-btn-studio"
+              title="Launch 1-Click Web Studio"
+            >
+              <Sparkles size={13} className="text-[#3b82f6]" />
+              <span>1-Click Studio</span>
+            </button>
+            <a className="header-btn-primary" href="#contact">
+              <span>Let&apos;s Talk</span>
+              <ArrowRight size={13} />
+            </a>
+          </div>
+        </header>
+
+        {/* Metropolis World Clocks & Studio Ticker */}
+        <div className="metropolis-studio-bar">
+          <div className="metropolis-hub-item">
+            <span className="hub-pulse" />
+            <span className="hub-label">FERNOVA METROPOLIS LAB</span>
+            <span className="hub-coord">JKT 06°12&apos;S 106°49&apos;E</span>
+          </div>
+
+          <div className="metropolis-clocks">
+            <span className="city-clock active">
+              <b className="city-code">JKT</b> 23:05
+            </span>
+            <span className="clock-sep">•</span>
+            <span className="city-clock">
+              <b className="city-code">TYO</b> 01:05
+            </span>
+            <span className="clock-sep">•</span>
+            <span className="city-clock">
+              <b className="city-code">LON</b> 16:05
+            </span>
+            <span className="clock-sep">•</span>
+            <span className="city-clock">
+              <b className="city-code">NYC</b> 11:05
+            </span>
+          </div>
+
+          <div className="metropolis-sys-badge">
+            <span className="sys-signal">● 144Hz ULTRA-FLUID</span>
+            <span className="text-white/20">|</span>
+            <span className="text-slate-400">ENGINE V2.6</span>
+          </div>
         </div>
-      </header>
+      </div>
 
       {/* Hero Section - Clean, High-End Editorial 2-Column Showcase */}
       <section className="hero-poster-section section-shell" id="home">
@@ -465,7 +500,7 @@ export default function Home() {
             <span>FERNOVA DIGITAL ECOSYSTEM • EST. 2025</span>
           </div>
           <div className="hero-pill-loc">
-            <span>JAKARTA, INDONESIA</span>
+            <span>JAKARTA // GLOBAL METROPOLIS LAB</span>
           </div>
         </div>
 
@@ -479,12 +514,12 @@ export default function Home() {
             </div>
 
             <h1 className="hero-headline">
-              Transform Ideas <br />
-              <span className="hero-headline-gradient">into Digital Empires.</span>
+              Your Ideas Today, <br />
+              <span className="hero-headline-gradient">A Brighter Tomorrow.</span>
             </h1>
 
             <p className="hero-lead-text">
-              Multimedia Producer, Fullstack Web Developer, and Show Director fusing next-generation web architectures and cinematic visual storytelling into the unified <strong>FERNOVA</strong> ecosystem.
+              Multimedia Creator, Web Architect &amp; Executive Producer fusing high-octane digital engineering with cinematic visual arts in the unified <strong>FERNOVA</strong> metropolis ecosystem.
             </p>
 
             <div className="hero-bilingual-pill">
@@ -494,7 +529,7 @@ export default function Home() {
               <span className="pill-hanzi">费迪南 · 莱安德罗</span>
             </div>
 
-            {/* Clean Hero Action Buttons */}
+            {/* Clean Hero Action Buttons (3 Urban City CTAs) */}
             <div className="hero-actions-group">
               <button
                 type="button"
@@ -502,31 +537,41 @@ export default function Home() {
                 className="hero-btn-primary"
               >
                 <Sparkles size={16} />
-                <span>1-Click Website Studio</span>
+                <span>1-Click Web Studio</span>
                 <ArrowRight size={15} />
               </button>
               <a className="hero-btn-secondary" href="#portfolio">
                 <Play size={13} fill="currentColor" />
                 <span>Explore Works</span>
               </a>
+              <a className="hero-btn-tertiary" href="#fernova">
+                <span className="btn-brand-f">F</span>
+                <span>FERNOVA Ecosystem</span>
+              </a>
             </div>
 
-            {/* Integrated Stats Row */}
+            {/* Integrated Stats Row - High-End City Bento Cards */}
             <div className="hero-stats-row">
               <div className="hero-stat-box">
+                <div className="stat-corner-cross" />
+                <span className="stat-code-tag">SYS // 01</span>
                 <span className="stat-big">{portfolioItems.length}+</span>
                 <span className="stat-title">Curated Projects</span>
                 <span className="stat-sub">Web, 3D &amp; Multimedia</span>
               </div>
               <div className="hero-stat-box">
+                <div className="stat-corner-cross" />
+                <span className="stat-code-tag">SYS // 02</span>
                 <span className="stat-big">{products.length}+</span>
                 <span className="stat-title">Digital Products</span>
                 <span className="stat-sub">Ready in Store</span>
               </div>
               <div className="hero-stat-box highlight">
+                <div className="stat-corner-cross" />
+                <span className="stat-code-tag">SYS // 03</span>
                 <span className="stat-big">09/9</span>
                 <span className="stat-title">Ecosystem Services</span>
-                <span className="stat-sub">Full FERNOVA Solutions</span>
+                <span className="stat-sub">Full FERNOVA Suite</span>
               </div>
             </div>
           </div>
