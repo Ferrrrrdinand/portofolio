@@ -196,6 +196,7 @@ export default function Home() {
         isOpen={isBuilderOpen}
         onClose={() => setIsBuilderOpen(false)}
         initialData={quickBuilderName.trim() ? { name: quickBuilderName.trim() } : undefined}
+        initialCategory={quickBuilderCategory}
       />
 
       {/* Project Detail Modal */}
@@ -571,12 +572,14 @@ export default function Home() {
               <label style={{ display: "block", fontSize: "11px", color: "#94a3b8", marginBottom: "8px", fontWeight: 600 }}>
                 1. Pilih Kategori Profesi Anda:
               </label>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "8px" }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "8px" }}>
                 {[
-                  { id: "developer", label: "💻 Developer", sub: "Web & Software" },
-                  { id: "designer", label: "🎨 UI/UX Designer", sub: "Creative & Brand" },
-                  { id: "creator", label: "🎥 Content Creator", sub: "Video & Media" },
-                  { id: "business", label: "💼 Bisnis / Owner", sub: "Konsultan & Toko" }
+                  { id: "developer", label: "💻 Developer", sub: "Web & Apps" },
+                  { id: "designer", label: "🎨 Designer", sub: "UI/UX & Brand" },
+                  { id: "creator", label: "🎥 Creator", sub: "Video & Media" },
+                  { id: "business", label: "💼 Bisnis", sub: "Toko & Scale" },
+                  { id: "photographer", label: "📷 Fotografer", sub: "Studio & Mode" },
+                  { id: "consultant", label: "📊 Konsultan", sub: "Coach & BUMN" }
                 ].map((item) => (
                   <button
                     key={item.id}
