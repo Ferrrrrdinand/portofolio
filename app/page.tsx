@@ -32,6 +32,11 @@ const TemplatePreviewModal = dynamic(() => import("@/components/TemplatePreviewM
   loading: () => null
 });
 
+const WebConsultantChatbot = dynamic(() => import("@/components/WebConsultantChatbot"), {
+  ssr: false,
+  loading: () => null
+});
+
 // Layanan Utama dari Brand Identity Resmi FERNOVA
 const services = [
   {
@@ -401,6 +406,17 @@ export default function Home() {
           onProductAdded={handleProductAdded}
         />
       )}
+
+      {/* FERNOVA AI Web Consultant Chatbot Widget */}
+      <WebConsultantChatbot
+        onOpenBuilder={(presetKey) => {
+          if (presetKey) setQuickBuilderCategory(presetKey);
+          setIsBuilderOpen(true);
+        }}
+        onSelectTemplate={(tpl) => {
+          setSelectedTemplate(tpl);
+        }}
+      />
 
       {/* Header */}
       <header className="site-header">
