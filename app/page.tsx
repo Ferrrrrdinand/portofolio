@@ -234,8 +234,6 @@ export default function Home() {
             </div>
             <span className="brand-chinese-sub" style={{ fontSize: "8px", letterSpacing: "1.8px", color: "#93C5FD" }}>IDEAS • CRAFT • EVOLVE</span>
           </div>
-          <span className="brand-divider" />
-          <span className="brand-caption" style={{ color: "#FF8A3D" }}>SATU NAMA, BANYAK KEMUNGKINAN</span>
         </a>
 
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
@@ -265,195 +263,148 @@ export default function Home() {
         </div>
       </header>
 
-      {/* Hero Section - Cinematic Editorial Poster Layout */}
+      {/* Hero Section - Clean, High-End Editorial 2-Column Showcase */}
       <section className="hero-poster-section section-shell" id="home">
-        {/* Giant Layered Backdrop Typography ("PORTOFOLIO") */}
-        <div className="poster-giant-backdrop" aria-hidden="true">
-          <span className="poster-backdrop-text">PORTOFOLIO</span>
-        </div>
-
-        {/* Ambient Crimson Cyber Halo */}
+        {/* Subtle Ambient Glow Aura */}
         <div className="poster-ambient-glow" aria-hidden="true" />
 
-        {/* Top Poster Meta Header Bar */}
-        <div className="poster-meta-header">
-          <div className="poster-meta-tag">
+        {/* Top Minimal Pill Bar */}
+        <div className="hero-top-pill-bar">
+          <div className="hero-pill-item">
             <span className="meta-pulse" />
-            <span>SYS.LIVE // FERNOVA DIGITAL ECOSYSTEM • EST. 2025</span>
+            <span>FERNOVA DIGITAL ECOSYSTEM • EST. 2025</span>
           </div>
-          <div className="poster-meta-chinese">
-            <span>费迪南 · 个人官方作品集</span>
-          </div>
-          <div className="poster-meta-loc">
-            <span>JAKARTA, ID [ 06° 12′ S / 106° 49′ E ]</span>
+          <div className="hero-pill-loc">
+            <span>JAKARTA, INDONESIA</span>
           </div>
         </div>
 
-        {/* Poster Stage */}
-        <div className="poster-stage">
-          {/* Left Wing: Bio, Title & Actions */}
-          <div className="poster-wing wing-left">
-            <div className="poster-kicker">
-              <span className="kicker-line" style={{ background: "#FF8A3D" }} />
-              <span style={{ color: "#FF8A3D" }}>IDEAS • CRAFT • EVOLVE</span>
+        {/* Hero 2-Column Showcase Stage */}
+        <div className="hero-main-stage">
+          {/* Left Column: Typography, Story, CTA & Integrated Stats */}
+          <div className="hero-left-content">
+            <div className="hero-kicker-tag">
+              <span className="kicker-dot" />
+              <span>IDEAS • CRAFT • EVOLVE</span>
             </div>
 
-            <h2 className="poster-intro-heading">
+            <h1 className="hero-headline">
               Your Ideas Today, <br />
-              <span className="gradient-highlight">A Brighter Tomorrow.</span>
-            </h2>
+              <span className="hero-headline-gradient">A Brighter Tomorrow.</span>
+            </h1>
 
-            <p className="poster-lead">
-              Kreator Multimedia, Pengembang Web, dan Produser Acara yang memadukan teknologi modern dan seni visual ke dalam ekosistem digital <strong>FERNOVA</strong>.
+            <p className="hero-lead-text">
+              Kreator Multimedia, Pengembang Web, dan Produser Acara yang memadukan arsitektur digital modern dan seni visual ke dalam ekosistem terpadu <strong>FERNOVA</strong>.
             </p>
 
-            <div className="poster-bilingual-pill">
+            <div className="hero-bilingual-pill">
               <span className="pill-flag">🇮🇩</span>
               <span className="pill-name">Ferdinand Leandro</span>
               <span className="pill-sep">•</span>
               <span className="pill-hanzi">费迪南 · 莱安德罗</span>
             </div>
 
-            <div className="poster-actions-left">
+            {/* Action Buttons */}
+            <div className="hero-actions-group">
               <button
                 type="button"
                 onClick={() => setIsBuilderOpen(true)}
-                className="button"
-                style={{
-                  background: "linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)",
-                  boxShadow: "0 8px 25px rgba(59, 130, 246, 0.4)",
-                  borderColor: "rgba(59, 130, 246, 0.8)",
-                  color: "#ffffff",
-                  fontWeight: 700
-                }}
+                className="button button-primary-glow"
               >
-                <Sparkles size={15} /> Buat Website 1-Klik <ArrowRight size={16} />
+                <Sparkles size={16} /> Buat Website 1-Klik <ArrowRight size={16} />
               </button>
               <a className="button button-outline" href="#portfolio">
-                <Play size={14} fill="currentColor" /> Lihat Karya
+                <Play size={14} fill="currentColor" /> Eksplor Karya
               </a>
               <a className="button button-outline" href="#fernova">
                 <span className="mini-f" style={{ color: "#FF8A3D" }}>F</span> Ekosistem FERNOVA
               </a>
             </div>
+
+            {/* Integrated Stats Row */}
+            <div className="hero-stats-row">
+              <div className="hero-stat-box">
+                <span className="stat-big">{portfolioItems.length}+</span>
+                <span className="stat-title">Proyek Terkurasi</span>
+                <span className="stat-sub">Web, 3D &amp; Multimedia</span>
+              </div>
+              <div className="hero-stat-box">
+                <span className="stat-big">{products.length}+</span>
+                <span className="stat-title">Produk Digital</span>
+                <span className="stat-sub">Siap Pakai di Store</span>
+              </div>
+              <div className="hero-stat-box highlight">
+                <span className="stat-big">09/9</span>
+                <span className="stat-title">Layanan Ekosistem</span>
+                <span className="stat-sub">Solusi Lengkap FERNOVA</span>
+              </div>
+            </div>
           </div>
 
-          {/* Center Column: Dramatic Cinematic Portrait Card */}
+          {/* Right Column: Signature Creator Portrait Card */}
           <motion.div
-            className="poster-card"
-            initial={{ opacity: 0, y: 25, scale: 0.94 }}
+            className="hero-portrait-card"
+            initial={{ opacity: 0, y: 25, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
           >
-            {/* Tech Corner Brackets */}
-            <span className="corner-bracket cb-tl" />
-            <span className="corner-bracket cb-tr" />
-            <span className="corner-bracket cb-bl" />
-            <span className="corner-bracket cb-br" />
+            {/* Glowing Studio Atmosphere Backdrop */}
+            <div className="portrait-glow-halo" />
 
-            {/* Glowing Backlight Ring */}
-            <div className="card-crimson-halo" />
-
-            {/* Image Container with Ferdinand's Dual Photos (Hover Crossfade + Color Blend) */}
-            <div className="poster-img-wrapper group">
+            {/* Dual Photo Wrapper with Hover Switch & Blend Layer */}
+            <div className="portrait-photo-container">
               <img
                 src="/images/avatar/ferdinand.jpg"
                 alt="Ferdinand Leandro - Founder of FERNOVA"
-                className="poster-portrait-img primary"
+                className="portrait-img-layer primary"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
                 }}
               />
               <img
                 src="/images/avatar/ferdinand_red.jpg"
-                alt="Ferdinand Leandro - Red Studio Atmosphere"
-                className="poster-portrait-img secondary"
+                alt="Ferdinand Leandro - Red Studio Pose"
+                className="portrait-img-layer secondary"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
                 }}
               />
-              <div className="poster-blend-layer" />
-              <div className="poster-vignette" />
+              <div className="portrait-blend-mesh" />
+              <div className="portrait-vignette-fade" />
             </div>
 
-            {/* Top HUD Badges */}
-            <div className="poster-hud-top">
-              <div className="hud-status">
+            {/* Top Glass Badge */}
+            <div className="portrait-top-hud">
+              <div className="hud-badge-live">
                 <span className="hud-rec-dot" />
-                <span>REC // HOVER POSE</span>
+                <span>STUDIO POSE // HOVER TO SWITCH</span>
               </div>
-              <div className="hud-code">
-                <span>FERNOVA-01 // FL-2025</span>
-              </div>
+              <span className="hud-badge-code">FERNOVA CREATOR</span>
             </div>
 
-            {/* Floating Cyber Tags */}
-            <div className="poster-tag tag-top-right">
-              <Code2 size={13} />
-              <span>Fullstack Dev</span>
-            </div>
-            <div className="poster-tag tag-mid-left">
-              <Video size={13} />
-              <span>Multimedia</span>
-            </div>
-
-            {/* Dramatic Editorial Nameplate Banner */}
-            <div className="poster-nameplate">
-              <div className="nameplate-eyebrow">
-                <span className="accent-bar" style={{ background: "#FF8A3D" }} />
+            {/* Bottom Glass Nameplate */}
+            <div className="portrait-glass-nameplate">
+              <div className="nameplate-subtitle">
+                <span className="nameplate-bar" />
                 <span>FOUNDER &amp; OWNER OF FERNOVA</span>
               </div>
-              <h1 className="nameplate-title">
-                FERDINAND LEANDRO
-              </h1>
-              <div className="nameplate-chinese-row">
-                <span className="chinese-hanzi">费迪南 · 莱安德罗</span>
-                <span className="nameplate-year">EST. 2025 // CREATIVE STUDIO</span>
+              <h2 className="nameplate-creator-name">FERDINAND LEANDRO</h2>
+              <div className="nameplate-footer-row">
+                <span>费迪南 · 莱安德罗</span>
+                <span className="nameplate-hint">✦ Arahkan kursor untuk ganti pose</span>
               </div>
             </div>
           </motion.div>
-
-          {/* Right Wing: Stats & Collaboration */}
-          <div className="poster-wing wing-right">
-            <div className="poster-stat-card">
-              <div className="stat-num">{portfolioItems.length}<span>+</span></div>
-              <div className="stat-label">Proyek Portofolio Terkurasi</div>
-              <p className="stat-desc">Produksi video, web apps, desain visual &amp; branding digital.</p>
-            </div>
-
-            <div className="poster-stat-card">
-              <div className="stat-num">{products.length}<span>+</span></div>
-              <div className="stat-label">Produk Digital &amp; Solusi</div>
-              <p className="stat-desc">Karya digital kreatif siap pakai dari FERNOVA Studio.</p>
-            </div>
-
-            <div className="poster-stat-card highlight">
-              <div className="stat-num">09<span>/9</span></div>
-              <div className="stat-label">Layanan Ekosistem Digital</div>
-              <div className="stat-tags">
-                <span>Web Dev</span>
-                <span>Modul</span>
-                <span>Desain</span>
-                <span>Video</span>
-                <span>Event EO</span>
-                <span>Gaming</span>
-              </div>
-            </div>
-
-            <a className="button button-small poster-talk-cta" href="#contact">
-              Mulai Kolaborasi <ArrowRight size={14} />
-            </a>
-          </div>
         </div>
 
-        {/* Bottom Scroll Prompt Bar */}
-        <div className="poster-bottom-bar">
-          <div className="scroll-indicator">
-            <ArrowDownRight size={15} />
-            <span>SCROLL TO EXPLORE ARCHIVE</span>
+        {/* Bottom Clean Ticker Bar */}
+        <div className="hero-bottom-bar">
+          <div className="scroll-hint">
+            <ArrowDownRight size={14} />
+            <span>SCROLL KE BAWAH UNTUK JELAJAHI ARSIP</span>
           </div>
-          <div className="poster-sub-note">
-            <span>WEBSITE • DIGITAL PRODUCT • CREATIVE MEDIA • EVENT ORGANIZER • MARKETPLACE</span>
+          <div className="hero-disciplines">
+            <span>WEBSITE</span> • <span>DIGITAL PRODUCT</span> • <span>MULTIMEDIA</span> • <span>EVENT ORGANIZER</span>
           </div>
         </div>
       </section>
