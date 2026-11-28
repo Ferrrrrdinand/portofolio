@@ -396,18 +396,18 @@ export default function WebsiteBuilderModal({
     };
   }, [isOpen, onClose]);
 
-  // Update if initialData or initialCategory changes
+  // Update if initialData or initialCategory changes (guarded to prevent infinite re-renders)
   useEffect(() => {
+    if (!isOpen) return;
     if (initialCategory && presets[initialCategory]) {
       setData((prev) => ({
         ...presets[initialCategory],
-        ...initialData,
         name: initialData?.name || presets[initialCategory].name
       }));
     } else if (initialData?.name) {
       setData((prev) => ({ ...prev, name: initialData.name! }));
     }
-  }, [initialCategory, initialData]);
+  }, [isOpen, initialCategory, initialData?.name]);
 
   if (!isOpen) return null;
 

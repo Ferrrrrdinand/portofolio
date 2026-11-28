@@ -140,6 +140,7 @@ export default function Home() {
   const [isBuilderOpen, setIsBuilderOpen] = useState(false);
   const [quickBuilderName, setQuickBuilderName] = useState("");
   const [quickBuilderCategory, setQuickBuilderCategory] = useState("developer");
+  const [portraitPose, setPortraitPose] = useState<"gemini" | "red">("gemini");
   
   // Toast
   const [toastMessage, setToastMessage] = useState<string | null>(null);
@@ -344,7 +345,7 @@ export default function Home() {
 
           {/* Right Column: Signature Creator Portrait Card */}
           <motion.div
-            className="hero-portrait-card"
+            className={`hero-portrait-card ${portraitPose === "red" ? "pose-red" : "pose-primary"}`}
             initial={{ opacity: 0, y: 25, scale: 0.96 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
@@ -355,19 +356,19 @@ export default function Home() {
             {/* Dual Photo Wrapper with Hover Switch & Blend Layer */}
             <div className="portrait-photo-container">
               <img
-                src="/images/avatar/ferdinand.jpg"
-                alt="Ferdinand Leandro - Founder of FERNOVA"
+                src="/images/avatar/ferdinand_gemini.jpg"
+                alt="Ferdinand Leandro - Founder of FERNOVA (HD Studio Remaster)"
                 className="portrait-img-layer primary"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
+                  (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
                 }}
               />
               <img
-                src="/images/avatar/ferdinand_red.jpg"
-                alt="Ferdinand Leandro - Red Studio Pose"
+                src="/images/avatar/ferdinand_gemini_red.jpg"
+                alt="Ferdinand Leandro - Cyber Studio Pose"
                 className="portrait-img-layer secondary"
                 onError={(e) => {
-                  (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
+                  (e.target as HTMLImageElement).src = "/images/avatar/ferdinand_red.jpg";
                 }}
               />
               <div className="portrait-blend-mesh" />
@@ -378,9 +379,16 @@ export default function Home() {
             <div className="portrait-top-hud">
               <div className="hud-badge-live">
                 <span className="hud-rec-dot" />
-                <span>STUDIO POSE // HOVER TO SWITCH</span>
+                <span>STUDIO // HD AI REMASTER</span>
               </div>
-              <span className="hud-badge-code">FERNOVA CREATOR</span>
+              <button
+                type="button"
+                onClick={() => setPortraitPose(p => p === "gemini" ? "red" : "gemini")}
+                className="hud-toggle-btn"
+                title="Ganti filter pose pencahayaan studio"
+              >
+                ✦ {portraitPose === "gemini" ? "Gaya Cyber Red" : "Gaya Natural HD"}
+              </button>
             </div>
 
             {/* Bottom Glass Nameplate */}
@@ -392,7 +400,7 @@ export default function Home() {
               <h2 className="nameplate-creator-name">FERDINAND LEANDRO</h2>
               <div className="nameplate-footer-row">
                 <span>费迪南 · 莱安德罗</span>
-                <span className="nameplate-hint">✦ Arahkan kursor untuk ganti pose</span>
+                <span className="nameplate-hint">✦ Arahkan kursor / klik untuk ganti gaya</span>
               </div>
             </div>
           </motion.div>
@@ -438,19 +446,19 @@ export default function Home() {
           {/* Holographic Portrait Card with Dual Photo Hover */}
           <div className="dossier-photo-wrap group">
             <img
-              src="/images/avatar/ferdinand.jpg"
-              alt="Ferdinand Leandro"
+              src="/images/avatar/ferdinand_gemini.jpg"
+              alt="Ferdinand Leandro - HD AI Remaster"
               className="dossier-img-primary"
               onError={(e) => {
-                (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
+                (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
               }}
             />
             <img
-              src="/images/avatar/ferdinand_red.jpg"
+              src="/images/avatar/ferdinand_gemini_red.jpg"
               alt="Ferdinand Leandro - Red Studio Pose"
               className="dossier-img-secondary"
               onError={(e) => {
-                (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
+                (e.target as HTMLImageElement).src = "/images/avatar/ferdinand_red.jpg";
               }}
             />
             <div className="dossier-scan-beam" />
