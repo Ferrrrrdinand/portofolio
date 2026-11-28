@@ -1225,7 +1225,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
             </div>
 
             {/* Tab Content Form Container */}
-            <div className="flex-1 overflow-y-auto p-5 space-y-6">
+            <div className="flex-1 overflow-y-auto custom-scrollbar p-5 space-y-6">
               {/* TAB 1: PRESETS */}
               {editorSection === "presets" && (
                 <div className="space-y-4">
@@ -1861,7 +1861,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
               {/* Inner Website Document Preview */}
               <div
-                className="flex-1 overflow-y-auto p-6 sm:p-8 space-y-8"
+                className="flex-1 overflow-y-auto custom-scrollbar p-6 sm:p-8 space-y-8"
                 style={{
                   backgroundColor: curTheme.bg,
                   color: curTheme.text,

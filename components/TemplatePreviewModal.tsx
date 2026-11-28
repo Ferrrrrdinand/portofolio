@@ -199,7 +199,7 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
                 <span>{template.slug}.html • Lisensi Berbayar FERNOVA ({template.price})</span>
                 <span>{htmlCode.length} karakter</span>
               </div>
-              <pre className="flex-1 p-4 overflow-auto text-xs font-mono text-slate-300 selection:bg-blue-600 leading-relaxed bg-[#050811]">
+              <pre className="flex-1 p-4 overflow-auto custom-scrollbar text-xs font-mono text-slate-300 selection:bg-blue-600 leading-relaxed bg-[#050811]">
                 <code>{htmlCode}</code>
               </pre>
             </div>
