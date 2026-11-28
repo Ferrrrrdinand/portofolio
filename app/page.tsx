@@ -263,15 +263,15 @@ export default function Home() {
   const templateCategories = [
     { key: "all", label: "All Templates (10)" },
     { key: "Startup & Tech", label: "Startup & SaaS" },
-    { key: "Agency & Kreatif", label: "Agency & Creative" },
-    { key: "Bisnis & Konsultan", label: "Corporate & Law" },
+    { key: "Agency & Creative", label: "Agency & Creative" },
+    { key: "Corporate & Law", label: "Corporate & Law" },
     { key: "E-Commerce", label: "E-Commerce Store" },
     { key: "Personal & Creator", label: "Personal Brand" },
     { key: "Hospitality & F&B", label: "Dining & Hospitality" },
-    { key: "Properti & Arsitektur", label: "Real Estate & Architecture" },
-    { key: "Kesehatan & Wellness", label: "Clinic & Healthcare" },
+    { key: "Real Estate & Architecture", label: "Real Estate & Architecture" },
+    { key: "Clinic & Healthcare", label: "Clinic & Healthcare" },
     { key: "Event & Launch", label: "Event & Festival" },
-    { key: "Edukasi & LMS", label: "Academy & LMS" }
+    { key: "Academy & LMS", label: "Academy & LMS" }
   ];
 
   const filteredTemplates = initialTemplatesData.filter((t) => {

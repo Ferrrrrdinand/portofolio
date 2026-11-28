@@ -19,7 +19,7 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
     image: "/images/products/placeholder.svg",
     status: "available" as "available" | "coming_soon" | "pre_order",
     features: "Responsive Design, Full Source Code, Documentation",
-    link: "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20produk"
+    link: "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20this%20product"
   });
   const [loading, setLoading] = useState(false);
 
@@ -54,7 +54,7 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
           image: "/images/products/placeholder.svg",
           status: "available",
           features: "Responsive Design, Full Source Code, Documentation",
-          link: "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20produk"
+          link: "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20this%20product"
         });
       } else {
         alert(json.error || "Failed to save product");

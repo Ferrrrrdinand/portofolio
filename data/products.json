@@ -3,25 +3,25 @@
     "id": "prod-template-pack-10",
     "name": "FERNOVA Pro Website Template Pack (10-in-1 Bundle)",
     "type": "Full Website Template Pack",
-    "price": "Rp 299.000",
-    "description": "Bundle lengkap 10 template website profesional siap pakai (SaaS, Agency, Corporate, E-Commerce, Creator, Kuliner, Properti, Kesehatan, Event, LMS) dengan kode bersih HTML5 + Tailwind CSS, 100% responsif, dan siap dikustomisasi.",
+    "price": "IDR 299,000",
+    "description": "Comprehensive bundle of 10 production-ready professional website templates (SaaS, Agency, Corporate, E-Commerce, Creator, Dining, Real Estate, Clinic, Event, Academy). Built with clean HTML5 + Tailwind CSS, 100% responsive, and ready for instant deployment or customization.",
     "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
     "status": "available",
     "features": [
-      "10 Master Template Website Profesional Berbagai Niche",
-      "Full Standalone HTML5 + Tailwind CSS + Responsive JS",
-      "Termasuk Lisensi Komersial & Personal Tanpa Batas",
-      "Integrasi 1-Klik ke FERNOVA Web Studio Builder"
+      "10 Master Professional Website Templates across Multiple Niches",
+      "Full Standalone HTML5 + Tailwind CSS + Responsive JavaScript",
+      "Unlimited Commercial & Personal Usage License Included",
+      "1-Click Direct Integration with FERNOVA Web Studio Builder"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20FERNOVA%2010-in-1%20Website%20Template%20Pack",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20FERNOVA%2010-in-1%20Website%20Template%20Pack",
     "createdAt": "2026-11-28"
   },
   {
     "id": "prod-01",
     "name": "Fernova Dark Portfolio Template",
     "type": "Next.js & Three.js Theme",
-    "price": "Rp 249.000",
-    "description": "Template portofolio modern dengan animasi Three.js interaktif, dark mode cyber luxury, SEO-ready, dan performa 100% responsive.",
+    "price": "IDR 249,000",
+    "description": "Modern portfolio template featuring interactive Three.js 3D visuals, cyber-luxury dark aesthetic, production SEO-ready architecture, and 100% responsive performance.",
     "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=1000&q=80",
     "status": "available",
     "features": [
@@ -30,15 +30,15 @@
       "Framer Motion smooth scroll animations",
       "Full responsive mobile-first design"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20Template%20Portofolio",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20Portfolio%20Template",
     "createdAt": "2026-11-12"
   },
   {
     "id": "prod-02",
     "name": "Cinematic Video LUTs & Presets",
     "type": "Video Grading Presets",
-    "price": "Rp 129.000",
-    "description": "Koleksi 15 LUTs sinematik profesional untuk Premiere Pro, DaVinci Resolve, dan Final Cut Pro. Dioptimalkan untuk video event & visual storytelling.",
+    "price": "IDR 129,000",
+    "description": "Professional suite of 15 cinematic LUTs for Premiere Pro, DaVinci Resolve, and Final Cut Pro. Calibrated for live event documentation & cinematic visual storytelling.",
     "image": "https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=1000&q=80",
     "status": "available",
     "features": [
@@ -47,15 +47,15 @@
       "Instant mood styling for concerts & events",
       "Bonus Quick Start PDF Guide"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20LUTs%20Presets",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20Cinematic%20LUTs%20Presets",
     "createdAt": "2026-11-12"
   },
   {
     "id": "prod-03",
     "name": "Brand Identity Design Kit",
     "type": "Figma Resource Pack",
-    "price": "Rp 189.000",
-    "description": "Sistem panduan identitas brand komprehensif di Figma: typography scale, visual grid, asset icon, presentation deck mockup, dan guidelines.",
+    "price": "IDR 189,000",
+    "description": "Comprehensive brand identity system in Figma: typography hierarchies, visual grids, iconography library, pitch deck mockups, and complete brand design guidelines.",
     "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80",
     "status": "available",
     "features": [
@@ -64,15 +64,15 @@
       "Typography & Color Matrix tokens",
       "Free updates & font pairing references"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20Brand%20Design%20Kit",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20Brand%20Design%20Kit",
     "createdAt": "2026-11-12"
   },
   {
     "id": "prod-04",
     "name": "Event Production Technical Rider Kit",
     "type": "Event Management Docs",
-    "price": "Rp 99.000",
-    "description": "Template dokumen rundown, stage plot, audio-visual technical rider, dan safety checklist untuk produser event profesional.",
+    "price": "IDR 99,000",
+    "description": "Production-ready documentation templates: show rundowns, stage plots, audio-visual technical riders, and safety compliance checklists for professional event producers.",
     "image": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=80",
     "status": "coming_soon",
     "features": [
@@ -81,15 +81,15 @@
       "AV Crew Communications matrix",
       "Budget breakdown estimator"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20info%20preorder%20Event%20Technical%20Rider",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20would%20like%20info%20on%20the%20Event%20Technical%20Rider%20Kit",
     "createdAt": "2026-11-12"
   },
   {
     "id": "prod-05",
     "name": "Creative Agency Web Template",
     "type": "Tailwind & React Theme",
-    "price": "Rp 299.000",
-    "description": "Template website multi-page khusus agensi kreatif, studio produksi visual, dan desainer independen.",
+    "price": "IDR 299,000",
+    "description": "Multi-page website template engineered for creative agencies, visual production studios, and independent designers.",
     "image": "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80",
     "status": "coming_soon",
     "features": [
@@ -98,15 +98,15 @@
       "Contact form ready with webhook",
       "Blazing fast performance"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20info%20Creative%20Agency%20Template",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20Creative%20Agency%20Template",
     "createdAt": "2026-11-12"
   },
   {
     "id": "prod-06",
     "name": "Digital Creator Master Module",
     "type": "Learning Resource",
-    "price": "Rp 149.000",
-    "description": "Panduan langkah-demi-langkah membangun pipeline multimedia dari ide konsep hingga eksekusi panggung & digital.",
+    "price": "IDR 149,000",
+    "description": "Step-by-step master guide for engineering multimedia production pipelines from initial creative concept to stage and digital execution.",
     "image": "https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=1000&q=80",
     "status": "coming_soon",
     "features": [
@@ -115,8 +115,7 @@
       "Workflow & tool recommendations",
       "Lifetime access updates"
     ],
-    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20info%20Digital%20Creator%20Module",
+    "link": "https://wa.me/6281234567890?text=Hello%20FERNOVA%20Studio,%20I%20am%20interested%20in%20the%20Digital%20Creator%20Master%20Module",
     "createdAt": "2026-11-12"
   }
 ]
-

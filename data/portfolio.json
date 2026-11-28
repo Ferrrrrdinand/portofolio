@@ -9,7 +9,7 @@
     "year": "2026",
     "client": "Zantova Technologies",
     "summary": "Next-generation corporate platform with high-speed interactivity, dynamic motion, and unified design language.",
-    "description": "Pengembangan web interaktif terpadu untuk platform teknologi masa depan. Dibangun dengan Next.js App Router, Tailwind CSS, serta integrasi animasi mikro untuk performa optimal dan estetika futuristik.",
+    "description": "Comprehensive interactive web development for a futuristic tech enterprise platform. Engineered with Next.js App Router, Tailwind CSS, and micro-motion choreography for optimal performance and cutting-edge visual aesthetic.",
     "tags": ["Next.js", "TypeScript", "Tailwind CSS", "Motion UI", "SEO"],
     "liveUrl": "https://zantova.com",
     "featured": true
@@ -24,7 +24,7 @@
     "year": "2026",
     "client": "Soundwave Festival",
     "summary": "Full audio-visual stage production, LED screen visual mapping, and live event direction.",
-    "description": "Perencanaan teknis dan eksekusi multimedia panggung live untuk konser musik skala besar. Mencakup penyusunan visual mapping panggung, timecode lighting sync, serta manajemen alur panggung end-to-end.",
+    "description": "Technical direction and live multimedia production for large-scale music concerts. Encompassed stage visual mapping architectures, timecode-synchronized lighting, and end-to-end show rundown management.",
     "tags": ["Stage Visuals", "LED Wall Mapping", "Live Direction", "Sound Engineering"],
     "liveUrl": "",
     "featured": true
@@ -39,7 +39,7 @@
     "year": "2026",
     "client": "Aetheria Studio",
     "summary": "Complete brand identity overhaul, custom typography system, and futuristic 3D aesthetic.",
-    "description": "Perancangan identitas visual lengkap dari logo monogram, tipografi kustom, colour matrix berkarakter gelap dengan aksen neon, hingga template presentasi dan panduan grafis merek.",
+    "description": "Complete brand identity architecture spanning monogram logo design, custom typography hierarchies, dark cyber color matrix with neon accents, presentation decks, and brand design guidelines.",
     "tags": ["Brand Identity", "Visual Direction", "Figma", "Typography", "Styleguide"],
     "liveUrl": "",
     "featured": true
@@ -54,7 +54,7 @@
     "year": "2025",
     "client": "FERNOVA Motion",
     "summary": "3D motion animation teaser, sound design, and color grading for digital campaign.",
-    "description": "Produksi video sinematik pendek berkonsep cyberpunk dan motion typography dinamis. Mengombinasikan render 3D dengan sound design immersif untuk promosi digital interaktif.",
+    "description": "Short cinematic promotional video featuring cyberpunk themes and dynamic kinetic typography. Blends 3D CGI rendering with immersive spatial sound design for high-impact interactive digital campaigns.",
     "tags": ["Cinema 4D", "After Effects", "Sound Design", "Color Grading"],
     "liveUrl": "",
     "featured": false
@@ -69,7 +69,7 @@
     "year": "2025",
     "client": "Youth Innovator Council",
     "summary": "National technology conference management, hybrid broadcasting, and attendee flow.",
-    "description": "Pengorganisasian konferensi teknologi pemuda berskala nasional dengan 1.200+ peserta. Mengatur alur registrasi digital, panggung utama, pameran inovasi, dan live stream hybrid multi-kamera.",
+    "description": "Event direction and production management for a nationwide youth tech conference hosting 1,200+ attendees. Coordinated digital badge registration, mainstage AV programming, innovation expo, and multi-cam hybrid livestreaming.",
     "tags": ["Conference", "Hybrid Broadcast", "Event Logistics", "Show Management"],
     "liveUrl": "",
     "featured": false
@@ -84,10 +84,9 @@
     "year": "2025",
     "client": "Komorebi Lifestyle",
     "summary": "Ultra-fast headless online shop with smooth transitions and localized checkout.",
-    "description": "Toko online minimalis berkecepatan tinggi dengan navigasi instan tanpa reload, katalog visual produk bersolusi tinggi, integrasi keranjang belanja modern, dan checkout ramah mobile.",
+    "description": "High-speed minimalist online boutique featuring instantaneous page transitions, high-resolution product showcases, modern interactive cart drawer, and frictionless mobile checkout.",
     "tags": ["Headless E-Commerce", "React", "Next.js", "Stripe / Midtrans"],
     "liveUrl": "",
     "featured": false
   }
 ]
-

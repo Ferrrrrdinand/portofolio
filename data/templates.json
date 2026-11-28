@@ -6,57 +6,57 @@
     "category": "Startup & Tech",
     "tag": "SaaS • AI • Modern Dark",
     "badge": "Popular",
-    "description": "Template landing page mutakhir untuk produk digital, SaaS, dan aplikasi berbasis AI dengan dark aesthetic, pricing tier interaktif, dan CTA berkonversi tinggi.",
+    "description": "Cutting-edge landing page template designed for digital products, SaaS platforms, and AI applications featuring a sleek dark aesthetic, interactive pricing tiers, and high-conversion CTAs.",
     "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Lucide Icons", "Responsive"],
     "highlights": [
-      "Hero dashboard preview dengan animasi ambient glow",
-      "Interactive 3-tier pricing toggle (Bulanan / Tahunan)",
-      "Bento-grid fitur produk & integrasi API",
-      "Testimoni klien & lead capture form"
+      "Hero dashboard preview with animated ambient glow",
+      "Interactive 3-tier pricing toggle (Monthly / Annually)",
+      "Bento-grid product features & API integration showcase",
+      "Client testimonials & high-converting lead capture form"
     ],
     "builderPreset": "developer",
-    "price": "Rp 149.000",
+    "price": "IDR 149,000",
     "demoUrl": "https://novasaas.fernova.site"
   },
   {
     "id": "tpl-agency",
     "slug": "aurastudio-creative-agency",
     "name": "AuraStudio — Luxe Creative Agency",
-    "category": "Agency & Kreatif",
+    "category": "Agency & Creative",
     "tag": "Design Agency • 3D • Editorial",
     "badge": "Awwwards Style",
-    "description": "Situs showcase prestisius untuk studio desain, agensi branding, dan rumah produksi visual dengan tipografi bold, filter portofolio, dan inquiry form.",
+    "description": "Prestigious showcase site for design studios, branding agencies, and visual production houses with bold typography, portfolio filtering, and direct inquiry scheduling.",
     "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Grid Showcase", "Responsive"],
     "highlights": [
-      "Header editorial dengan marquee text animasi",
-      "Masonry grid portofolio dengan hover detail",
-      "Daftar layanan komprehensif & workflow 4-step",
-      "Tombol booking konsultasi & project inquiry"
+      "Editorial header with animated kinetic marquee text",
+      "Masonry portfolio grid with interactive hover reveals",
+      "Comprehensive service directory & 4-step workflow",
+      "Consultation booking & project inquiry portal"
     ],
     "builderPreset": "designer",
-    "price": "Rp 149.000",
+    "price": "IDR 149,000",
     "demoUrl": "https://aurastudio.fernova.site"
   },
   {
     "id": "tpl-corporate",
     "slug": "lexisconsult-executive-advisory",
     "name": "LexisConsult — Corporate & Advisory",
-    "category": "Bisnis & Konsultan",
+    "category": "Corporate & Law",
     "tag": "Corporate • Law • Finance",
     "badge": "Executive",
-    "description": "Website korporat berkelas tinggi untuk firma hukum, konsultan bisnis, akuntan publik, dan penasihat keuangan dengan nuansa Midnight Blue dan kredibilitas tinggi.",
+    "description": "High-authority corporate website for law firms, business consultancies, public accountants, and wealth advisors with a distinguished Midnight Blue aesthetic and verified trust markers.",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Clean Corporate", "Responsive"],
     "highlights": [
-      "Struktur profil perusahaan & track record statistik",
-      "Area keahlian hukum / finansial terperinci",
-      "Direktori partner & konsultan senior",
-      "Formulir penjadwalan appointment & lokasi kantor"
+      "Enterprise firm profile & milestone statistics",
+      "Granular legal and financial practice areas",
+      "Executive partner directory & senior consultant bios",
+      "Appointment scheduling form & global office locations"
     ],
     "builderPreset": "business",
-    "price": "Rp 169.000",
+    "price": "IDR 169,000",
     "demoUrl": "https://lexisconsult.fernova.site"
   },
   {
@@ -66,17 +66,17 @@
     "category": "E-Commerce",
     "tag": "Store • Streetwear • Digital Goods",
     "badge": "High Conversion",
-    "description": "Template toko online modern dan minimalis untuk brand fashion, streetwear, aksesoris, atau produk digital siap pakai dengan cart drawer preview dan katalog responsif.",
+    "description": "Modern minimalist online storefront for fashion labels, streetwear brands, boutique accessories, and digital products with cart drawer preview and responsive catalog navigation.",
     "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Shopping Cart UI", "Responsive"],
     "highlights": [
-      "Katalog produk dengan filter kategori & badge diskon",
-      "Drawer keranjang belanja interaktif & checkout WhatsApp",
-      "Banner promosi seasonal & countdown flash sale",
-      "Customer reviews & garansi keamanan pembayaran"
+      "Product catalog with category filters & discount badges",
+      "Interactive slide-out shopping cart drawer & WhatsApp order checkout",
+      "Seasonal promotion banners & flash sale countdown timers",
+      "Verified customer reviews & secure payment trust seals"
     ],
     "builderPreset": "business",
-    "price": "Rp 179.000",
+    "price": "IDR 179,000",
     "demoUrl": "https://kinetikstore.fernova.site"
   },
   {
@@ -86,17 +86,17 @@
     "category": "Personal & Creator",
     "tag": "Creator • Director • Multimedia",
     "badge": "Signature",
-    "description": "Portofolio pribadi bertaraf internasional untuk creative director, videografer, fotografer, dan pembuat konten dengan layout editorial serta audio-visual focus.",
+    "description": "World-class signature portfolio for creative directors, videographers, photographers, and high-impact creators with an editorial layout and audiovisual focus.",
     "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Media Player UI", "Responsive"],
     "highlights": [
-      "Dual-lighting hero card dengan hover pose switch",
-      "Showcase video reel YouTube / Vimeo embed support",
-      "Timeline riwayat karir & penghargaan bergengsi",
-      "Direct WhatsApp & media kit download button"
+      "Dual-lighting hero card with hover lighting style switch",
+      "Showcase video reel with YouTube & Vimeo embed support",
+      "Chronological career trajectory & industry awards list",
+      "Direct WhatsApp contact & downloadable official media kit"
     ],
     "builderPreset": "creator",
-    "price": "Rp 129.000",
+    "price": "IDR 129,000",
     "demoUrl": "https://apexcreator.fernova.site"
   },
   {
@@ -104,59 +104,59 @@
     "slug": "solstice-dining-restaurant-cafe",
     "name": "Solstice Dining — Gourmet Restaurant & Bar",
     "category": "Hospitality & F&B",
-    "tag": "Restoran • Kafe • Fine Dining",
+    "tag": "Restaurant • Cafe • Fine Dining",
     "badge": "Elegance",
-    "description": "Website mewah untuk restoran fine dining, kafe artisan, bistro, dan lounge dengan menu digital interaktif, galeri foto estetis, serta sistem reservasi meja.",
+    "description": "Sophisticated website for fine dining establishments, artisan bistros, cocktail lounges, and boutique cafes with interactive digital menus, photography galleries, and table reservation systems.",
     "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Reservation UI", "Responsive"],
     "highlights": [
-      "Digital Menu dengan kategori (Appetizer, Main, Dessert, Drink)",
-      "Formulir reservasi meja langsung terhubung ke WhatsApp / Reservasi",
-      "Galeri suasana restoran & profil Head Chef",
-      "Peta lokasi interaktif, jam buka, dan dress code guide"
+      "Interactive Digital Menu categorized by courses (Appetizer, Main, Dessert, Cocktails)",
+      "Instant table booking form integrated with WhatsApp reservation desk",
+      "Atmospheric interior photo gallery & Executive Chef spotlight",
+      "Interactive map coordinates, operating hours, and dress code guidelines"
     ],
     "builderPreset": "business",
-    "price": "Rp 139.000",
+    "price": "IDR 139,000",
     "demoUrl": "https://solsticedining.fernova.site"
   },
   {
     "id": "tpl-realestate",
     "slug": "vanguard-estates-luxury-villa",
     "name": "Vanguard Estates — Luxury Architecture & Villa",
-    "category": "Properti & Arsitektur",
+    "category": "Real Estate & Architecture",
     "tag": "Real Estate • Villa • Architecture",
     "badge": "Luxury",
-    "description": "Situs showcase properti mewah, pengembang residensial premium, dan arsitek lanskap dengan spesifikasi unit detail, floor plan, dan kalkulator cicilan.",
+    "description": "Showcase portal for high-end properties, luxury residential developers, and landscape architects featuring detailed unit specifications, floor plans, and VIP private tour scheduling.",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Property Specs", "Responsive"],
     "highlights": [
-      "Showcase listing villa & unit hunian dengan tag status",
-      "Spesifikasi rinci (Kamar tidur, luas tanah, pool, fasilitas)",
-      "Virtual tour preview & downloadable e-brochure",
-      "Kontak sales VIP & jadwal private showing"
+      "Luxury villa & penthouse listings with live status indicators",
+      "Architectural blueprints, square footage, pool, and amenity specs",
+      "Virtual tour preview & downloadable VIP e-brochure",
+      "Private viewing scheduler & dedicated VIP broker contact"
     ],
     "builderPreset": "architect",
-    "price": "Rp 179.000",
+    "price": "IDR 179,000",
     "demoUrl": "https://vanguardestates.fernova.site"
   },
   {
     "id": "tpl-health",
     "slug": "vitalis-clinic-wellness-spa",
     "name": "Vitalis Clinic — Medical & Wellness Portal",
-    "category": "Kesehatan & Wellness",
-    "tag": "Klinik • Dokter • Aesthetic & Spa",
+    "category": "Clinic & Healthcare",
+    "tag": "Clinic • Doctors • Aesthetic & Spa",
     "badge": "Healthcare",
-    "description": "Portal kesehatan terpercaya untuk klinik medis, dokter spesialis, klinik kecantikan/aesthetic, dan pusat fisioterapi dengan booking appointment instan.",
+    "description": "Trusted healthcare portal for medical clinics, specialized physicians, aesthetic wellness centers, and therapy clinics with real-time appointment booking.",
     "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Appointment Scheduler", "Responsive"],
     "highlights": [
-      "Daftar layanan medis, treatment kecantikan & paket kesehatan",
-      "Jadwal dokter jaga & profil kualifikasi spesialis",
-      "Formulir booking jadwal konsultasi online",
-      "Panduan protokol kesehatan & FAQ pasien baru"
+      "Medical treatment directory, cosmetic procedures, and health packages",
+      "Physician availability roster & specialist credentials",
+      "Online appointment booking form with instant confirmation",
+      "Patient health protocol handbook & new patient FAQs"
     ],
     "builderPreset": "consultant",
-    "price": "Rp 159.000",
+    "price": "IDR 159,000",
     "demoUrl": "https://vitalisclinic.fernova.site"
   },
   {
@@ -164,39 +164,39 @@
     "slug": "horizonfest-conference-festival",
     "name": "HorizonFest — Tech Conference & Festival",
     "category": "Event & Launch",
-    "tag": "Konferensi • Seminar • Konser",
+    "tag": "Conference • Seminar • Concert",
     "badge": "High Energy",
-    "description": "Template dinamis untuk festival musik, pameran expo, turnamen esports, dan seminar teknologi dengan countdown timer langsung dan integrasi tiket masuk.",
+    "description": "High-octane event template for music festivals, tech expos, esports championships, and corporate summits with real-time countdown clocks and tiered ticket checkout.",
     "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Agenda Timeline", "Responsive"],
     "highlights": [
-      "Live Countdown Timer menuju hari acara",
-      "Daftar Keynote Speakers / Lineup Artis dengan foto & bio",
-      "Rundown jadwal acara interaktif (Day 1 / Day 2)",
-      "Tabel kategori tiket (Early Bird, VIP, Regular) & link checkout"
+      "Real-time countdown timer to opening ceremony",
+      "Keynote speaker roster & artist lineup cards with bios",
+      "Interactive multi-track conference schedule (Day 1 / Day 2)",
+      "Tiered ticket matrix (Early Bird, VIP, General Admission) with direct checkout"
     ],
     "builderPreset": "creator",
-    "price": "Rp 139.000",
+    "price": "IDR 139,000",
     "demoUrl": "https://horizonfest.fernova.site"
   },
   {
     "id": "tpl-academy",
     "slug": "eduspark-digital-learning-academy",
     "name": "EduSpark — Online Course & Bootcamp",
-    "category": "Edukasi & Akademi",
-    "tag": "E-Learning • Bootcamp • Kursus",
+    "category": "Academy & LMS",
+    "tag": "E-Learning • Bootcamp • Courses",
     "badge": "LMS Ready",
-    "description": "Website profesional untuk lembaga kursus, platform e-learning, mentor privat, dan bootcamp dengan silabus kurikulum modular dan rating kelulusan.",
+    "description": "Professional academy website for coaching institutions, e-learning platforms, private mentors, and coding bootcamps featuring modular syllabi and verified student placement metrics.",
     "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80",
     "techStack": ["HTML5", "Tailwind CSS", "Course Curriculum", "Responsive"],
     "highlights": [
-      "Silabus kurikulum interaktif dengan modul mingguan",
-      "Profil instruktur utama & testimoni alumni sukses",
-      "Statistik lulusan (Tingkat penempatan kerja, gaji rata-rata)",
-      "Form pendaftaran batch baru & diskon beasiswa"
+      "Interactive modular curriculum syllabus organized by weekly milestones",
+      "Lead instructor bios & verified alumni success case studies",
+      "Graduate metrics dashboard (Job placement rate, median salary)",
+      "Cohort enrollment application & merit scholarship application form"
     ],
     "builderPreset": "developer",
-    "price": "Rp 169.000",
+    "price": "IDR 169,000",
     "demoUrl": "https://eduspark.fernova.site"
   }
 ]
