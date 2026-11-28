@@ -62,11 +62,11 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
           liveUrl: ""
         });
       } else {
-        alert(json.error || "Gagal menyimpan proyek");
+        alert(json.error || "Failed to save project");
       }
     } catch (err) {
       console.error(err);
-      alert("Terjadi kesalahan saat menyimpan proyek");
+      alert("An error occurred while saving project");
     } finally {
       setLoading(false);
     }
@@ -79,8 +79,8 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
             <FolderPlus size={18} style={{ color: "var(--orange)" }} />
             <div>
-              <span className="kicker">DATABASE PORTOFOLIO</span>
-              <h3 style={{ margin: "2px 0 0", fontSize: "16px", color: "#fff" }}>Tambah Karya / Proyek Baru</h3>
+              <span className="kicker">PORTFOLIO DATABASE</span>
+              <h3 style={{ margin: "2px 0 0", fontSize: "16px", color: "#fff" }}>Add New Portfolio Project</h3>
             </div>
           </div>
           <button className="modal-close" onClick={onClose} aria-label="Close modal">
@@ -90,16 +90,16 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
 
         <div className="modal-body">
           <p style={{ color: "#aaa", fontSize: "12px", margin: "0 0 16px" }}>
-            Data ini akan disimpan ke dalam database <code>data/portfolio.json</code>. Anda dapat menaruh file gambar di folder <code>public/images/portfolio/</code> dan menggunakan path tersebut.
+            This entry will persist into <code>data/portfolio.json</code>. You can place image assets into <code>public/images/portfolio/</code> and reference that path.
           </p>
 
           <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
             <div>
-              <label className="form-label">Judul Proyek *</label>
+              <label className="form-label">Project Title *</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="Contoh: Zantova Platform 2.0"
+                placeholder="e.g. Zantova Platform 2.0"
                 value={formData.title}
                 onChange={(e) => setFormData({ ...formData, title: e.target.value })}
                 required
@@ -108,11 +108,11 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
               <div>
-                <label className="form-label">Kategori Tampilan *</label>
+                <label className="form-label">Display Category *</label>
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="Contoh: Web Development"
+                  placeholder="e.g. Web Development"
                   value={formData.category}
                   onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                   required
@@ -120,7 +120,7 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
               </div>
 
               <div>
-                <label className="form-label">Disiplin Filter *</label>
+                <label className="form-label">Discipline Filter *</label>
                 <select
                   className="form-select"
                   value={formData.discipline}
@@ -136,7 +136,7 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
               <div>
-                <label className="form-label">Tahun Pembuatan</label>
+                <label className="form-label">Year of Creation</label>
                 <input
                   type="text"
                   className="form-input"
@@ -147,11 +147,11 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
               </div>
 
               <div>
-                <label className="form-label">Nama Klien / Inisiator</label>
+                <label className="form-label">Client / Organization</label>
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="Contoh: FERNOVA Labs"
+                  placeholder="e.g. FERNOVA Labs"
                   value={formData.client}
                   onChange={(e) => setFormData({ ...formData, client: e.target.value })}
                 />
@@ -159,44 +159,44 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
             </div>
 
             <div>
-              <label className="form-label">Path File Gambar atau URL *</label>
+              <label className="form-label">Image File Path or URL *</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="/images/portfolio/my-project.jpg atau URL https://..."
+                placeholder="/images/portfolio/my-project.jpg or https://..."
                 value={formData.image}
                 onChange={(e) => setFormData({ ...formData, image: e.target.value })}
                 required
               />
               <span style={{ fontSize: "10px", color: "#777", display: "block", marginTop: "4px" }}>
-                Tip: Simpan file di <code>public/images/portfolio/</code>, lalu ketik <code>/images/portfolio/namafile.jpg</code>
+                Tip: Place file in <code>public/images/portfolio/</code>, then enter <code>/images/portfolio/filename.jpg</code>
               </span>
             </div>
 
             <div>
-              <label className="form-label">Ringkasan Singkat</label>
+              <label className="form-label">Brief Summary</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="Deskripsi singkat yang tampil di kartu proyek"
+                placeholder="Short summary displayed on the card"
                 value={formData.summary}
                 onChange={(e) => setFormData({ ...formData, summary: e.target.value })}
               />
             </div>
 
             <div>
-              <label className="form-label">Deskripsi Lengkap</label>
+              <label className="form-label">Detailed Description</label>
               <textarea
                 className="form-textarea"
                 rows={3}
-                placeholder="Penjelasan detail mengenai tantangan, peran, dan hasil proyek..."
+                placeholder="Comprehensive breakdown of project objectives, scope, and deliverables..."
                 value={formData.description}
                 onChange={(e) => setFormData({ ...formData, description: e.target.value })}
               />
             </div>
 
             <div>
-              <label className="form-label">Tags / Teknologi (Pisahkan dengan koma)</label>
+              <label className="form-label">Tags / Technologies (Comma-separated)</label>
               <input
                 type="text"
                 className="form-input"
@@ -207,11 +207,11 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
             </div>
 
             <div>
-              <label className="form-label">Link Live Proyek (Opsional)</label>
+              <label className="form-label">Live Project URL (Optional)</label>
               <input
                 type="url"
                 className="form-input"
-                placeholder="https://proyekanda.com"
+                placeholder="https://yourproject.com"
                 value={formData.liveUrl}
                 onChange={(e) => setFormData({ ...formData, liveUrl: e.target.value })}
               />
@@ -219,10 +219,10 @@ export default function AddProjectModal({ isOpen, onClose, onProjectAdded }: Add
 
             <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px", marginTop: "12px" }}>
               <button type="button" className="button button-outline" onClick={onClose}>
-                Batal
+                Cancel
               </button>
               <button type="submit" className="button" disabled={loading}>
-                <Plus size={15} /> {loading ? "Menyimpan..." : "Simpan Proyek"}
+                <Plus size={15} /> {loading ? "Saving..." : "Save Project"}
               </button>
             </div>
           </form>

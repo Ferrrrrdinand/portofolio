@@ -42,13 +42,13 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             {project.client && (
               <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
                 <Building size={14} style={{ color: "var(--orange)" }} />
-                <span>Klien: <b>{project.client}</b></span>
+                <span>Client: <b>{project.client}</b></span>
               </div>
             )}
           </div>
 
           <div style={{ marginBottom: "20px" }}>
-            <h4 style={{ fontSize: "13px", color: "#ddd", margin: "0 0 8px" }}>Ringkasan Proyek</h4>
+            <h4 style={{ fontSize: "13px", color: "#ddd", margin: "0 0 8px" }}>Project Summary</h4>
             <p style={{ color: "#aaa", fontSize: "13px", lineHeight: "1.7", margin: 0 }}>
               {project.description || project.summary}
             </p>
@@ -58,7 +58,7 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             <div style={{ marginBottom: "24px" }}>
               <div style={{ display: "flex", alignItems: "center", gap: "6px", marginBottom: "8px", color: "#ddd", fontSize: "12px" }}>
                 <Tag size={13} style={{ color: "var(--orange)" }} />
-                <span>Teknologi & Ruang Lingkup:</span>
+                <span>Technologies &amp; Scope:</span>
               </div>
               <div className="tech-pills">
                 {project.tags.map((t) => (
@@ -77,17 +77,17 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
                 className="button"
                 style={{ flex: 1, padding: "12px" }}
               >
-                Kunjungi Live Proyek <ExternalLink size={14} />
+                Visit Live Project <ExternalLink size={14} />
               </a>
             ) : null}
             <a
-              href={`https://wa.me/6281234567890?text=Halo%20Ferdinand,%20saya%20tertarik%20dengan%20proyek%20${encodeURIComponent(project.title)}`}
+              href={`https://wa.me/6281234567890?text=Hello%20Ferdinand,%20I%20am%20interested%20in%20a%20project%20similar%20to%20${encodeURIComponent(project.title)}`}
               target="_blank"
               rel="noreferrer"
               className="button button-outline"
               style={{ flex: 1, padding: "12px" }}
             >
-              Diskusikan Konsep Serupa <ArrowRight size={14} />
+              Discuss a Similar Concept <ArrowRight size={14} />
             </a>
           </div>
         </div>

@@ -33,9 +33,9 @@ export default function TemplatePreviewModal({
 FERNOVA COMMERCIAL TEMPLATE — PROPRIETARY & CONFIDENTIAL
 Template: ${template.name} (${template.category})
 Price: ${template.price}
-Lisensi: Berbayar / Commercial License FERNOVA
-Pemesanan & Pembelian: https://wa.me/6281234567890
-Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
+License: Commercial License FERNOVA
+Purchasing & Inquiries: https://wa.me/6281234567890
+Redistribution without an official FERNOVA Studio license is strictly prohibited.
 ================================================================================
 -->
 ` + htmlCode;
@@ -45,7 +45,7 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
   };
 
   const buyWhatsAppUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(
-    `Halo FERNOVA Studio! Saya ingin membeli Lisensi Resmi Template "${template.name}" seharga ${template.price}.\n\nMohon informasi nomor rekening/metode pembayaran dan pengiriman paket kode sumber lengkapnya.`
+    `Hello FERNOVA Studio! I want to purchase an Official Commercial License for "${template.name}" (${template.price}).\n\nPlease send payment instructions and package delivery.`
   )}`;
 
   return (
@@ -136,10 +136,10 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
             <button
               onClick={handleCopyCode}
               className="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-white/10 text-xs font-semibold flex items-center gap-1.5 transition"
-              title="Salin kode HTML pratinjau"
+              title="Copy demo HTML source code"
             >
               {copied ? <Check size={13} className="text-emerald-400" /> : <Copy size={13} />}
-              <span>{copied ? "Tersalin!" : "Salin Kode Demo"}</span>
+              <span>{copied ? "Copied!" : "Copy Demo Code"}</span>
             </button>
 
             <a
@@ -147,9 +147,9 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
               target="_blank"
               rel="noreferrer"
               className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-orange-500/25 transition transform hover:-translate-y-0.5"
-              title="Beli lisensi resmi template ini via WhatsApp"
+              title="Purchase official license via WhatsApp"
             >
-              <span>Beli Lisensi ({template.price}) →</span>
+              <span>Order License ({template.price}) →</span>
             </a>
 
             <button
@@ -158,16 +158,16 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
                 onOpenBuilderPreset(template.builderPreset);
               }}
               className="px-3 py-1.5 rounded-xl bg-blue-500/20 hover:bg-blue-500/30 text-blue-300 border border-blue-500/40 text-xs font-bold flex items-center gap-1.5 transition"
-              title="Buka dan kustomisasi di FERNOVA Web Studio"
+              title="Open and customize in FERNOVA Web Studio"
             >
               <Sparkles size={13} />
-              <span>Kustom di Builder</span>
+              <span>Customize in Studio</span>
             </button>
 
             <button
               onClick={onClose}
               className="w-8 h-8 rounded-xl bg-slate-800/80 hover:bg-red-500/20 hover:text-red-400 flex items-center justify-center text-slate-400 transition"
-              aria-label="Tutup preview"
+              aria-label="Close preview"
             >
               <X size={16} />
             </button>
@@ -196,8 +196,8 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
           ) : (
             <div className="w-full h-full flex flex-col bg-slate-950 rounded-xl border border-white/10 overflow-hidden">
               <div className="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-white/10 text-xs text-slate-400 font-mono">
-                <span>{template.slug}.html • Lisensi Berbayar FERNOVA ({template.price})</span>
-                <span>{htmlCode.length} karakter</span>
+                <span>{template.slug}.html • FERNOVA Commercial License ({template.price})</span>
+                <span>{htmlCode.length} characters</span>
               </div>
               <pre className="flex-1 p-4 overflow-auto custom-scrollbar text-xs font-mono text-slate-300 selection:bg-blue-600 leading-relaxed bg-[#050811]">
                 <code>{htmlCode}</code>
@@ -210,10 +210,10 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
         <div className="px-6 py-3 bg-[#090e1c] border-t border-white/10 flex flex-wrap items-center justify-between text-xs text-slate-300 gap-3">
           <div className="flex items-center gap-3">
             <span className="text-amber-400 font-bold flex items-center gap-1.5">
-              💎 Lisensi Komersial: <b>{template.price}</b>
+              💎 Commercial License: <b>{template.price}</b>
             </span>
             <span className="text-slate-500">•</span>
-            <span className="text-slate-400">Termasuk Source Code Lengkap, Aset Grafis &amp; Hak Penggunaan Komersial</span>
+            <span className="text-slate-400">Includes Standalone HTML5 Code, Graphic Assets &amp; Commercial Rights</span>
           </div>
           <div className="flex items-center gap-3">
             <a
@@ -222,7 +222,7 @@ Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
               rel="noreferrer"
               className="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-1.5 transition"
             >
-              Order via WhatsApp Sekarang →
+              Order via WhatsApp Now →
             </a>
           </div>
         </div>

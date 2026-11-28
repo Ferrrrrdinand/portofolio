@@ -57,11 +57,11 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
           link: "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20produk"
         });
       } else {
-        alert(json.error || "Gagal menyimpan produk");
+        alert(json.error || "Failed to save product");
       }
     } catch (err) {
       console.error(err);
-      alert("Terjadi kesalahan saat menyimpan produk");
+      alert("An error occurred while saving product");
     } finally {
       setLoading(false);
     }
@@ -74,8 +74,8 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
           <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
             <PackagePlus size={18} style={{ color: "var(--orange)" }} />
             <div>
-              <span className="kicker">DATABASE PRODUK FERNOVA</span>
-              <h3 style={{ margin: "2px 0 0", fontSize: "16px", color: "#fff" }}>Tambah Produk Baru</h3>
+              <span className="kicker">FERNOVA PRODUCT DATABASE</span>
+              <h3 style={{ margin: "2px 0 0", fontSize: "16px", color: "#fff" }}>Add New Digital Product</h3>
             </div>
           </div>
           <button className="modal-close" onClick={onClose} aria-label="Close modal">
@@ -85,16 +85,16 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
 
         <div className="modal-body">
           <p style={{ color: "#aaa", fontSize: "12px", margin: "0 0 16px" }}>
-            Produk akan otomatis tersimpan di database <code>data/products.json</code> dan langsung tayang di katalog toko FERNOVA.
+            This item will be saved to <code>data/products.json</code> and live immediately in the FERNOVA store catalog.
           </p>
 
           <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
             <div>
-              <label className="form-label">Nama Produk *</label>
+              <label className="form-label">Product Name *</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="Contoh: FERNOVA 3D Portfolio Theme"
+                placeholder="e.g. FERNOVA 3D Portfolio Theme"
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                 required
@@ -103,11 +103,11 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
               <div>
-                <label className="form-label">Tipe / Kategori Produk *</label>
+                <label className="form-label">Product Type / Category *</label>
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="Contoh: Digital Template / Preset"
+                  placeholder="e.g. Digital Template / Preset"
                   value={formData.type}
                   onChange={(e) => setFormData({ ...formData, type: e.target.value })}
                   required
@@ -115,11 +115,11 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
               </div>
 
               <div>
-                <label className="form-label">Harga Produk *</label>
+                <label className="form-label">Product Price *</label>
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="Contoh: Rp 199.000 atau Rp 299.000"
+                  placeholder="e.g. IDR 199,000 or IDR 299,000"
                   value={formData.price}
                   onChange={(e) => setFormData({ ...formData, price: e.target.value })}
                   required
@@ -129,24 +129,24 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "12px" }}>
               <div>
-                <label className="form-label">Status Ketersediaan *</label>
+                <label className="form-label">Availability Status *</label>
                 <select
                   className="form-select"
                   value={formData.status}
                   onChange={(e) => setFormData({ ...formData, status: e.target.value as any })}
                 >
-                  <option value="available">Tersedia / Ready</option>
+                  <option value="available">Available / Ready</option>
                   <option value="coming_soon">Coming Soon</option>
                   <option value="pre_order">Pre-Order</option>
                 </select>
               </div>
 
               <div>
-                <label className="form-label">Path File Gambar atau URL *</label>
+                <label className="form-label">Image File Path or URL *</label>
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="/images/products/my-product.jpg atau URL"
+                  placeholder="/images/products/my-product.jpg or URL"
                   value={formData.image}
                   onChange={(e) => setFormData({ ...formData, image: e.target.value })}
                   required
@@ -155,33 +155,33 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
             </div>
 
             <div>
-              <label className="form-label">Deskripsi Produk</label>
+              <label className="form-label">Product Description</label>
               <textarea
                 className="form-textarea"
                 rows={3}
-                placeholder="Jelaskan value utama produk ini untuk pembeli..."
+                placeholder="Explain the core value proposition for buyers..."
                 value={formData.description}
                 onChange={(e) => setFormData({ ...formData, description: e.target.value })}
               />
             </div>
 
             <div>
-              <label className="form-label">Fitur Utama (Pisahkan dengan koma)</label>
+              <label className="form-label">Core Features (Comma-separated)</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="Dark mode elegan, Next.js 14, Siap pakai, Garansi update"
+                placeholder="Responsive design, Full Source Code, Lifetime updates"
                 value={formData.features}
                 onChange={(e) => setFormData({ ...formData, features: e.target.value })}
               />
             </div>
 
             <div>
-              <label className="form-label">Link Pembelian / Chat WhatsApp</label>
+              <label className="form-label">Purchase URL / WhatsApp Checkout</label>
               <input
                 type="text"
                 className="form-input"
-                placeholder="https://wa.me/62... atau link checkout"
+                placeholder="https://wa.me/62... or checkout link"
                 value={formData.link}
                 onChange={(e) => setFormData({ ...formData, link: e.target.value })}
               />
@@ -189,10 +189,10 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
 
             <div style={{ display: "flex", justifyContent: "flex-end", gap: "10px", marginTop: "12px" }}>
               <button type="button" className="button button-outline" onClick={onClose}>
-                Batal
+                Cancel
               </button>
               <button type="submit" className="button" disabled={loading}>
-                <Plus size={15} /> {loading ? "Menyimpan..." : "Tambah Produk"}
+                <Plus size={15} /> {loading ? "Saving..." : "Add Product"}
               </button>
             </div>
           </form>

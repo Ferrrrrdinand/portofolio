@@ -37,116 +37,116 @@ const WebConsultantChatbot = dynamic(() => import("@/components/WebConsultantCha
   loading: () => null
 });
 
-// Layanan Utama dari Brand Identity Resmi FERNOVA
+// Official Core Services from FERNOVA Brand Identity
 const services = [
   {
     icon: Code2,
     title: "Website Development",
-    desc: "Pembuatan website modern, landing page, sistem web app, dan arsitektur digital berkinerja tinggi.",
+    desc: "Modern websites, high-converting landing pages, scalable web applications, and high-performance digital architectures.",
     index: "01",
     tag: "Tech & Code",
     accent: "blue"
   },
   {
     icon: BookOpen,
-    title: "Modul Digital",
-    desc: "Penyusunan modul pembelajaran, materi kurikulum digital, dokumentasi teknis, dan e-book siap pakai.",
+    title: "Digital Modules & Curriculum",
+    desc: "Interactive learning systems, digital curriculum assets, comprehensive technical documentation, and licensed e-books.",
     index: "02",
     tag: "Education",
     accent: "orange"
   },
   {
     icon: Palette,
-    title: "Desain & Editing",
-    desc: "Visual identity, brand guidelines, desain grafis, editing foto profesional, dan UI/UX presentation.",
+    title: "Design & Art Direction",
+    desc: "Visual identity, brand guidelines, editorial graphic design, professional retouching, and cohesive UI/UX systems.",
     index: "03",
     tag: "Creative",
     accent: "blue"
   },
   {
     icon: Video,
-    title: "Multimedia & Bumper",
-    desc: "Produksi video sinematik, bumper opening/closing, motion graphics, 3D CGI visuals, dan sound design.",
+    title: "Multimedia & Motion CGI",
+    desc: "Broadcast-grade cinematic videos, opening/closing bumpers, motion graphics, 3D CGI visuals, and spatial audio design.",
     index: "04",
     tag: "Audiovisual",
     accent: "orange"
   },
   {
     icon: CalendarDays,
-    title: "Event Organizer",
-    desc: "Konsep tata panggung, visual LED mapping, technical rider, rundown teknis, dan live show direction.",
+    title: "Live Event Direction",
+    desc: "Stage concepts, LED screen visual mapping, technical riders, rundown architecture, and live show technical direction.",
     index: "05",
     tag: "Live Event",
     accent: "blue"
   },
   {
     icon: ShoppingBag,
-    title: "Produk Digital",
-    desc: "Template website siap pakai, UI kit, source code pilihan, preset kreatif, dan aset digital berlisensi.",
+    title: "Digital Products & Kits",
+    desc: "Ready-to-deploy website templates, modular UI kits, curated source code libraries, and licensed creative assets.",
     index: "06",
     tag: "Marketplace",
     accent: "orange"
   },
   {
     icon: Gamepad2,
-    title: "Top Up & Game Service",
-    desc: "Layanan kebutuhan game, voucher digital, dan solusi gaming terpercaya dengan proses cepat & aman.",
+    title: "Gaming & Digital Services",
+    desc: "Gaming ecosystem solutions, digital vouchers, and verified interactive entertainment services with rapid delivery.",
     index: "07",
     tag: "Gaming",
     accent: "blue"
   },
   {
     icon: ShieldCheck,
-    title: "Jual Beli Akun, dll.",
-    desc: "Transaksi akun digital, marketplace creator, dan aset digital terverifikasi dengan proteksi keamanan penuh.",
+    title: "Verified Digital Assets",
+    desc: "Verified creator marketplace transactions, account transfers, and digital properties with end-to-end security escrow.",
     index: "08",
     tag: "Secured",
     accent: "orange"
   },
   {
     icon: Sparkles,
-    title: "Dan Banyak Lainnya",
-    desc: "Konsultasi inovasi digital, solusi custom berbasis kebutuhan spesifik, dan pengembangan ekosistem kreatif.",
+    title: "Bespoke Solutions",
+    desc: "Strategic digital innovation, tailored custom development, and creative enterprise ecosystem architecture.",
     index: "09",
     tag: "Ecosystem",
     accent: "blue"
   }
 ];
 
-// Filosofi Logo dari Brand Identity Resmi FERNOVA
+// Official Logo Philosophy from FERNOVA Brand Identity Guide
 const logoPhilosophy = [
   {
-    title: "Huruf F",
-    desc: "Melambangkan identitas, fondasi yang kuat, dan arah yang jelas.",
+    title: "The Letter F",
+    desc: "Symbolizes foundation, bold identity, and crystal-clear directional vision.",
     color: "#3B82F6"
   },
   {
-    title: "Daun / Sayap",
-    desc: "Pertumbuhan, perkembangan, dan kebebasan untuk berkreasi.",
+    title: "Wing & Leaf",
+    desc: "Represents organic growth, evolutionary momentum, and boundless creative freedom.",
     color: "#60A5FA"
   },
   {
-    title: "Arah ke Depan",
-    desc: "Semangat, energi, peluang baru, dan keberanian untuk melangkah.",
+    title: "Forward Drive",
+    desc: "Embodies passion, relentless energy, breakthrough opportunities, and bold courage.",
     color: "#FF8A3D"
   },
   {
-    title: "Bintang Inovasi",
-    desc: "Visi besar, inovasi berkelanjutan, dan dampak positif untuk banyak orang.",
+    title: "Innovation Star",
+    desc: "Marks ambitious vision, continuous technological evolution, and lasting positive impact.",
     color: "#38BDF8"
   }
 ];
 
-// Palet Warna Resmi FERNOVA
+// Official Color Palette
 const brandPalette = [
-  { name: "Midnight Blue", hex: "#0B1F44", desc: "Profesional • Kepercayaan • Stabilitas", bg: "#0B1F44" },
-  { name: "Nova Blue", hex: "#3B82F6", desc: "Inovasi • Teknologi • Kreativitas", bg: "#3B82F6" },
-  { name: "Soft Orange", hex: "#FF8A3D", desc: "Energi • Semangat • Peluang Baru", bg: "#FF8A3D" },
-  { name: "Light Gray", hex: "#E5E7EB", desc: "Keseimbangan • Modern • Fleksibilitas", bg: "#E5E7EB" },
-  { name: "Charcoal", hex: "#1F2937", desc: "Kekuatan • Elegan • Serius", bg: "#1F2937" }
+  { name: "Midnight Blue", hex: "#0B1F44", desc: "Professionalism • Trust • Stability", bg: "#0B1F44" },
+  { name: "Nova Blue", hex: "#3B82F6", desc: "Innovation • Technology • Creativity", bg: "#3B82F6" },
+  { name: "Soft Orange", hex: "#FF8A3D", desc: "Energy • Passion • Opportunity", bg: "#FF8A3D" },
+  { name: "Light Gray", hex: "#E5E7EB", desc: "Balance • Modernism • Fluidity", bg: "#E5E7EB" },
+  { name: "Charcoal", hex: "#1F2937", desc: "Strength • Elegance • Authority", bg: "#1F2937" }
 ];
 
-// Data Mockup Interaktif untuk Gambaran Website Real-time
+// Interactive Real-Time Website Mockup Presets
 const previewPresets: Record<string, {
   title: string;
   bio: string;
@@ -158,72 +158,72 @@ const previewPresets: Record<string, {
 }> = {
   developer: {
     title: "Fullstack Web & Mobile Developer",
-    bio: "Membangun solusi digital modern berkinerja tinggi dengan arsitektur web terkini, clean code, dan pengalaman interaktif berdaya jangkau luas.",
+    bio: "Building high-performance modern digital solutions with cutting-edge web architecture, clean code, and engaging user experiences.",
     tagline: "VERIFIED // FULLSTACK DEVELOPER",
     skills: ["React & Next.js", "TypeScript", "Node.js", "Cloud Architecture", "Tailwind CSS"],
     projects: [
-      { title: "SaaS Analytics Dashboard", desc: "Visualisasi metrik real-time & grafik transaksi.", tag: "Next.js • SaaS" },
-      { title: "E-Commerce Digital Store", desc: "Checkout payment gateway instan & auto-invoice.", tag: "Fullstack • Stripe" }
+      { title: "SaaS Analytics Dashboard", desc: "Real-time metrics visualization & transaction streams.", tag: "Next.js • SaaS" },
+      { title: "E-Commerce Digital Store", desc: "Instant payment gateway checkout & automated invoicing.", tag: "Fullstack • Stripe" }
     ],
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
     accent: "#3B82F6"
   },
   designer: {
     title: "Senior UI/UX & Brand Director",
-    bio: "Merancang antarmuka visual bernilai estetika tinggi, sistem desain modular, dan pengalaman digital berpusat pada kenyamanan pengguna.",
+    bio: "Crafting aesthetically elevated visual interfaces, scalable design systems, and human-centric digital experiences.",
     tagline: "AWWWARDS STYLE // UI/UX DESIGNER",
     skills: ["Figma Systems", "Design Systems", "3D Blender", "Interactive Prototyping", "Branding"],
     projects: [
-      { title: "Luxe Mobile Banking UI", desc: "Redesain menyeluruh aplikasi perbankan digital.", tag: "Figma • Mobile UI" },
-      { title: "Brand Identity Guideline", desc: "Panduan identitas visual komprehensif startup.", tag: "Branding • 3D" }
+      { title: "Luxe Mobile Banking UI", desc: "End-to-end redesign for next-gen digital banking.", tag: "Figma • Mobile UI" },
+      { title: "Brand Identity Guideline", desc: "Comprehensive visual identity and 3D design manual.", tag: "Branding • 3D" }
     ],
     avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
     accent: "#EC4899"
   },
   creator: {
-    title: "Multimedia Producer & Content Creator",
-    bio: "Memproduksi video sinematik berkualitas tinggi, motion graphics dinamis, dan narasi visual kreatif yang memikat audiens digital.",
+    title: "Multimedia Producer & Content Director",
+    bio: "Producing broadcast-grade cinematic videos, dynamic motion graphics, and compelling visual narratives for global digital audiences.",
     tagline: "CREATIVE // MULTIMEDIA PRODUCER",
     skills: ["DaVinci Resolve", "Premiere Pro", "Cinematography", "Color Grading", "Sound Design"],
     projects: [
-      { title: "Festival Musik Aftermovie 4K", desc: "Dokumentasi konser dengan grading sinematik.", tag: "Cinematic • 4K" },
-      { title: "Commercial Brand Campaign", desc: "Iklan komersial 60 detik dengan visual CGI.", tag: "Commercial • Motion" }
+      { title: "Live Music Festival Aftermovie 4K", desc: "Concert documentary with cinematic color grading.", tag: "Cinematic • 4K" },
+      { title: "Commercial Brand Campaign", desc: "60-second commercial spot with CGI & motion graphics.", tag: "Commercial • Motion" }
     ],
     avatar: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80",
     accent: "#F59E0B"
   },
   business: {
     title: "Founder & Digital Business Strategist",
-    bio: "Membimbing akselerasi bisnis modern, optimalisasi operasional, dan pertumbuhan pasar digital melalui integrasi teknologi tepat sasaran.",
+    bio: "Driving modern enterprise acceleration, operational excellence, and digital market scalability through strategic technology integration.",
     tagline: "EXECUTIVE // BUSINESS LEADER",
     skills: ["Business Growth", "E-Commerce Strategy", "Financial Modeling", "Market Expansion", "Operations"],
     projects: [
-      { title: "Ekspansi Retail Omnichannel", desc: "Meningkatkan omzet bisnis 280% pasca transformasi.", tag: "Strategy • Growth" },
-      { title: "Distribusi FMCG Terpadu", desc: "Modernisasi rantai pasok dengan sistem digital.", tag: "Operations • Supply" }
+      { title: "Omnichannel Retail Expansion", desc: "Scaled business revenue by 280% post-transformation.", tag: "Strategy • Growth" },
+      { title: "Integrated FMCG Distribution", desc: "Supply chain modernization with real-time cloud data.", tag: "Operations • Supply" }
     ],
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
     accent: "#10B981"
   },
   photographer: {
     title: "Commercial & Fashion Photographer",
-    bio: "Menangkap momen esensial dan narasi visual mendalam melalui komposisi pencahayaan berstandar majalah editorial internasional.",
+    bio: "Capturing authentic essence and high-impact visual narratives through world-class studio lighting and editorial magazine standards.",
     tagline: "EDITORIAL // COMMERCIAL PHOTO",
     skills: ["Fashion Editorial", "Studio Lighting", "Commercial Portrait", "High-End Retouch", "Art Direction"],
     projects: [
-      { title: "Editorial Lookbook Haute Couture", desc: "Sesi pemotretan busana untuk publikasi global.", tag: "Fashion • Editorial" },
-      { title: "Arsitektur Residensial Tropis", desc: "Fotografi interior dan arsitektur hunian di Bali.", tag: "Architecture • Interior" }
+      { title: "Haute Couture Editorial Lookbook", desc: "Fashion photoshoot series for international publications.", tag: "Fashion • Editorial" },
+      { title: "Tropical Architecture Series", desc: "Interior and villa architectural photography in Bali.", tag: "Architecture • Interior" }
     ],
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
     accent: "#8B5CF6"
   },
   consultant: {
     title: "Corporate Advisor & Management Consultant",
-    bio: "Memberikan panduan strategis bagi perusahaan korporat, efisiensi operasional, dan transformasi model bisnis berdaya saing tinggi.",
+    bio: "Providing high-stakes strategic guidance, operational efficiency frameworks, and sustainable governance for modern enterprises.",
     tagline: "ADVISORY // MANAGEMENT CONSULTANT",
     skills: ["Strategic Advisory", "Corporate Governance", "Change Management", "M&A Advisory", "Risk Analysis"],
     projects: [
-      { title: "Restrukturisasi Korporat BUMN", desc: "Efisiensi alur kerja & mitigasi risiko komersial.", tag: "Advisory • Enterprise" },
-      { title: "Framework ESG & Sustainability", desc: "Penerapan tata kelola ramah lingkungan.", tag: "Governance • ESG" }
+      { title: "Enterprise Restructuring Program", desc: "Workflow optimization and commercial risk mitigation.", tag: "Advisory • Enterprise" },
+      { title: "ESG & Sustainability Framework", desc: "Implementation of global sustainability governance.", tag: "Governance • ESG" }
     ],
     avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
     accent: "#0EA5E9"
@@ -261,17 +261,17 @@ export default function Home() {
   ];
 
   const templateCategories = [
-    { key: "all", label: "Semua Template (10)" },
+    { key: "all", label: "All Templates (10)" },
     { key: "Startup & Tech", label: "Startup & SaaS" },
-    { key: "Agency & Kreatif", label: "Agency & Kreatif" },
+    { key: "Agency & Kreatif", label: "Agency & Creative" },
     { key: "Bisnis & Konsultan", label: "Corporate & Law" },
     { key: "E-Commerce", label: "E-Commerce Store" },
     { key: "Personal & Creator", label: "Personal Brand" },
-    { key: "Hospitality & F&B", label: "F&B & Resto" },
-    { key: "Properti & Arsitektur", label: "Properti & Arsitektur" },
-    { key: "Kesehatan & Wellness", label: "Klinik & Medis" },
+    { key: "Hospitality & F&B", label: "Dining & Hospitality" },
+    { key: "Properti & Arsitektur", label: "Real Estate & Architecture" },
+    { key: "Kesehatan & Wellness", label: "Clinic & Healthcare" },
     { key: "Event & Launch", label: "Event & Festival" },
-    { key: "Edukasi & LMS", label: "Edukasi & Kursus" }
+    { key: "Edukasi & LMS", label: "Academy & LMS" }
   ];
 
   const filteredTemplates = initialTemplatesData.filter((t) => {
@@ -290,7 +290,7 @@ export default function Home() {
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
-    setToastMessage(`Template "${template.name}" berhasil diunduh (.html)!`);
+    setToastMessage(`Template "${template.name}" successfully downloaded (.html)!`);
   };
 
   const handleDownloadMasterPack = () => {
@@ -317,7 +317,7 @@ export default function Home() {
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
-    setToastMessage("Manifest Master 10 Template Pack berhasil diunduh!");
+    setToastMessage("Master 10-Template Pack manifest successfully downloaded!");
   };
 
   const filteredProjects = portfolioItems.filter((project) => {
@@ -327,27 +327,27 @@ export default function Home() {
 
   const handleProjectAdded = (newProject: PortfolioItem) => {
     setPortfolioItems((prev) => [newProject, ...prev]);
-    setToastMessage(`Proyek "${newProject.title}" berhasil ditambahkan ke database!`);
+    setToastMessage(`Project "${newProject.title}" successfully added to the database!`);
   };
 
   const handleProductAdded = (newProduct: Product) => {
     setProducts((prev) => [newProduct, ...prev]);
-    setToastMessage(`Produk "${newProduct.name}" berhasil ditambahkan ke toko FERNOVA!`);
+    setToastMessage(`Product "${newProduct.name}" successfully added to the FERNOVA store!`);
   };
 
   const handleDeleteProduct = async (id: string, name: string) => {
-    if (!confirm(`Hapus produk "${name}" dari database?`)) return;
+    if (!confirm(`Delete product "${name}" from the database?`)) return;
     try {
       const res = await fetch(`/api/products?id=${id}`, { method: "DELETE" });
       const json = await res.json();
       if (json.success) {
         setProducts((prev) => prev.filter((p) => p.id !== id));
-        setToastMessage(`Produk "${name}" telah dihapus.`);
+        setToastMessage(`Product "${name}" has been deleted.`);
       } else {
-        alert(json.error || "Gagal menghapus produk");
+        alert(json.error || "Failed to delete product");
       }
     } catch {
-      alert("Terjadi kesalahan saat menghapus");
+      alert("An error occurred while deleting the product");
     }
   };
 
@@ -479,12 +479,12 @@ export default function Home() {
             </div>
 
             <h1 className="hero-headline">
-              Your Ideas Today, <br />
-              <span className="hero-headline-gradient">A Brighter Tomorrow.</span>
+              Transform Ideas <br />
+              <span className="hero-headline-gradient">into Digital Empires.</span>
             </h1>
 
             <p className="hero-lead-text">
-              Kreator Multimedia, Pengembang Web, dan Produser Acara yang memadukan arsitektur digital modern dan seni visual ke dalam ekosistem terpadu <strong>FERNOVA</strong>.
+              Multimedia Producer, Fullstack Web Developer, and Show Director fusing next-generation web architectures and cinematic visual storytelling into the unified <strong>FERNOVA</strong> ecosystem.
             </p>
 
             <div className="hero-bilingual-pill">
@@ -502,12 +502,12 @@ export default function Home() {
                 className="hero-btn-primary"
               >
                 <Sparkles size={16} />
-                <span>Buat Website 1-Klik</span>
+                <span>1-Click Website Studio</span>
                 <ArrowRight size={15} />
               </button>
               <a className="hero-btn-secondary" href="#portfolio">
                 <Play size={13} fill="currentColor" />
-                <span>Eksplor Karya</span>
+                <span>Explore Works</span>
               </a>
             </div>
 
@@ -515,18 +515,18 @@ export default function Home() {
             <div className="hero-stats-row">
               <div className="hero-stat-box">
                 <span className="stat-big">{portfolioItems.length}+</span>
-                <span className="stat-title">Proyek Terkurasi</span>
+                <span className="stat-title">Curated Projects</span>
                 <span className="stat-sub">Web, 3D &amp; Multimedia</span>
               </div>
               <div className="hero-stat-box">
                 <span className="stat-big">{products.length}+</span>
-                <span className="stat-title">Produk Digital</span>
-                <span className="stat-sub">Siap Pakai di Store</span>
+                <span className="stat-title">Digital Products</span>
+                <span className="stat-sub">Ready in Store</span>
               </div>
               <div className="hero-stat-box highlight">
                 <span className="stat-big">09/9</span>
-                <span className="stat-title">Layanan Ekosistem</span>
-                <span className="stat-sub">Solusi Lengkap FERNOVA</span>
+                <span className="stat-title">Ecosystem Services</span>
+                <span className="stat-sub">Full FERNOVA Solutions</span>
               </div>
             </div>
           </div>
@@ -573,9 +573,9 @@ export default function Home() {
                 type="button"
                 onClick={() => setPortraitPose(p => p === "gemini" ? "red" : "gemini")}
                 className="hud-toggle-btn"
-                title="Ganti filter pose pencahayaan studio"
+                title="Switch studio lighting pose"
               >
-                ✦ {portraitPose === "gemini" ? "Gaya Cyber Red" : "Gaya Natural HD"}
+                ✦ {portraitPose === "gemini" ? "Cyber Red Style" : "Natural HD Style"}
               </button>
             </div>
 
@@ -588,7 +588,7 @@ export default function Home() {
               <h2 className="nameplate-creator-name">FERDINAND LEANDRO</h2>
               <div className="nameplate-footer-row">
                 <span>费迪南 · 莱安德罗</span>
-                <span className="nameplate-hint">✦ Arahkan kursor / klik untuk ganti gaya</span>
+                <span className="nameplate-hint">✦ Hover / click to switch style</span>
               </div>
             </div>
           </motion.div>
@@ -598,10 +598,10 @@ export default function Home() {
         <div className="hero-bottom-bar">
           <div className="scroll-hint">
             <ArrowDownRight size={14} />
-            <span>SCROLL KE BAWAH UNTUK JELAJAHI ARSIP</span>
+            <span>SCROLL TO EXPLORE ARCHIVE</span>
           </div>
           <div className="hero-disciplines">
-            <span>WEBSITE</span> • <span>DIGITAL PRODUCT</span> • <span>MULTIMEDIA</span> • <span>EVENT ORGANIZER</span>
+            <span>WEBSITE</span> • <span>DIGITAL PRODUCT</span> • <span>MULTIMEDIA</span> • <span>EVENT DIRECTION</span>
           </div>
         </div>
       </section>
@@ -612,9 +612,9 @@ export default function Home() {
           {[1, 2].map((k) => (
             <div key={k} style={{ display: "flex", gap: "36px" }}>
               <span className="marquee-item"><span className="spark">✦</span> FERNOVA DIGITAL ECOSYSTEM</span>
-              <span className="marquee-item"><span className="spark">✦</span> YOUR IDEAS TODAY, A BRIGHTER TOMORROW</span>
+              <span className="marquee-item"><span className="spark">✦</span> TRANSFORM IDEAS INTO DIGITAL EMPIRES</span>
               <span className="marquee-item"><span className="spark">✦</span> IDEAS • CRAFT • EVOLVE</span>
-              <span className="marquee-item"><span className="spark">✦</span> SATU NAMA, BANYAK KEMUNGKINAN</span>
+              <span className="marquee-item"><span className="spark">✦</span> ONE NAME, INFINITE POSSIBILITIES</span>
               <span className="marquee-item"><span className="spark">✦</span> DIGITAL IDEAS, REAL IMPACT</span>
               <span className="marquee-item"><span className="spark">✦</span> 费迪南 · 莱安德罗</span>
             </div>
@@ -658,11 +658,11 @@ export default function Home() {
           {/* Dossier Information */}
           <div className="dossier-info">
             <div className="dossier-top">
-              <span className="kicker">IDENTITY // 个人档案</span>
+              <span className="kicker">IDENTITY // CREATOR DOSSIER</span>
               <h3>Ferdinand Leandro</h3>
               <div className="dossier-chinese">费迪南 · 莱安德罗</div>
               <p className="dossier-bio">
-                Memadukan <b>rekayasa teknologi, estetika visual 3D, dan manajemen panggung</b> untuk mengubah ide abstrak menjadi karya digital yang berdaya sentuh tinggi. Bergerak di persimpangan antara kode modern dan produksi kreatif.
+                Synthesizing <b>technological architecture, 3D visual aesthetics, and live show direction</b> to transform abstract concepts into tangible digital experiences. Operating at the cutting edge of modern code and creative production.
               </p>
 
               <div className="tech-pills" style={{ marginTop: "14px" }}>
@@ -674,15 +674,15 @@ export default function Home() {
 
             <div className="dossier-grid">
               <div className="dossier-stat-item">
-                <span>Disiplin Utama</span>
-                <strong>Fullstack & 3D</strong>
+                <span>Primary Discipline</span>
+                <strong>Fullstack &amp; 3D Web</strong>
               </div>
               <div className="dossier-stat-item">
-                <span>Peran &amp; Studio</span>
+                <span>Role &amp; Studio</span>
                 <strong>Founder &amp; Creative Director</strong>
               </div>
               <div className="dossier-stat-item">
-                <span>Lokasi Operasional</span>
+                <span>Operational Base</span>
                 <strong>Indonesia 🇮🇩</strong>
               </div>
             </div>
@@ -697,33 +697,33 @@ export default function Home() {
           <div className="quick-generator-sidebar">
             <div className="eyebrow" style={{ borderColor: "rgba(59, 130, 246, 0.4)", background: "rgba(59, 130, 246, 0.08)", color: "#93c5fd" }}>
               <span className="eyebrow-dot" style={{ background: "#3b82f6", boxShadow: "0 0 12px #3b82f6" }} />
-              LAYANAN UTAMA FERNOVA <span className="eyebrow-cross">×</span> 1-CLICK WEB STUDIO
+              FERNOVA CORE CAPABILITY <span className="eyebrow-cross">×</span> 1-CLICK WEB STUDIO
             </div>
 
             <h2 style={{ fontSize: "clamp(30px, 3.8vw, 48px)", fontWeight: 800, lineHeight: 1.1, margin: "18px 0 14px", color: "#fff", letterSpacing: "-1.2px" }}>
-              Buat Website Pribadi Anda <br />
+              Build Your Personal Website <br />
               <span className="gradient-highlight" style={{ background: "linear-gradient(110deg, #3b82f6 0%, #60a5fa 35%, #ff8a3d 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
-                Hanya Dalam 1 Klik.
+                In Just 1 Click.
               </span>
             </h2>
 
             <p style={{ color: "#94a3b8", fontSize: "13.5px", lineHeight: 1.75, maxWidth: "500px", margin: "0 0 20px" }}>
-              Ketik nama dan pilih profesi Anda di bawah — gambaran website di samping akan langsung ter-generate secara real-time. Siap dikustomisasi penuh dan dideploy bersama FERNOVA.
+              Type your name and select your profession below — the live website mockup on the right generates in real time. Fully customizable and ready to deploy with FERNOVA.
             </p>
 
             {/* Step 1: Pick Category */}
             <div style={{ marginBottom: "16px" }}>
               <label style={{ display: "block", fontSize: "11px", color: "#e2e8f0", marginBottom: "8px", fontWeight: 700 }}>
-                1. Pilih Kategori Profesi:
+                1. Select Profession Category:
               </label>
               <div style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "8px" }}>
                 {[
                   { id: "developer", label: "💻 Developer", sub: "Web & Apps" },
                   { id: "designer", label: "🎨 Designer", sub: "UI/UX & Brand" },
                   { id: "creator", label: "🎥 Creator", sub: "Video & Media" },
-                  { id: "business", label: "💼 Bisnis", sub: "Toko & Scale" },
-                  { id: "photographer", label: "📷 Fotografer", sub: "Studio & Mode" },
-                  { id: "consultant", label: "📊 Konsultan", sub: "Coach & Advisory" }
+                  { id: "business", label: "💼 Business", sub: "Founder & Scale" },
+                  { id: "photographer", label: "📷 Photographer", sub: "Studio & Fashion" },
+                  { id: "consultant", label: "📊 Consultant", sub: "Coach & Advisory" }
                 ].map((item) => (
                   <button
                     key={item.id}
@@ -752,13 +752,13 @@ export default function Home() {
             {/* Step 2: Name Input */}
             <div style={{ marginBottom: "20px" }}>
               <label style={{ display: "block", fontSize: "11px", color: "#e2e8f0", marginBottom: "8px", fontWeight: 700 }}>
-                2. Masukkan Nama Lengkap Anda:
+                2. Enter Your Full Name:
               </label>
               <input
                 type="text"
                 value={quickBuilderName}
                 onChange={(e) => setQuickBuilderName(e.target.value)}
-                placeholder="Ketik nama Anda (Contoh: Alex Pratama)..."
+                placeholder="Type your name (e.g. Alex Pratama)..."
                 style={{
                   width: "100%",
                   padding: "12px 14px",
@@ -788,12 +788,12 @@ export default function Home() {
                   gap: "9px"
                 }}
               >
-                <Sparkles size={17} /> Buka Studio Builder Lengkap (1-Klik) <ArrowRight size={16} />
+                <Sparkles size={17} /> Open Full 1-Click Studio Builder <ArrowRight size={16} />
               </button>
 
               <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", fontSize: "10.5px", color: "#64748b", padding: "0 4px" }}>
-                <span>✓ Pratinjau Real-Time di Sebelah Kanan</span>
-                <span>✓ 100% Siap Dikustomisasi</span>
+                <span>✓ Real-time Live Preview on the Right</span>
+                <span>✓ 100% Fully Customizable</span>
               </div>
             </div>
           </div>
@@ -842,11 +842,11 @@ export default function Home() {
                       <span className="brand-title">{displayName}</span>
                     </div>
                     <div className="site-links">
-                      <span>Proyek</span>
-                      <span>Keahlian</span>
-                      <span>Tentang</span>
+                      <span>Projects</span>
+                      <span>Skills</span>
+                      <span>About</span>
                       <span className="contact-pill" style={{ borderColor: `${curMockup.accent}60`, color: curMockup.accent }}>
-                        Kontak
+                        Contact
                       </span>
                     </div>
                   </div>
@@ -859,7 +859,7 @@ export default function Home() {
                       </div>
 
                       <h1 className="mockup-hero-headline">
-                        Halo, Saya <span style={{ color: curMockup.accent }}>{displayName}</span>
+                        Hello, I&apos;m <span style={{ color: curMockup.accent }}>{displayName}</span>
                       </h1>
 
                       <div className="mockup-hero-sub">
@@ -877,14 +877,14 @@ export default function Home() {
                           style={{ background: curMockup.accent }}
                           onClick={() => setIsBuilderOpen(true)}
                         >
-                          Hubungi via WhatsApp →
+                          Connect via WhatsApp →
                         </button>
                         <button
                           type="button"
                           className="mockup-btn-secondary"
                           onClick={() => setIsBuilderOpen(true)}
                         >
-                          Kirim Email
+                          Send Email
                         </button>
                       </div>
                     </div>
@@ -904,7 +904,7 @@ export default function Home() {
                   {/* Skills Pills Section */}
                   <div className="mockup-skills-section">
                     <div className="section-label" style={{ color: curMockup.accent }}>
-                      KEAHLIAN &amp; LAYANAN UTAMA
+                      CORE EXPERTISE &amp; SERVICES
                     </div>
                     <div className="skills-pill-wrap">
                       {curMockup.skills.map((skill) => (
@@ -918,7 +918,7 @@ export default function Home() {
                   {/* Bento Featured Projects */}
                   <div className="mockup-projects-section">
                     <div className="section-label" style={{ color: curMockup.accent }}>
-                      PROYEK PILIHAN
+                      FEATURED PROJECTS
                     </div>
                     <div className="bento-grid">
                       {curMockup.projects.map((proj, idx) => (
@@ -938,14 +938,14 @@ export default function Home() {
                   <div className="mockup-bottom-cta-strip">
                     <div className="cta-strip-text">
                       <span className="star-icon">✦</span>
-                      <span>Suka dengan gambaran website ini? Buka studio untuk kustomisasi font, tema, dan proyek Anda!</span>
+                      <span>Loving this website look? Launch the studio to customize fonts, colors, and showcase your own projects!</span>
                     </div>
                     <button
                       type="button"
                       onClick={() => setIsBuilderOpen(true)}
                       className="cta-strip-btn"
                     >
-                      Kustomisasi di Studio →
+                      Customize in Studio →
                     </button>
                   </div>
                 </div>
@@ -970,33 +970,33 @@ export default function Home() {
               <span>FERNOVA TEMPLATE PACK // 10-IN-1 MASTER BUNDLE</span>
             </div>
             <h2 style={{ fontSize: "38px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.15, margin: "0 0 10px" }}>
-              10 Template Website Bebas <br />
-              <span className="gradient-text">Profesional Siap Pakai.</span>
+              10 Versatile Website Templates <br />
+              <span className="gradient-text">Commercial &amp; Ready to Deploy.</span>
             </h2>
             <p style={{ color: "#94a3b8", fontSize: "14px", maxWidth: "680px", lineHeight: "1.7", margin: 0 }}>
-              Selain membuat website dari nol, FERNOVA menyediakan <strong>Koleksi Template Siap Pakai</strong> untuk berbagai industri. 100% responsif, kode mandiri HTML5 + Tailwind CSS, siap diunduh, atau langsung dikustomisasi dalam 1 klik.
+              Beyond bespoke engineering from scratch, FERNOVA provides a <strong>Curated Collection of Production-Ready Templates</strong> for modern industries. 100% responsive, standalone HTML5 + Tailwind CSS, ready for instant download or 1-click studio customization.
             </p>
           </div>
 
           <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap" }}>
             <a
               href={`https://wa.me/6281234567890?text=${encodeURIComponent(
-                "Halo FERNOVA Studio! Saya ingin memesan FERNOVA Master 10-in-1 Website Template Pack seharga Rp 299.000."
+                "Hello FERNOVA Studio! I would like to order the FERNOVA Master 10-in-1 Website Template Pack for IDR 299,000."
               )}`}
               target="_blank"
               rel="noreferrer"
               className="button button-primary-glow"
-              title="Beli paket lengkap 10 template website berlisensi resmi"
+              title="Purchase full commercial licensed 10-in-1 website template bundle"
             >
-              Beli 10-in-1 Master Pack (Rp 299.000) →
+              Buy 10-in-1 Master Pack (IDR 299,000) →
             </a>
             <a
-              href="https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20ingin%20konsultasi%20pembelian%20dan%20kustomisasi%20Website%20Template%20Pack"
+              href="https://wa.me/6281234567890?text=Hello%20FERNOVA,%20I%20would%20like%20to%20inquire%20about%20the%20Website%20Template%20Pack%20and%20customization%20services."
               target="_blank"
               rel="noreferrer"
               className="button button-outline"
             >
-              Tanya via WhatsApp <ArrowRight size={15} />
+              Consult via WhatsApp <ArrowRight size={15} />
             </a>
           </div>
         </div>
@@ -1007,39 +1007,39 @@ export default function Home() {
             <span className="master-pack-tag">✦ ALL-IN-ONE BUNDLE ACCESS</span>
             <h3 className="master-pack-title">FERNOVA Master Website Template Pack (10-in-1)</h3>
             <p className="master-pack-desc">
-              Dapatkan akses komersial ke seluruh 10 template profesional: SaaS &amp; AI, Creative Agency, Executive Law/Finance, Modern E-Commerce, Creator Portfolio, Gourmet Dining, Luxury Real Estate, Medical Clinic, High-Energy Event, dan Online Academy.
+              Unlock full commercial access to all 10 industry-grade templates: SaaS &amp; AI, Creative Agency, Executive Law/Finance, Modern E-Commerce, Creator Portfolio, Gourmet Dining, Luxury Real Estate, Medical Clinic, High-Energy Event, and Online Academy.
             </p>
             <div className="master-pack-perks">
               <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 10 Standalone HTML5 Files</span>
               <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 100% Mobile &amp; Desktop Responsive</span>
-              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Lisensi Komersial &amp; Bisnis Resmi</span>
-              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Siap Langsung Dideploy / Dikustomisasi</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Official Commercial &amp; Business License</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Instant Deployment &amp; Studio Customization Ready</span>
             </div>
           </div>
           <div className="master-pack-right">
             <div className="master-pack-stats-row">
               <div className="master-pack-stat-badge">
                 <span className="stat-num">10</span>
-                <span className="stat-label">Template Niche</span>
+                <span className="stat-label">Niche Templates</span>
               </div>
               <div className="master-pack-stat-badge">
-                <span className="stat-num" style={{ color: "#34d399", fontSize: "21px" }}>Rp 299rb</span>
-                <span className="stat-label">Paket Hemat</span>
+                <span className="stat-num" style={{ color: "#34d399", fontSize: "21px" }}>IDR 299k</span>
+                <span className="stat-label">Bundle Deal</span>
               </div>
             </div>
             <div style={{ fontSize: "10.5px", color: "#94a3b8", textAlign: "center", marginTop: "-2px" }}>
-              <span style={{ textDecoration: "line-through", color: "#ef4444" }}>Rp 1.550.000</span> (Hemat 80%)
+              <span style={{ textDecoration: "line-through", color: "#ef4444" }}>IDR 1,550,000</span> (Save 80%)
             </div>
             <a
               href={`https://wa.me/6281234567890?text=${encodeURIComponent(
-                "Halo FERNOVA Studio! Saya ingin membeli FERNOVA Master 10-in-1 Website Template Pack seharga Rp 299.000 (Semua 10 Template Lengkap + Lisensi Komersial). Mohon info nomor rekening/metode pembayaran dan pengiriman paket ZIP lengkapnya."
+                "Hello FERNOVA Studio! I would like to purchase the FERNOVA Master 10-in-1 Website Template Pack for IDR 299,000 (All 10 Full Templates + Commercial License). Please send payment details and complete package access."
               )}`}
               target="_blank"
               rel="noreferrer"
               className="button button-primary-glow"
               style={{ width: "100%", justifyContent: "center", padding: "12px 14px", fontSize: "12px" }}
             >
-              Order Master Pack Sekarang →
+              Order Master Pack Now →
             </a>
           </div>
         </div>
@@ -1123,7 +1123,7 @@ export default function Home() {
                     onClick={() => setSelectedTemplate(tpl)}
                     className="button button-small button-outline"
                     style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
-                    title="Pratinjau langsung di berbagai ukuran layar"
+                    title="Live interactive preview across screen sizes"
                   >
                     <Eye size={13} /> Preview
                   </button>
@@ -1135,14 +1135,14 @@ export default function Home() {
                     }}
                     className="button button-small button-outline"
                     style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
-                    title="Buka template ini di FERNOVA Web Studio"
+                    title="Open template in FERNOVA Web Studio"
                   >
-                    <Sparkles size={13} /> Kustom
+                    <Sparkles size={13} /> Customize
                   </button>
 
                   <a
                     href={`https://wa.me/6281234567890?text=${encodeURIComponent(
-                      `Halo FERNOVA Studio! Saya ingin membeli Lisensi Resmi Template "${tpl.name}" seharga ${tpl.price}. Mohon petunjuk pembayaran & pengiriman filenya.`
+                      `Hello FERNOVA Studio! I want to purchase an Official License for "${tpl.name}" (${tpl.price}). Please provide payment instructions & instant delivery.`
                     )}`}
                     target="_blank"
                     rel="noreferrer"
@@ -1158,7 +1158,7 @@ export default function Home() {
                       border: "none",
                       boxShadow: "0 4px 14px rgba(255, 138, 61, 0.3)"
                     }}
-                    title="Beli lisensi template resmi ini via WhatsApp"
+                    title="Purchase official template license via WhatsApp"
                   >
                     Order ({tpl.price}) →
                   </a>
@@ -1173,16 +1173,16 @@ export default function Home() {
       <section className="section-shell section-block" id="portfolio">
         <div className="section-heading">
           <div>
-            <span className="kicker">01 / SELECTED WORK & ARCHIVE</span>
+            <span className="kicker">01 / SELECTED WORK &amp; ARCHIVE</span>
             <h2>Ideas made<br /><span className="muted">tangible.</span></h2>
           </div>
           <div style={{ display: "flex", gap: "10px", alignItems: "center" }}>
             <button
               className="button button-small button-outline"
               onClick={() => setIsAddProjectOpen(true)}
-              title="Tambah proyek baru ke database portofolio"
+              title="Add new project to portfolio database"
             >
-              <Plus size={14} /> Tambah Portofolio
+              <Plus size={14} /> Add Project
             </button>
             <a href="#contact" className="text-link" style={{ marginLeft: "10px" }}>
               Discuss a project <ArrowUpRightIcon />
@@ -1193,7 +1193,7 @@ export default function Home() {
         {/* Category Filters */}
         <div className="filter-bar">
           {[
-            { key: "all", label: "Semua Karya" },
+            { key: "all", label: "All Works" },
             { key: "web", label: "Web & App Development" },
             { key: "multimedia", label: "Multimedia & Video" },
             { key: "design", label: "Creative Design" },
@@ -1214,8 +1214,8 @@ export default function Home() {
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <FolderKanban size={16} style={{ color: "var(--orange)" }} />
             <p>
-              Menampilkan <b>{filteredProjects.length}</b> proyek aktif dari <code>data/portfolio.json</code>.
-              File gambar lokal dapat ditaruh di folder <code>public/images/portfolio/</code>.
+              Displaying <b>{filteredProjects.length}</b> active projects from <code>data/portfolio.json</code>.
+              Local media assets can be stored in <code>public/images/portfolio/</code>.
             </p>
           </div>
           <button
@@ -1232,7 +1232,7 @@ export default function Home() {
               gap: "4px"
             }}
           >
-            <Plus size={14} /> Tambah Proyek
+            <Plus size={14} /> Add Project
           </button>
         </div>
 
@@ -1302,30 +1302,30 @@ export default function Home() {
                 <FernovaLogo size={56} />
                 <div>
                   <h2 style={{ margin: 0 }}>
-                    Lebih dari Sekadar Toko,<br />
-                    <span className="gradient-fernova">Ini Adalah Ruang untuk Berkembang.</span>
+                    More Than a Studio,<br />
+                    <span className="gradient-fernova">A Space for Continuous Evolution.</span>
                   </h2>
                 </div>
               </div>
 
               <div className="fernova-quote-box">
                 &ldquo;Your Ideas Today, A Brighter Tomorrow.&rdquo;
-                <span>Satu Nama, Banyak Kemungkinan.</span>
+                <span>One Name, Infinite Possibilities.</span>
               </div>
 
               <p className="fernova-body-copy">
-                <strong>FERNOVA</strong> adalah ekosistem digital yang menghadirkan berbagai layanan dan produk, mulai dari pembuatan website, modul digital, desain, editing, multimedia, event organizer, hingga berbagai kebutuhan digital lainnya.
+                <strong>FERNOVA</strong> is a unified digital ecosystem providing end-to-end creative and engineering solutions: bespoke web and app architecture, digital modules, UI/UX systems, post-production multimedia, live event management, and scalable commerce.
               </p>
               <p className="fernova-body-copy" style={{ marginTop: "-8px" }}>
-                Dengan pengalaman, kreativitas, dan inovasi, FERNOVA hadir untuk menjadi solusi yang relevan, praktis, dan bernilai bagi setiap individu maupun bisnis.
+                Powered by seasoned craftsmanship, creative intuition, and forward-looking innovation, FERNOVA delivers tangible, high-value impact for ambitious individuals and visionary enterprises.
               </p>
 
               <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "18px" }}>
                 <a href="#services" className="button">
-                  Jelajahi 9 Layanan Utama <ArrowRight size={16} />
+                  Explore 9 Core Services <ArrowRight size={16} />
                 </a>
                 <a href="#store" className="button button-outline">
-                  <ShoppingBag size={15} /> Kunjungi Toko Digital
+                  <ShoppingBag size={15} /> Visit Digital Store
                 </a>
               </div>
             </div>
@@ -1349,7 +1349,7 @@ export default function Home() {
               </div>
 
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "12px" }}>
-                <span className="kicker" style={{ color: "#3B82F6", fontSize: "10px" }}>FILOSOFI IDENTITAS LOGO RESMI</span>
+                <span className="kicker" style={{ color: "#3B82F6", fontSize: "10px" }}>OFFICIAL IDENTITY PHILOSOPHY</span>
                 <span style={{ fontSize: "10px", color: "#60A5FA", fontFamily: "'Space Grotesk', monospace" }}>BRAND CORE</span>
               </div>
               <div className="philosophy-grid">
@@ -1366,7 +1366,7 @@ export default function Home() {
               {/* Color Palette (Palet Warna) */}
               <div className="brand-palette-section" style={{ marginTop: "18px" }}>
                 <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-                  <span className="kicker" style={{ fontSize: "9px", color: "#FF8A3D" }}>PALET WARNA RESMI</span>
+                  <span className="kicker" style={{ fontSize: "9px", color: "#FF8A3D" }}>OFFICIAL COLOR PALETTE</span>
                   <span style={{ fontSize: "9px", color: "#64748B", fontFamily: "monospace" }}>HEX PALETTE</span>
                 </div>
                 <div className="palette-swatches">
@@ -1387,11 +1387,11 @@ export default function Home() {
           <div className="fernova-services-section" id="services">
             <div className="services-heading-bar">
               <div>
-                <span className="kicker" style={{ color: "#FF8A3D" }}>LAYANAN UTAMA FERNOVA</span>
-                <h3>Solusi Komprehensif Ekosistem Digital</h3>
+                <span className="kicker" style={{ color: "#FF8A3D" }}>FERNOVA CORE CAPABILITIES</span>
+                <h3>Comprehensive Digital Ecosystem Solutions</h3>
               </div>
               <span style={{ fontSize: "11px", color: "#94A3B8" }}>
-                09 Layanan Terintegrasi Siap Kolaborasi
+                09 Integrated Disciplines Ready for Collaboration
               </span>
             </div>
 
@@ -1426,7 +1426,7 @@ export default function Home() {
           {/* Bottom Official Category Ribbon */}
           <div className="category-ribbon">
             <span>WEBSITE &bull; DIGITAL PRODUCT &bull; CREATIVE MEDIA &bull; EVENT ORGANIZER &bull; DIGITAL MARKETPLACE &bull; AND MORE</span>
-            <strong>&ldquo;Satu Nama, Banyak Kemungkinan.&rdquo;</strong>
+            <strong>&ldquo;One Name, Infinite Possibilities.&rdquo;</strong>
           </div>
         </div>
       </section>
@@ -1435,19 +1435,19 @@ export default function Home() {
       <section className="section-shell section-block store-section" id="store">
         <div className="section-heading">
           <div>
-            <span className="kicker">03 / THE DIGITAL STORE & DATABASE</span>
+            <span className="kicker">03 / THE DIGITAL STORE &amp; DATABASE</span>
             <h2>Useful things.<br /><span className="muted">Made with intent.</span></h2>
           </div>
           <div style={{ display: "flex", gap: "10px", alignItems: "center" }}>
             <button
               className="button button-small"
               onClick={() => setIsAddProductOpen(true)}
-              title="Tambah produk baru ke katalog dan database"
+              title="Add new product to catalog and database"
             >
-              <Plus size={14} /> Tambah Produk Fernova
+              <Plus size={14} /> Add Product
             </button>
             <span className="store-note" style={{ marginLeft: "6px" }}>
-              <ShoppingBag size={17} /> {products.length} PRODUK TERSIMPAN
+              <ShoppingBag size={17} /> {products.length} PRODUCTS IN CATALOG
             </span>
           </div>
         </div>
@@ -1457,7 +1457,7 @@ export default function Home() {
           <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
             <ShieldCheck size={16} style={{ color: "var(--orange)" }} />
             <p>
-              Database Produk aktif: <code>data/products.json</code>. File gambar produk disimpan di folder <code>public/images/products/</code>.
+              Active Product Database: <code>data/products.json</code>. Product media stored in <code>public/images/products/</code>.
             </p>
           </div>
           <button
@@ -1474,7 +1474,7 @@ export default function Home() {
               gap: "4px"
             }}
           >
-            <Plus size={14} /> + Produk Baru
+            <Plus size={14} /> + New Product
           </button>
         </div>
 
@@ -1530,13 +1530,13 @@ export default function Home() {
                     className="button button-small"
                     style={{ flex: 1 }}
                   >
-                    {product.status === "available" ? "Pesan / Beli Sekarang" : "Hubungi Pre-Order"} <ArrowRight size={13} />
+                    {product.status === "available" ? "Order / Buy Now" : "Pre-Order Inquiry"} <ArrowRight size={13} />
                   </a>
                   <button
                     className="btn-delete-item"
                     onClick={() => handleDeleteProduct(product.id, product.name)}
-                    title="Hapus produk dari database"
-                    aria-label="Hapus produk"
+                    title="Delete product from database"
+                    aria-label="Delete product"
                   >
                     <Trash2 size={13} />
                   </button>
@@ -1547,7 +1547,7 @@ export default function Home() {
         </div>
 
         <p className="store-disclaimer">
-          Katalog ini tersinkronisasi otomatis dengan database backend. Anda dapat menambah, mengedit, atau menghapus item langsung dari web atau melalui file <code>data/products.json</code>.
+          This digital catalog synchronizes with the local database. You can add, inspect, or manage items directly through this interface or via <code>data/products.json</code>.
         </p>
       </section>
 
@@ -1583,7 +1583,7 @@ export default function Home() {
           <a href="https://instagram.com/" aria-label="Instagram"><Instagram size={17} /></a>
           <a href="mailto:hello@fernova.id" aria-label="Email"><Mail size={17} /></a>
         </div>
-        <small>© {new Date().getFullYear()} FERNOVA Digital Ecosystem. &ldquo;Satu Nama, Banyak Kemungkinan.&rdquo; All rights reserved.</small>
+        <small>© {new Date().getFullYear()} FERNOVA Digital Ecosystem. &ldquo;One Name, Infinite Possibilities.&rdquo; All rights reserved.</small>
       </footer>
     </main>
   );

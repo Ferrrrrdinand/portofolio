@@ -73,32 +73,32 @@ export const presets: Record<string, WebsiteData> = {
   developer: {
     name: "Alex Pratama",
     title: "Fullstack Web & Mobile Developer",
-    tagline: "Tersedia untuk proyek lepas & kolaborasi baru",
-    bio: "Membangun solusi digital modern berkinerja tinggi dengan arsitektur web terkini, clean code, dan pengalaman pengguna interaktif.",
-    aboutDetail: "Berpengalaman lebih dari 4 tahun dalam ekosistem JavaScript, TypeScript, React, Next.js, dan cloud backend. Senang memecahkan masalah arsitektur kompleks dan mengoptimalkan performa web hingga 99+ di Lighthouse.",
+    tagline: "Available for select freelance & architectural contracts",
+    bio: "Engineering modern, high-performance web applications with cutting-edge architectures, clean codebases, and immersive micro-interactions.",
+    aboutDetail: "Over 4 years of experience across TypeScript, React, Next.js, and cloud backend ecosystems. Passionate about solving complex architecture problems and tuning Lighthouse performance scores to 99+.",
     location: "Jakarta, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
     theme: "nova-dark",
     accentColor: "#3B82F6",
     fontFamily: "Space Grotesk",
     stats: [
-      { value: "4+", label: "Tahun Pengalaman" },
-      { value: "32+", label: "Proyek Selesai" },
-      { value: "100%", label: "Kepuasan Klien" }
+      { value: "4+", label: "Years Experience" },
+      { value: "32+", label: "Shipped Projects" },
+      { value: "100%", label: "Client Satisfaction" }
     ],
     services: ["Fullstack Web Development", "React & Next.js Architecture", "RESTful API & GraphQL", "Mobile App (React Native)", "Database & Cloud Scaling"],
     projects: [
-      { title: "SaaS Analytics Dashboard", desc: "Platform visualisasi metrik data real-time dengan latency ultra rendah.", tag: "Next.js • TypeScript • Tailwind", link: "https://example.com/demo1" },
-      { title: "E-Commerce Digital Store", desc: "Aplikasi belanja online interaktif dengan checkout pembayaran instan terintegrasi.", tag: "React • Supabase • Midtrans", link: "https://example.com/demo2" },
-      { title: "AI Content Automation Tool", desc: "Sistem otomasi pembuatan artikel dan konten media sosial berbasis generative AI.", tag: "OpenAI • Python • Fastify", link: "https://example.com/demo3" }
+      { title: "SaaS Analytics Dashboard", desc: "Real-time metrics visualization platform with ultra-low latency data pipelines.", tag: "Next.js • TypeScript • Tailwind", link: "https://example.com/demo1" },
+      { title: "E-Commerce Digital Store", desc: "Interactive storefront with instantaneous cart checkout and payment webhooks.", tag: "React • Supabase • Midtrans", link: "https://example.com/demo2" },
+      { title: "AI Content Automation Tool", desc: "Generative AI system for multi-channel article synthesis and social automation.", tag: "OpenAI • Python • Fastify", link: "https://example.com/demo3" }
     ],
     experiences: [
-      { period: "2023 — Sekarang", role: "Senior Fullstack Engineer", company: "Nova Labs Indonesia", desc: "Memimpin tim engineer dalam pengembangan platform e-commerce berkapasitas tinggi." },
-      { period: "2021 — 2023", role: "Frontend Web Developer", company: "PixelCraft Studio", desc: "Mengembangkan lebih dari 20 antarmuka web interaktif dengan performa optimal." }
+      { period: "2023 — Present", role: "Senior Fullstack Engineer", company: "Nova Labs Indonesia", desc: "Directing engineering teams building high-throughput commerce platforms." },
+      { period: "2021 — 2023", role: "Frontend Web Developer", company: "PixelCraft Studio", desc: "Engineered over 20 interactive web interfaces with sub-second paint times." }
     ],
     testimonials: [
-      { name: "Budi Santoso", role: "CEO at TechNusa", quote: "Alex menyelesaikan web app perusahaan kami 2 minggu lebih cepat dari estimasi dengan kualitas kode luar biasa." },
-      { name: "Jessica Tan", role: "Product Manager at FinSync", quote: "Kemampuan Alex memadukan estetika UI dengan logika backend yang solid sangat mengagumkan." }
+      { name: "Budi Santoso", role: "CEO at TechNusa", quote: "Alex delivered our core enterprise web app two weeks ahead of schedule with immaculate code quality." },
+      { name: "Jessica Tan", role: "Product Manager at FinSync", quote: "Alex's ability to blend pristine UI aesthetics with robust backend resilience is exceptional." }
     ],
     whatsapp: "6281234567890",
     email: "alex@example.com",
@@ -110,32 +110,32 @@ export const presets: Record<string, WebsiteData> = {
   designer: {
     name: "Clara Salsabila",
     title: "UI/UX Designer & Art Director",
-    tagline: "Membantu brand mentransformasi ide menjadi visual memukau",
-    bio: "Membantu brand, startup, dan kreator mentransformasikan ide kompleks menjadi desain visual elegan, intuitif, dan berdampak tinggi bagi audiens.",
-    aboutDetail: "Fokus pada human-centered design, micro-interactions, dan sistem desain yang scalable. Percaya bahwa produk digital terbaik lahir dari perpaduan fungsi yang presisi dan estetika yang bernyawa.",
+    tagline: "Translating bold ideas into unforgettable visual identities",
+    bio: "Guiding brands, startups, and creators in transforming nuanced concepts into elegant, intuitive, and conversion-engineered digital products.",
+    aboutDetail: "Focused on human-centered design, micro-interactions, and scalable design systems. Driven by the belief that standout digital products live at the confluence of precision engineering and soul.",
     location: "Bandung, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
     theme: "executive-navy",
     accentColor: "#FF8A3D",
     fontFamily: "Outfit",
     stats: [
-      { value: "5+", label: "Tahun di Desain" },
-      { value: "48+", label: "Brand Didesain" },
-      { value: "3x", label: "Penghargaan Desain" }
+      { value: "5+", label: "Years in Design" },
+      { value: "48+", label: "Brands Crafted" },
+      { value: "3x", label: "Design Awards" }
     ],
     services: ["UI/UX Mobile & Web App", "Design System & Figma Architecture", "Brand Identity & Guidelines", "Interactive Prototyping", "Pitch Deck & Presentation"],
     projects: [
-      { title: "Fintech Mobile Banking Experience", desc: "Redesain menyeluruh alur transfer uang, investasi mikro, dan tabungan otomatis.", tag: "Figma • User Research • iOS/Android", link: "https://example.com/fintech" },
-      { title: "Brand Identity Lifestyle Studio", desc: "Panduan identitas visual lengkap dari logo, typography, hingga packaging merchandise.", tag: "Branding • Art Direction • Typography", link: "https://example.com/branding" },
-      { title: "HealthTech Telemedicine Web App", desc: "Desain sistem konsultasi dokter daring yang ramah pengguna lanjut usia.", tag: "UX Research • Accessibility", link: "https://example.com/health" }
+      { title: "Fintech Mobile Banking Experience", desc: "End-to-end redesign of money transfers, micro-investments, and automated savings.", tag: "Figma • User Research • iOS/Android", link: "https://example.com/fintech" },
+      { title: "Brand Identity Lifestyle Studio", desc: "Comprehensive brand identity system from logomark to typography and physical packaging.", tag: "Branding • Art Direction • Typography", link: "https://example.com/branding" },
+      { title: "HealthTech Telemedicine Web App", desc: "Accessible telehealth consultation system tailored for elderly and high-stress care.", tag: "UX Research • Accessibility", link: "https://example.com/health" }
     ],
     experiences: [
-      { period: "2022 — Sekarang", role: "Lead Product Designer", company: "Creative Sparks Agency", desc: "Mengelola riset pengguna dan arahan visual untuk klien korporat nasional." },
-      { period: "2020 — 2022", role: "UI/UX Designer", company: "DigiVisi Studio", desc: "Merancang wireframe, mockup presisi tinggi, dan design library Figma." }
+      { period: "2022 — Present", role: "Lead Product Designer", company: "Creative Sparks Agency", desc: "Managing user research and visual art direction for tier-1 national enterprises." },
+      { period: "2020 — 2022", role: "UI/UX Designer", company: "DigiVisi Studio", desc: "Designed wireframes, high-fidelity prototypes, and component design systems." }
     ],
     testimonials: [
-      { name: "Dimas Anggara", role: "Founder of KopiKala", quote: "Brand kami mengalami lonjakan konversi 45% setelah menggunakan desain identitas baru buatan Clara." },
-      { name: "Maya Putri", role: "Head of Marketing at SehatPedia", quote: "Clara tidak hanya mendesain visual yang indah, tapi juga memahami psikologi dan kebutuhan pengguna kami." }
+      { name: "Dimas Anggara", role: "Founder of KopiKala", quote: "Our brand experienced a 45% conversion uplift immediately following Clara's complete visual overhaul." },
+      { name: "Maya Putri", role: "Head of Marketing at SehatPedia", quote: "Clara doesn't just create gorgeous visual assets; she deeply understands behavioral psychology." }
     ],
     whatsapp: "6281234567891",
     email: "clara@example.com",
@@ -147,32 +147,32 @@ export const presets: Record<string, WebsiteData> = {
   creator: {
     name: "Rian Aditya",
     title: "Content Creator & Video Producer",
-    tagline: "Bercerita lewat sinematografi & narasi visual berdaya sentuh",
-    bio: "Membuat video sinematik, visual storytelling, dan konten kreatif bernilai tinggi untuk audiens digital lintas platform dengan jutaan penayangan.",
-    aboutDetail: "Berpengalaman menggarap kampanye komersial, dokumenter mini, video profil perusahaan, serta podcast produksi tinggi. Memadukan peralatan kamera sinema, color grading DaVinci, dan animasi dinamis.",
+    tagline: "Storytelling through cinematic cinematography & compelling rhythm",
+    bio: "Directing cinematic short-form, long-form documentaries, and high-impact commercial narratives for global audiences with millions of impressions.",
+    aboutDetail: "Experienced in commercial campaigns, corporate mini-docs, and top-tier podcast setups. Harnessing cinema camera rigs, DaVinci Resolve color science, and rhythmic sound design.",
     location: "Surabaya, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=400&q=80",
     theme: "cyber-red",
     accentColor: "#EF4444",
     fontFamily: "Space Grotesk",
     stats: [
-      { value: "3.5M+", label: "Total Video Views" },
-      { value: "120+", label: "Video Diproduksi" },
-      { value: "25+", label: "Kolaborasi Brand" }
+      { value: "3.5M+", label: "Total Views" },
+      { value: "120+", label: "Videos Produced" },
+      { value: "25+", label: "Brand Partnerships" }
     ],
     services: ["Commercial Video Production", "Cinematic Reels & Shorts", "Podcast Studio & Live Stream", "Color Grading & Editing", "Creative Content Strategy"],
     projects: [
-      { title: "Commercial Series: Neo Automotif", desc: "Kampanye peluncuran kendaraan listrik dengan sinematografi malam hari yang futuristik.", tag: "DaVinci Resolve • Premiere Pro • 4K", link: "https://example.com/video1" },
-      { title: "Dokumenter Kuliner Nusantara", desc: "Eksplorasi budaya kuliner lokal dengan narasi mendalam dan sound design imersif.", tag: "Documentary • Storytelling", link: "https://example.com/video2" },
-      { title: "Podcast Creative Setup & Motion", desc: "Desain visual studio podcast lengkap dengan animasi bumper dan lower thirds.", tag: "After Effects • Lighting", link: "https://example.com/video3" }
+      { title: "Commercial Series: Neo Automotif", desc: "Futuristic nighttime campaign introducing next-generation electric mobility.", tag: "DaVinci Resolve • Premiere Pro • 4K", link: "https://example.com/video1" },
+      { title: "Culinary Heritage Documentary", desc: "Visual storytelling exploring cultural food traditions with immersive sound design.", tag: "Documentary • Storytelling", link: "https://example.com/video2" },
+      { title: "Podcast Creative Setup & Motion", desc: "Multi-cam studio production package complete with motion bumpers and lower thirds.", tag: "After Effects • Lighting", link: "https://example.com/video3" }
     ],
     experiences: [
-      { period: "2021 — Sekarang", role: "Creative Director", company: "Rian Creative Cinema", desc: "Memproduksi video komersial dan digital kampanye untuk berbagai brand ternama." },
-      { period: "2019 — 2021", role: "Senior Video Editor", company: "MediaKarya Visual", desc: "Mengelola pascaproduksi video berdurasi panjang dan serial YouTube." }
+      { period: "2021 — Present", role: "Creative Director", company: "Rian Creative Cinema", desc: "Directing high-end video campaigns for prominent automotive and lifestyle brands." },
+      { period: "2019 — 2021", role: "Senior Video Editor", company: "MediaKarya Visual", desc: "Supervised post-production workflows for serialized broadcast channels." }
     ],
     testimonials: [
-      { name: "Hendro Wibowo", role: "Brand Manager at AutoNeo", quote: "Video kampanye yang dibuat Rian berhasil menembus 1.5 juta views organik dan menaikkan pesanan." },
-      { name: "Siti Rahma", role: "Produser at SuaraKarya Podcast", quote: "Kualitas audio-visual garapan Rian setara dengan siaran studio televisi internasional." }
+      { name: "Hendro Wibowo", role: "Brand Manager at AutoNeo", quote: "Rian's launch series generated over 1.5 million organic views and broke our pre-order records." },
+      { name: "Siti Rahma", role: "Producer at SuaraKarya Podcast", quote: "The audio-visual polish Rian brought elevated our channel to international broadcasting standards." }
     ],
     whatsapp: "6281234567892",
     email: "rian@example.com",
@@ -184,32 +184,32 @@ export const presets: Record<string, WebsiteData> = {
   business: {
     name: "Hendrik Wijaya",
     title: "Entrepreneur & Digital Business Owner",
-    tagline: "Membimbing bisnis konvensional menuju skala digital modern",
-    bio: "Membimbing dan membangun lini bisnis berbasis teknologi, mengoptimalkan proses operasional, serta memperluas pasar digital melalui inovasi terintegrasi.",
-    aboutDetail: "Mendirikan dan mengembangkan 3 lini usaha di bidang retail, konsultasi manajemen, dan teknologi digital. Membantu lebih dari 50 UMKM dan perusahaan menengah bertransformasi menuju efisiensi digital.",
+    tagline: "Guiding enterprise ventures to modern, cloud-scale efficiency",
+    bio: "Founding, investing in, and scaling technology-enabled ventures, streamlining operational processes, and accelerating digital market share.",
+    aboutDetail: "Founded and scaled 3 successful companies spanning omnichannel retail, operational consulting, and enterprise software. Advised 50+ regional businesses through digital transitions.",
     location: "Semarang, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
     theme: "clean-minimal",
     accentColor: "#10B981",
     fontFamily: "Inter",
     stats: [
-      { value: "8+", label: "Tahun Berbisnis" },
-      { value: "50+", label: "Klien Konsultasi" },
-      { value: "280%", label: "Rata-rata Pertumbuhan" }
+      { value: "8+", label: "Years in Business" },
+      { value: "50+", label: "Clients Mentored" },
+      { value: "280%", label: "Average Growth" }
     ],
     services: ["Business Strategy & Scaling", "Digital Transformation Consulting", "E-Commerce Omnichannel", "Operational Automation", "Executive Mentoring"],
     projects: [
-      { title: "Ekspansi Retail Omnichannel", desc: "Meningkatkan omzet bisnis 280% dalam 6 bulan melalui integrasi kanal penjualan online dan POS modern.", tag: "Business Strategy • Omnichannel", link: "https://example.com/retail" },
-      { title: "Modernisasi Rantai Pasok Digital", desc: "Mendigitalkan pelacakan inventaris gudang dan logistik antar cabang secara real-time.", tag: "Supply Chain • Automation", link: "https://example.com/supply" },
-      { title: "Inkubator Startup Regional", desc: "Program akselerasi 12 startup lokal hingga berhasil meraih pendanaan tahap awal.", tag: "Mentorship • Venture", link: "https://example.com/incubator" }
+      { title: "Omnichannel Retail Expansion", desc: "Scaled retail brand revenue by 280% within 6 months via unified cloud POS and marketplace integrations.", tag: "Business Strategy • Omnichannel", link: "https://example.com/retail" },
+      { title: "Digital Supply Chain Modernization", desc: "Automated warehouse logistics and stock level synchronization across nationwide distribution hubs.", tag: "Supply Chain • Automation", link: "https://example.com/supply" },
+      { title: "Regional Startup Accelerator", desc: "Accelerated 12 tech seed-stage ventures through product validation and angel fundraising.", tag: "Mentorship • Venture", link: "https://example.com/incubator" }
     ],
     experiences: [
-      { period: "2020 — Sekarang", role: "Managing Director", company: "Wijaya Digital Group", desc: "Memimpin holding bisnis di bidang konsultasi strategi dan solusi teknologi ritel." },
-      { period: "2016 — 2020", role: "Founder & CEO", company: "NusaRetail Solution", desc: "Membangun jaringan gerai ritel modern terintegrasi sistem cloud." }
+      { period: "2020 — Present", role: "Managing Director", company: "Wijaya Digital Group", desc: "Directing strategic investment holdings in retail technology and cloud advisory." },
+      { period: "2016 — 2020", role: "Founder & CEO", company: "NusaRetail Solution", desc: "Built nationwide network of modern storefronts connected to cloud ERP." }
     ],
     testimonials: [
-      { name: "Agus Pratama", role: "Owner of Mandiri Jaya Perkasa", quote: "Bimbingan Pak Hendrik menyelamatkan toko kami saat pandemi dan mengubahnya jadi bisnis online yang stabil." },
-      { name: "Dewi Lestari", role: "Co-Founder of OrganikKita", quote: "Saran strategis Hendrik sangat tajam, terukur, dan langsung berdampak positif pada profitabilitas kami." }
+      { name: "Agus Pratama", role: "Owner of Mandiri Jaya Perkasa", quote: "Hendrik's strategic oversight transitioned our brick-and-mortar storefront into a predictable online engine." },
+      { name: "Dewi Lestari", role: "Co-Founder of OrganikKita", quote: "Hendrik's insights are razor-sharp, actionable, and had immediate positive impact on our margins." }
     ],
     whatsapp: "6281234567893",
     email: "hendrik@wijayagroup.id",
@@ -221,29 +221,29 @@ export const presets: Record<string, WebsiteData> = {
   photographer: {
     name: "David Kurniawan",
     title: "Commercial & Editorial Photographer",
-    tagline: "Menangkap esensi keindahan dan narasi melalui lensa",
-    bio: "Spesialis fotografi komersial, potret editorial, fesyen, dan arsitektur dengan pendekatan pencahayaan presisi dan atmosfer dramatis.",
-    aboutDetail: "Karya telah dipublikasikan di berbagai majalah fesyen nasional dan materi kampanye global. Memiliki studio lengkap di Jakarta Selatan dengan standar pencahayaan internasional.",
-    location: "Jakarta Selatan, Indonesia",
+    tagline: "Capturing atmospheric narratives and timeless compositions",
+    bio: "Specializing in commercial product campaigns, fashion editorials, and architectural vistas with master lighting control and dramatic mood.",
+    aboutDetail: "Featured in leading regional fashion magazines and international campaign spreads. Operates a state-of-the-art daylight & strobe studio in South Jakarta.",
+    location: "South Jakarta, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
     theme: "sunset-glow",
     accentColor: "#F59E0B",
     fontFamily: "Playfair Display",
     stats: [
-      { value: "6+", label: "Tahun di Fotografi" },
-      { value: "200+", label: "Sesi Foto Selesai" },
-      { value: "12x", label: "Cover Majalah" }
+      { value: "6+", label: "Years in Photography" },
+      { value: "200+", label: "Shoots Completed" },
+      { value: "12x", label: "Magazine Covers" }
     ],
     services: ["Commercial Product Shoot", "Editorial & Fashion Portrait", "Corporate Executive Profile", "Architecture & Interior", "High-End Photo Retouching"],
     projects: [
-      { title: "Koleksi Fesyen Musim Panas: Élan", desc: "Foto lookbook dan editorial katalog pakaian mewah dengan pencahayaan sinar matahari alami.", tag: "Editorial • Fashion • Hasselblad", link: "https://example.com/photo1" },
-      { title: "Arsitektur Villa Tropis Bali", desc: "Dokumentasi arsitektural resor privat bintang 5 dengan visual senja dan fajar.", tag: "Interior • Architecture", link: "https://example.com/photo2" }
+      { title: "Summer Fashion Campaign: Élan", desc: "Lookbook and editorial spread for luxury resortwear captured under natural sunlight.", tag: "Editorial • Fashion • Hasselblad", link: "https://example.com/photo1" },
+      { title: "Tropical Bali Villa Architecture", desc: "Architectural documentation of 5-star private resorts captured at golden hour and dawn.", tag: "Interior • Architecture", link: "https://example.com/photo2" }
     ],
     experiences: [
-      { period: "2020 — Sekarang", role: "Principal Photographer", company: "David Kurniawan Studio", desc: "Menangani pemotretan merek terkemuka, perhotelan, dan selebritas." }
+      { period: "2020 — Present", role: "Principal Photographer", company: "David Kurniawan Studio", desc: "Handling marquee assignments for leading lifestyle brands, luxury hotels, and public figures." }
     ],
     testimonials: [
-      { name: "Nadia Utami", role: "Creative Director at Élan Wear", quote: "David selalu berhasil menangkap mood yang kami bayangkan bahkan melampaui ekspektasi dewan direksi." }
+      { name: "Nadia Utami", role: "Creative Director at Élan Wear", quote: "David consistently captures the exact emotional atmosphere we envision, far exceeding our board's expectations." }
     ],
     whatsapp: "6281234567894",
     email: "david@davidkurniawan.photo",
@@ -255,29 +255,29 @@ export const presets: Record<string, WebsiteData> = {
   consultant: {
     name: "Dr. Nadia Rahma, M.M.",
     title: "Executive Coach & Management Consultant",
-    tagline: "Mentransformasikan kepemimpinan dan kinerja tim korporat",
-    bio: "Membantu para eksekutif puncak dan pemimpin perusahaan menavigasi perubahan strategis, membangun budaya kerja berkinerja tinggi, dan mempercepat pertumbuhan organisasi.",
-    aboutDetail: "Tersertifikasi ICF Master Certified Coach (MCC) dengan rekam jejak mendampingi lebih dari 40 perusahaan multinasional dan BUMN di Asia Tenggara.",
-    location: "Jakarta Pusat, Indonesia",
+    tagline: "Transforming leadership mindsets and high-performance cultures",
+    bio: "Partnering with boardrooms and C-suite leaders to navigate complex strategic shifts, cultivate high-performing executive cultures, and accelerate organizational growth.",
+    aboutDetail: "Certified ICF Master Certified Coach (MCC) with a proven record of guiding over 40 multinational enterprises and state conglomerates across Southeast Asia.",
+    location: "Central Jakarta, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
     theme: "emerald-luxury",
     accentColor: "#059669",
     fontFamily: "Playfair Display",
     stats: [
-      { value: "12+", label: "Tahun Pengalaman" },
-      { value: "850+", label: "Jam Coaching" },
-      { value: "40+", label: "Klien Korporat" }
+      { value: "12+", label: "Years Experience" },
+      { value: "850+", label: "Coaching Hours" },
+      { value: "40+", label: "Corporate Clients" }
     ],
     services: ["C-Suite Executive Coaching", "Organizational Change Strategy", "Leadership Alignment Workshop", "High-Performance Team Culture", "Corporate Governance"],
     projects: [
-      { title: "Transformasi Budaya Bank Nasional", desc: "Restrukturisasi nilai kerja dan program pelatihan kepemimpinan untuk 1.200 manajer cabang.", tag: "Leadership • Corporate Culture", link: "https://example.com/banking-culture" },
-      { title: "Program Suksesi Eksekutif FMCG", desc: "Perancangan jalur suksesi kepemimpinan direksi untuk perusahaan FMCG terkemuka.", tag: "Talent Succession • C-Suite", link: "https://example.com/fmcg-succession" }
+      { title: "National Bank Culture Transformation", desc: "Redesigned leadership frameworks and alignment workshops across 1,200 branch leaders.", tag: "Leadership • Corporate Culture", link: "https://example.com/banking-culture" },
+      { title: "FMCG Executive Succession Program", desc: "Engineered boardroom succession architecture and executive readiness roadmaps for market leaders.", tag: "Talent Succession • C-Suite", link: "https://example.com/fmcg-succession" }
     ],
     experiences: [
-      { period: "2018 — Sekarang", role: "Senior Partner", company: "Rahma & Partners Consulting", desc: "Memberikan bimbingan strategis kepada jajaran direksi dan komisaris." }
+      { period: "2018 — Present", role: "Senior Partner", company: "Rahma & Partners Consulting", desc: "Providing confidential strategic advisory to chief executives and corporate directors." }
     ],
     testimonials: [
-      { name: "Irwan Setiadi", role: "President Director at Astra Indo Group", quote: "Ibu Nadia memiliki intuisi tajam dalam mengungkap akar masalah kepemimpinan dan memberikan solusi praktis." }
+      { name: "Irwan Setiadi", role: "President Director at Astra Indo Group", quote: "Dr. Nadia possesses exceptional acumen in identifying leadership bottlenecks and converting them into decisive growth." }
     ],
     whatsapp: "6281234567895",
     email: "nadia@rahmapartners.id",
@@ -289,29 +289,29 @@ export const presets: Record<string, WebsiteData> = {
   musician: {
     name: "Arya Seno",
     title: "Music Producer & Sound Designer",
-    tagline: "Menciptakan komposisi musik bernyawa untuk film & artis",
-    bio: "Memproduksi lagu, aransemen audio, dan scoring musik untuk industri rekaman komersial, film layar lebar, dan video game interaktif.",
-    aboutDetail: "Berbasis di studio rekaman pribadi dengan instrumen analog vintage dan teknologi DAW modern. Berpengalaman menangani artis major label dan mixing surround sound Dolby Atmos.",
+    tagline: "Composing emotive sonic landscapes for cinema and visionary artists",
+    bio: "Crafting original scores, mixing, and immersive sound design for commercial cinema, major label recording artists, and interactive gaming experiences.",
+    aboutDetail: "Operating a bespoke analog-meets-digital recording studio equipped with vintage synthesizers and modern Dolby Atmos spatial monitoring.",
     location: "Yogyakarta, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
     theme: "nova-dark",
     accentColor: "#8B5CF6",
     fontFamily: "Space Grotesk",
     stats: [
-      { value: "8M+", label: "Streams di Spotify" },
-      { value: "45+", label: "Lagu Diproduksi" },
-      { value: "6x", label: "Film Score" }
+      { value: "8M+", label: "Spotify Streams" },
+      { value: "45+", label: "Produced Tracks" },
+      { value: "6x", label: "Film Scores" }
     ],
     services: ["Music Production & Arrangement", "Audio Mixing & Mastering", "Film & Game Scoring", "Podcast & Commercial Sound Design", "Voiceover Recording & Post"],
     projects: [
-      { title: "Original Soundtrack Film: Lentera", desc: "Komposisi orkestra megah berpadu dengan gamelan tradisional untuk film drama sejarah.", tag: "Film Scoring • Orchestra • Dolby Atmos", link: "https://example.com/ost-lentera" },
-      { title: "Album Musik Pop: Melodi Jiwa", desc: "Aransemen dan produksi penuh 8 lagu dalam album pop elektronik artis ternama.", tag: "Music Production • Ableton Live", link: "https://example.com/album-melodi" }
+      { title: "Feature Film Soundtrack: Lentera", desc: "Grand orchestral arrangement blended with indigenous gamelan textures for award-winning historical drama.", tag: "Film Scoring • Orchestra • Dolby Atmos", link: "https://example.com/ost-lentera" },
+      { title: "Electronic Pop Album: Soul Wave", desc: "Produced, engineered, and mixed an 8-track album for a chart-topping regional artist.", tag: "Music Production • Ableton Live", link: "https://example.com/album-melodi" }
     ],
     experiences: [
-      { period: "2019 — Sekarang", role: "Head Producer", company: "Seno Soundworks", desc: "Mengerjakan produksi lagu artis rekaman dan tata suara film." }
+      { period: "2019 — Present", role: "Head Producer", company: "Seno Soundworks", desc: "Leading original score commissions and artist album productions." }
     ],
     testimonials: [
-      { name: "Rina Maharani", role: "Singer-Songwriter", quote: "Arya mampu membaca warna vokal saya dan membungkusnya dalam aransemen musik yang magis." }
+      { name: "Rina Maharani", role: "Singer-Songwriter", quote: "Arya unlocked new vocal dimensions in my sound and shaped an unforgettable sonic identity." }
     ],
     whatsapp: "6281234567896",
     email: "arya@senosoundworks.com",
@@ -323,29 +323,29 @@ export const presets: Record<string, WebsiteData> = {
   architect: {
     name: "Farhan Hakim, IAI",
     title: "Architect & Spatial Designer",
-    tagline: "Merancang ruang hidup berkelanjutan yang harmonis dengan alam",
-    bio: "Fokus pada arsitektur tropis modern, residensial mewah, dan ruang komersial ramah lingkungan yang mengedepankan efisiensi energi dan material lokal.",
-    aboutDetail: "Lulusan Arsitektur ITB dengan pengalaman proyek di Bali, Jakarta, dan Singapura. Menggabungkan pemodelan BIM tingkat lanjut dengan visualisasi fotorealistis 3D.",
+    tagline: "Designing sustainable, climate-responsive sanctuaries in harmony with nature",
+    bio: "Specializing in modern tropical architecture, luxury residential estates, and eco-conscious hospitality that champions passive cooling and local natural materials.",
+    aboutDetail: "Holds an Architecture degree from ITB with portfolio projects realized across Bali, Jakarta, and Singapore. Merges advanced BIM coordination with photorealistic 3D visualization.",
     location: "Bali & Jakarta, Indonesia",
     avatarUrl: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80",
     theme: "clean-minimal",
     accentColor: "#0D9488",
     fontFamily: "Inter",
     stats: [
-      { value: "7+", label: "Tahun Praktik" },
-      { value: "28+", label: "Vila & Rumah Selesai" },
-      { value: "2x", label: "Penghargaan IAI" }
+      { value: "7+", label: "Years in Practice" },
+      { value: "28+", label: "Villas & Homes" },
+      { value: "2x", label: "IAI Design Awards" }
     ],
     services: ["Residential Architectural Design", "Commercial & Hospitality Design", "Interior & Spatial Layout", "Photorealistic 3D Rendering", "Sustainable Eco-Architecture"],
     projects: [
-      { title: "Vila Tropis Kayu Asri (Ubud)", desc: "Residensial ramah lingkungan 4 kamar dengan sistem sirkulasi udara alami dan kolam infinity.", tag: "Architecture • Sustainable • Bali", link: "https://example.com/villa-ubud" },
-      { title: "Kafe & Co-Working Space Minimalis", desc: "Pemanfaatan bangunan tua menjadi ruang komunal modern dengan skylight kaca.", tag: "Adaptive Reuse • Interior", link: "https://example.com/cafe-coworking" }
+      { title: "Ubud Tropical Sanctuary Villa", desc: "4-bedroom passive-cooled eco sanctuary integrating natural air tunnels and a hillside infinity pool.", tag: "Architecture • Sustainable • Bali", link: "https://example.com/villa-ubud" },
+      { title: "Minimalist Co-Working Pavilion", desc: "Adaptive reuse transformation of heritage timber structure into an illuminated community hub.", tag: "Adaptive Reuse • Interior", link: "https://example.com/cafe-coworking" }
     ],
     experiences: [
-      { period: "2021 — Sekarang", role: "Principal Architect", company: "Studio Farhan Hakim", desc: "Memimpin proyek rancang bangun hunian privat dan hospitality." }
+      { period: "2021 — Present", role: "Principal Architect", company: "Studio Farhan Hakim", desc: "Directing turnkey architectural and spatial projects for private residences and luxury hospitality." }
     ],
     testimonials: [
-      { name: "Michael Wong", role: "Villa Investor", quote: "Desain Farhan tidak hanya memukau mata tapi juga sangat sejuk dan hemat energi listrik saat ditinggali." }
+      { name: "Michael Wong", role: "Villa Investor", quote: "Farhan's designs are not only striking to the eye, but extraordinarily comfortable and energy-efficient to live in." }
     ],
     whatsapp: "6281234567897",
     email: "farhan@studiohakim.id",
@@ -406,7 +406,7 @@ export default function WebsiteBuilderModal({
   const handleApplyPreset = (key: string) => {
     if (presets[key]) {
       setData({ ...presets[key] });
-      showToast(`Preset "${presets[key].title}" berhasil dimuat!`);
+      showToast(`Preset "${presets[key].title}" successfully loaded!`);
     }
   };
 
@@ -438,14 +438,14 @@ export default function WebsiteBuilderModal({
           ...prev.projects,
           {
             title: newProject.title.trim(),
-            desc: newProject.desc.trim() || "Proyek digital unggulan dengan fokus kepuasan pengguna.",
+            desc: newProject.desc.trim() || "Featured digital project focused on user satisfaction.",
             tag: newProject.tag.trim() || "Portfolio Project",
             link: newProject.link.trim()
           }
         ]
       }));
       setNewProject({ title: "", desc: "", tag: "", link: "" });
-      showToast("Proyek baru berhasil ditambahkan!");
+      showToast("New project successfully added!");
     }
   };
 
@@ -463,15 +463,15 @@ export default function WebsiteBuilderModal({
         experiences: [
           ...prev.experiences,
           {
-            period: newExp.period.trim() || "2023 — Sekarang",
+            period: newExp.period.trim() || "2023 — Present",
             role: newExp.role.trim(),
             company: newExp.company.trim(),
-            desc: newExp.desc.trim() || "Mengemban tanggung jawab utama dalam pengelolaan tugas dan target tim."
+            desc: newExp.desc.trim() || "Led core project initiatives and engineering deliverables."
           }
         ]
       }));
       setNewExp({ period: "", role: "", company: "", desc: "" });
-      showToast("Riwayat karier baru berhasil ditambahkan!");
+      showToast("New career milestone successfully added!");
     }
   };
 
@@ -490,13 +490,13 @@ export default function WebsiteBuilderModal({
           ...prev.testimonials,
           {
             name: newTestimonial.name.trim(),
-            role: newTestimonial.role.trim() || "Klien / Partner",
+            role: newTestimonial.role.trim() || "Client / Partner",
             quote: newTestimonial.quote.trim()
           }
         ]
       }));
       setNewTestimonial({ name: "", role: "", quote: "" });
-      showToast("Testimoni baru berhasil ditambahkan!");
+      showToast("New testimonial successfully added!");
     }
   };
 
@@ -536,11 +536,11 @@ FERNOVA DIGITAL ECOSYSTEM — LICENSED PERSONAL WEBSITE
 Crafted with FERNOVA Instant Web Studio by Ferdinand Leandro
 Licensed for: ${data.name} (${data.title})
 Official Studio & Deployment Support: https://wa.me/6281234567890
-© 2026 FERNOVA. "Satu Nama, Banyak Kemungkinan." All rights reserved.
+© 2026 FERNOVA. "One Name, Infinite Possibilities." All rights reserved.
 ================================================================================
 -->
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -937,15 +937,15 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
       <div>
         <div class="status-badge">
           <span class="status-ping"></span>
-          <span>${data.tagline || "TERSEDIA UNTUK KOLABORASI"}</span>
+          <span>${data.tagline || "AVAILABLE FOR COLLABORATION"}</span>
         </div>
-        <h1>Halo, Saya ${data.name}</h1>
+        <h1>Hello, I'm ${data.name}</h1>
         <div class="hero-title">${data.title}</div>
         <p class="hero-bio">${data.bio}</p>
 
         <div class="btn-group">
-          ${data.whatsapp ? `<a href="https://wa.me/${data.whatsapp.replace(/[^0-9]/g, '')}" class="btn btn-primary" target="_blank">Hubungi via WhatsApp →</a>` : ''}
-          ${data.email ? `<a href="mailto:${data.email}" class="btn btn-outline">Kirim Email</a>` : ''}
+          ${data.whatsapp ? `<a href="https://wa.me/${data.whatsapp.replace(/[^0-9]/g, '')}" class="btn btn-primary" target="_blank">Contact via WhatsApp →</a>` : ''}
+          ${data.email ? `<a href="mailto:${data.email}" class="btn btn-outline">Send Email</a>` : ''}
           ${data.instagram ? `<a href="https://instagram.com/${data.instagram}" class="btn btn-outline" target="_blank">Instagram</a>` : ''}
           ${data.linkedin ? `<a href="https://linkedin.com/in/${data.linkedin}" class="btn btn-outline" target="_blank">LinkedIn</a>` : ''}
           ${data.github ? `<a href="https://github.com/${data.github}" class="btn btn-outline" target="_blank">GitHub</a>` : ''}
@@ -967,21 +967,21 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
     <!-- About Me Detail -->
     ${data.aboutDetail ? `
-    <h2 class="section-title">Tentang Saya</h2>
+    <h2 class="section-title">About Me</h2>
     <p style="font-size: 14.5px; line-height: 1.8; color: ${subtextColor}; margin-bottom: 30px;">
       ${data.aboutDetail}
     </p>` : ''}
 
     <!-- Services / Skills -->
     ${data.services && data.services.length > 0 ? `
-    <h2 class="section-title">Keahlian &amp; Layanan</h2>
+    <h2 class="section-title">Expertise &amp; Capabilities</h2>
     <div class="skills-row">
       ${data.services.map(s => `<span class="skill-chip">${s}</span>`).join('')}
     </div>` : ''}
 
     <!-- Projects -->
     ${data.projects && data.projects.length > 0 ? `
-    <h2 class="section-title">Proyek &amp; Karya Pilihan</h2>
+    <h2 class="section-title">Featured Work &amp; Archive</h2>
     <div class="projects-grid">
       ${data.projects.map(p => `
         <div class="project-card">
@@ -990,14 +990,14 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
             <div class="project-title">${p.title}</div>
             <p class="project-desc">${p.desc}</p>
           </div>
-          ${p.link ? `<a href="${p.link}" target="_blank" class="project-link">Lihat Detail Proyek →</a>` : ''}
+          ${p.link ? `<a href="${p.link}" target="_blank" class="project-link">View Project Details →</a>` : ''}
         </div>
       `).join('')}
     </div>` : ''}
 
     <!-- Work Experience / Timeline -->
     ${data.experiences && data.experiences.length > 0 ? `
-    <h2 class="section-title">Riwayat Karier &amp; Edukasi</h2>
+    <h2 class="section-title">Career Milestones &amp; Education</h2>
     <div class="timeline">
       ${data.experiences.map(e => `
         <div class="timeline-item">
@@ -1011,7 +1011,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
     <!-- Testimonials -->
     ${data.testimonials && data.testimonials.length > 0 ? `
-    <h2 class="section-title">Ulasan &amp; Testimoni</h2>
+    <h2 class="section-title">Reviews &amp; Endorsements</h2>
     <div class="testimonials-grid">
       ${data.testimonials.map(t => `
         <div class="testi-card">
@@ -1024,7 +1024,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
     <footer>
       <span>© ${new Date().getFullYear()} ${data.name}. All rights reserved.</span>
-      <span class="fernova-credit">Dibuat dengan <a href="https://portofolio-zt5s.vercel.app" target="_blank">FERNOVA Web Studio</a></span>
+      <span class="fernova-credit">Crafted with <a href="https://portofolio-zt5s.vercel.app" target="_blank">FERNOVA Web Studio</a></span>
     </footer>
   </div>
 </body>
@@ -1042,7 +1042,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
-    showToast("Website HTML berhasil diunduh! Siap dibuka offline atau di-hosting.");
+    showToast("HTML website successfully downloaded! Ready for local viewing or hosting.");
   };
 
   const handleCopyCode = () => {
@@ -1050,7 +1050,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
     navigator.clipboard.writeText(html);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
-    showToast("Seluruh kode HTML website berhasil disalin ke clipboard!");
+    showToast("Website HTML source code copied to clipboard!");
   };
 
   const handleExportJSON = () => {
@@ -1064,7 +1064,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
     link.click();
     document.body.removeChild(link);
     URL.revokeObjectURL(url);
-    showToast("Konfigurasi website berhasil disimpan (.json)!");
+    showToast("Website configuration saved (.json)!");
   };
 
   const handleImportJSON = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -1075,9 +1075,9 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
       try {
         const imported = JSON.parse(event.target?.result as string);
         setData(imported);
-        showToast("Konfigurasi website berhasil dimuat dari file JSON!");
+        showToast("Website configuration loaded from JSON!");
       } catch (err) {
-        alert("File JSON tidak valid!");
+        alert("Invalid JSON file!");
       }
     };
     reader.readAsText(file);
@@ -1085,7 +1085,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
   const handleDeployWithFernova = () => {
     const msg = encodeURIComponent(
-      `Halo FERNOVA Studio! Saya baru saja merancang website pribadi saya di FERNOVA Web Studio Builder:\n\nNama: ${data.name}\nProfesi: ${data.title}\nTheme: ${data.theme}\nJumlah Proyek: ${data.projects.length}\nWhatsApp: ${data.whatsapp}\n\nSaya ingin berkonsultasi untuk mendeploy website ini ke custom domain (.com / .fernova.site) atau mengembangkannya lebih lanjut.`
+      `Hello FERNOVA Studio! I just customized my website layout in the FERNOVA Web Studio Builder:\n\nName: ${data.name}\nRole: ${data.title}\nTheme: ${data.theme}\nProjects Count: ${data.projects.length}\nWhatsApp: ${data.whatsapp}\n\nI would like to inquire about deploying this website to a custom domain (.com / .id / .fernova.site) or continuing full engineering.`
     );
     window.open(`https://wa.me/6281234567890?text=${msg}`, "_blank");
   };
@@ -1116,7 +1116,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 </span>
               </div>
               <p className="text-[10.5px] text-slate-400 hidden sm:block">
-                Platform studio resmi untuk merancang, mengkostumisasi, dan mendeploy website pribadi Anda bersama FERNOVA
+                Official studio workstation to architect, customize, and deploy your personal digital presence with FERNOVA
               </p>
             </div>
           </div>
@@ -1130,7 +1130,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 className={`px-2.5 py-1 rounded flex items-center gap-1.5 transition ${
                   deviceMode === "desktop" ? "bg-[#3b82f6] text-white font-bold" : "text-slate-400 hover:text-white"
                 }`}
-                title="Pratinjau Laptop / Desktop"
+                title="Desktop View"
               >
                 <Laptop size={14} /> Desktop
               </button>
@@ -1140,7 +1140,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 className={`px-2.5 py-1 rounded flex items-center gap-1.5 transition ${
                   deviceMode === "tablet" ? "bg-[#3b82f6] text-white font-bold" : "text-slate-400 hover:text-white"
                 }`}
-                title="Pratinjau Tablet"
+                title="Tablet View"
               >
                 <Tablet size={14} /> Tablet
               </button>
@@ -1150,7 +1150,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 className={`px-2.5 py-1 rounded flex items-center gap-1.5 transition ${
                   deviceMode === "mobile" ? "bg-[#3b82f6] text-white font-bold" : "text-slate-400 hover:text-white"
                 }`}
-                title="Pratinjau Smartphone"
+                title="Mobile View"
               >
                 <Smartphone size={14} /> Mobile
               </button>
@@ -1178,7 +1178,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
             <button
               onClick={onClose}
               className="p-1.5 text-slate-400 hover:text-white hover:bg-white/10 rounded-lg transition"
-              aria-label="Tutup"
+              aria-label="Close"
             >
               <X size={20} />
             </button>
@@ -1197,13 +1197,13 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
             <div className="flex border-b border-white/10 overflow-x-auto no-scrollbar bg-[#0b1224] p-1.5 gap-1 text-[11px] font-semibold">
               {[
                 { id: "presets", label: "Presets", icon: Sparkles },
-                { id: "profile", label: "Profil", icon: User },
-                { id: "design", label: "Desain", icon: Palette },
-                { id: "skills", label: "Keahlian", icon: Code },
-                { id: "projects", label: "Proyek", icon: Layers },
-                { id: "experience", label: "Karier", icon: Briefcase },
-                { id: "testimonials", label: "Ulasan", icon: Star },
-                { id: "contact", label: "Kontak", icon: MessageSquare }
+                { id: "profile", label: "Profile", icon: User },
+                { id: "design", label: "Design", icon: Palette },
+                { id: "skills", label: "Skills", icon: Code },
+                { id: "projects", label: "Projects", icon: Layers },
+                { id: "experience", label: "Career", icon: Briefcase },
+                { id: "testimonials", label: "Reviews", icon: Star },
+                { id: "contact", label: "Contact", icon: MessageSquare }
               ].map((tab) => {
                 const Icon = tab.icon;
                 const isActive = editorSection === tab.id;
@@ -1232,10 +1232,10 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   <div className="flex items-center justify-between">
                     <div>
                       <h4 className="text-sm font-bold text-white flex items-center gap-1.5">
-                        <Sparkles size={14} className="text-[#ff8a3d]" /> 8 Template Profesi Siap Pakai
+                        <Sparkles size={14} className="text-[#ff8a3d]" /> 8 Profession Ready-Made Presets
                       </h4>
                       <p className="text-xs text-slate-400 mt-0.5">
-                        Pilih satu untuk mengisi seluruh data & konten secara otomatis dalam 1 detik.
+                        Select one to auto-populate all structure and tailored content instantly.
                       </p>
                     </div>
                     <button
@@ -1243,7 +1243,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       onClick={handleRandomize}
                       className="text-xs bg-[#ff8a3d]/20 text-[#ff8a3d] border border-[#ff8a3d]/40 px-2.5 py-1 rounded-md font-bold hover:bg-[#ff8a3d]/30 flex items-center gap-1 transition"
                     >
-                      <RefreshCw size={11} /> Acak Ide
+                      <RefreshCw size={11} /> Randomize
                     </button>
                   </div>
 
@@ -1252,11 +1252,11 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       { key: "developer", label: "Fullstack Developer", tag: "Web & Mobile", icon: "💻" },
                       { key: "designer", label: "UI/UX Designer", tag: "Design & Figma", icon: "🎨" },
                       { key: "creator", label: "Content Creator", tag: "Video & Media", icon: "🎥" },
-                      { key: "business", label: "Digital Entrepreneur", tag: "Bisnis & Toko", icon: "💼" },
-                      { key: "photographer", label: "Fotografer Komersial", tag: "Studio & Mode", icon: "📷" },
-                      { key: "consultant", label: "Executive Consultant", tag: "Coaching & BUMN", icon: "📊" },
+                      { key: "business", label: "Digital Entrepreneur", tag: "Business & Scale", icon: "💼" },
+                      { key: "photographer", label: "Commercial Photographer", tag: "Studio & Fashion", icon: "📷" },
+                      { key: "consultant", label: "Executive Consultant", tag: "C-Suite & Advisory", icon: "📊" },
                       { key: "musician", label: "Music Producer", tag: "Audio & Scoring", icon: "🎧" },
-                      { key: "architect", label: "Arsitek Tropis", tag: "Hunian & 3D", icon: "🏛️" }
+                      { key: "architect", label: "Tropical Architect", tag: "Spatial & 3D", icon: "🏛️" }
                     ].map((p) => (
                       <button
                         key={p.key}
@@ -1277,10 +1277,10 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
                   <div className="p-3.5 bg-[#0f172a]/60 border border-white/5 rounded-xl text-xs text-slate-400 space-y-1">
                     <div className="font-semibold text-slate-200 flex items-center gap-1">
-                      💡 Tip Kustomisasi
+                      💡 Customization Tip
                     </div>
                     <p>
-                      Setelah memilih template di atas, Anda bisa bebas mengubah nama, foto, warna tema, proyek, dan kontak Anda di tab lainnya.
+                      After picking a template above, you can freely edit your name, photo, theme colors, projects, and contact info in the other tabs.
                     </p>
                   </div>
                 </div>
@@ -1290,7 +1290,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
               {editorSection === "profile" && (
                 <div className="space-y-4">
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Nama Lengkap / Brand</label>
+                    <label className="text-xs text-slate-400 block mb-1">Full Name / Brand Name</label>
                     <input
                       type="text"
                       value={data.name}
@@ -1300,7 +1300,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Peran / Profesi Utama</label>
+                    <label className="text-xs text-slate-400 block mb-1">Primary Role / Profession</label>
                     <input
                       type="text"
                       value={data.title}
@@ -1310,18 +1310,18 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Tagline Status / Ketersediaan</label>
+                    <label className="text-xs text-slate-400 block mb-1">Availability Status / Tagline</label>
                     <input
                       type="text"
                       value={data.tagline}
                       onChange={(e) => setData({ ...data, tagline: e.target.value })}
-                      placeholder="Contoh: Tersedia untuk proyek lepas & kolaborasi baru"
+                      placeholder="e.g. Available for select freelance & architectural contracts"
                       className="w-full px-3 py-2 bg-[#060b17] border border-white/10 rounded-lg text-sm text-white focus:border-[#3b82f6] focus:outline-none"
                     />
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Bio / Pengantar Singkat</label>
+                    <label className="text-xs text-slate-400 block mb-1">Short Bio / Introduction</label>
                     <textarea
                       rows={3}
                       value={data.bio}
@@ -1331,19 +1331,19 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Kisah Lengkap (Tentang Saya)</label>
+                    <label className="text-xs text-slate-400 block mb-1">Detailed Narrative (About Me)</label>
                     <textarea
                       rows={3}
                       value={data.aboutDetail}
                       onChange={(e) => setData({ ...data, aboutDetail: e.target.value })}
-                      placeholder="Ceritakan latar belakang, visi, dan keunikan karya Anda..."
+                      placeholder="Explain your backstory, methodology, and unique vision..."
                       className="w-full px-3 py-2 bg-[#060b17] border border-white/10 rounded-lg text-sm text-white focus:border-[#3b82f6] focus:outline-none resize-none"
                     />
                   </div>
 
                   <div className="grid grid-cols-2 gap-3">
                     <div>
-                      <label className="text-xs text-slate-400 block mb-1">Lokasi Domisili</label>
+                      <label className="text-xs text-slate-400 block mb-1">Location / City</label>
                       <input
                         type="text"
                         value={data.location}
@@ -1352,7 +1352,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       />
                     </div>
                     <div>
-                      <label className="text-xs text-slate-400 block mb-1">URL Foto Profil / Avatar</label>
+                      <label className="text-xs text-slate-400 block mb-1">Profile Photo / Avatar URL</label>
                       <input
                         type="text"
                         value={data.avatarUrl}
@@ -1365,7 +1365,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
                   {/* Stats customizer */}
                   <div>
-                    <label className="text-xs text-slate-400 block mb-2">3 Angka Pencapaian (Statistik)</label>
+                    <label className="text-xs text-slate-400 block mb-2">3 Highlight Metrics (Statistics)</label>
                     <div className="space-y-2">
                       {data.stats.map((s, idx) => (
                         <div key={idx} className="grid grid-cols-2 gap-2">
@@ -1377,7 +1377,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                               newStats[idx].value = e.target.value;
                               setData({ ...data, stats: newStats });
                             }}
-                            placeholder="Nilai (e.g. 5+)"
+                            placeholder="Value (e.g. 5+)"
                             className="px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                           />
                           <input
@@ -1388,7 +1388,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                               newStats[idx].label = e.target.value;
                               setData({ ...data, stats: newStats });
                             }}
-                            placeholder="Label (e.g. Tahun Pengalaman)"
+                            placeholder="Label (e.g. Years Experience)"
                             className="px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                           />
                         </div>
@@ -1403,7 +1403,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 <div className="space-y-5">
                   <div>
                     <label className="text-xs text-slate-400 block mb-2 font-semibold">
-                      Pilihan Tema Visual Website:
+                      Visual Website Theme:
                     </label>
                     <div className="grid grid-cols-2 gap-2.5">
                       {[
@@ -1437,7 +1437,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
                   <div>
                     <label className="text-xs text-slate-400 block mb-2 font-semibold">
-                      Warna Aksen Tombol & Sorotan:
+                      Button Accent &amp; Highlight Color:
                     </label>
                     <div className="flex items-center gap-2 flex-wrap">
                       {[
@@ -1468,7 +1468,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
                   <div>
                     <label className="text-xs text-slate-400 block mb-2 font-semibold">
-                      Gaya Tipografi (Font Family):
+                      Typography Family:
                     </label>
                     <div className="grid grid-cols-2 gap-2">
                       {[
@@ -1500,14 +1500,14 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
               {editorSection === "skills" && (
                 <div className="space-y-4">
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Tambah Keahlian / Layanan Baru</label>
+                    <label className="text-xs text-slate-400 block mb-1">Add New Skill / Discipline</label>
                     <div className="flex gap-2">
                       <input
                         type="text"
                         value={newSkill}
                         onChange={(e) => setNewSkill(e.target.value)}
                         onKeyDown={(e) => e.key === "Enter" && handleAddSkill()}
-                        placeholder="Contoh: Motion Graphics, React.js..."
+                        placeholder="e.g. Motion Graphics, React.js..."
                         className="flex-1 px-3 py-2 bg-[#060b17] border border-white/10 rounded-lg text-sm text-white focus:border-[#3b82f6] focus:outline-none"
                       />
                       <button
@@ -1515,14 +1515,14 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                         onClick={handleAddSkill}
                         className="px-4 bg-[#3b82f6] text-white rounded-lg text-xs font-bold hover:bg-[#2563eb] transition flex items-center gap-1"
                       >
-                        <Plus size={14} /> Tambah
+                        <Plus size={14} /> Add
                       </button>
                     </div>
                   </div>
 
                   <div>
                     <label className="text-xs text-slate-400 block mb-2 font-semibold">
-                      Daftar Keahlian Aktif ({data.services.length}):
+                      Active Skills List ({data.services.length}):
                     </label>
                     <div className="flex flex-wrap gap-2">
                       {data.services.map((skill, idx) => (
@@ -1551,32 +1551,32 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   {/* Add New Project */}
                   <div className="p-3.5 bg-[#0f172a] border border-white/10 rounded-xl space-y-3">
                     <span className="text-xs font-bold text-white flex items-center gap-1">
-                      <Plus size={13} className="text-[#3b82f6]" /> Tambah Proyek Baru
+                      <Plus size={13} className="text-[#3b82f6]" /> Add New Project
                     </span>
                     <input
                       type="text"
-                      placeholder="Judul Proyek..."
+                      placeholder="Project Title..."
                       value={newProject.title}
                       onChange={(e) => setNewProject({ ...newProject, title: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                     />
                     <input
                       type="text"
-                      placeholder="Tag Kategori (e.g. Next.js • Design)..."
+                      placeholder="Category Tag (e.g. Next.js • Design)..."
                       value={newProject.tag}
                       onChange={(e) => setNewProject({ ...newProject, tag: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                     />
                     <textarea
                       rows={2}
-                      placeholder="Deskripsi singkat proyek..."
+                      placeholder="Short project summary..."
                       value={newProject.desc}
                       onChange={(e) => setNewProject({ ...newProject, desc: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white resize-none"
                     />
                     <input
                       type="text"
-                      placeholder="Tautan Link Proyek (Opsional: https://...)"
+                      placeholder="Live Project URL (Optional: https://...)"
                       value={newProject.link}
                       onChange={(e) => setNewProject({ ...newProject, link: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
@@ -1586,14 +1586,14 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       onClick={handleAddProject}
                       className="w-full py-2 bg-[#3b82f6] text-white rounded text-xs font-bold hover:bg-[#2563eb] transition"
                     >
-                      + Simpan Proyek ke Portofolio
+                      + Save Project to Portfolio
                     </button>
                   </div>
 
                   {/* List of current projects */}
                   <div className="space-y-2.5">
                     <label className="text-xs text-slate-400 font-semibold block">
-                      Daftar Proyek Aktif ({data.projects.length}):
+                      Active Projects List ({data.projects.length}):
                     </label>
                     {data.projects.map((proj, idx) => (
                       <div key={idx} className="p-3 bg-[#0a1020] border border-white/10 rounded-xl relative group">
@@ -1601,7 +1601,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                           type="button"
                           onClick={() => handleRemoveProject(idx)}
                           className="absolute top-2.5 right-2.5 text-slate-500 hover:text-red-400 transition"
-                          title="Hapus proyek"
+                          title="Delete project"
                         >
                           <Trash2 size={13} />
                         </button>
@@ -1621,19 +1621,19 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 <div className="space-y-5">
                   <div className="p-3.5 bg-[#0f172a] border border-white/10 rounded-xl space-y-3">
                     <span className="text-xs font-bold text-white flex items-center gap-1">
-                      <Plus size={13} className="text-[#3b82f6]" /> Tambah Riwayat Karier / Studi
+                      <Plus size={13} className="text-[#3b82f6]" /> Add Career Milestone / Education
                     </span>
                     <div className="grid grid-cols-2 gap-2">
                       <input
                         type="text"
-                        placeholder="Periode (e.g. 2022 — 2024)"
+                        placeholder="Period (e.g. 2022 — 2024)"
                         value={newExp.period}
                         onChange={(e) => setNewExp({ ...newExp, period: e.target.value })}
                         className="px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                       />
                       <input
                         type="text"
-                        placeholder="Perusahaan / Instansi"
+                        placeholder="Company / Institution"
                         value={newExp.company}
                         onChange={(e) => setNewExp({ ...newExp, company: e.target.value })}
                         className="px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
@@ -1641,14 +1641,14 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                     </div>
                     <input
                       type="text"
-                      placeholder="Jabatan / Peran (e.g. Senior Frontend)"
+                      placeholder="Role / Title (e.g. Lead Engineer)"
                       value={newExp.role}
                       onChange={(e) => setNewExp({ ...newExp, role: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                     />
                     <textarea
                       rows={2}
-                      placeholder="Penjelasan tanggung jawab..."
+                      placeholder="Key achievements and responsibilities..."
                       value={newExp.desc}
                       onChange={(e) => setNewExp({ ...newExp, desc: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white resize-none"
@@ -1658,7 +1658,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       onClick={handleAddExperience}
                       className="w-full py-2 bg-[#3b82f6] text-white rounded text-xs font-bold hover:bg-[#2563eb] transition"
                     >
-                      + Simpan Riwayat Karier
+                      + Save Career Milestone
                     </button>
                   </div>
 
@@ -1686,25 +1686,25 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 <div className="space-y-5">
                   <div className="p-3.5 bg-[#0f172a] border border-white/10 rounded-xl space-y-3">
                     <span className="text-xs font-bold text-white flex items-center gap-1">
-                      <Plus size={13} className="text-[#3b82f6]" /> Tambah Testimoni / Ulasan Klien
+                      <Plus size={13} className="text-[#3b82f6]" /> Add Client Review / Testimonial
                     </span>
                     <input
                       type="text"
-                      placeholder="Nama Pemberi Ulasan (e.g. Budi Santoso)"
+                      placeholder="Reviewer Name (e.g. Alex Morgan)"
                       value={newTestimonial.name}
                       onChange={(e) => setNewTestimonial({ ...newTestimonial, name: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                     />
                     <input
                       type="text"
-                      placeholder="Jabatan / Perusahaan (e.g. CEO at TechNusa)"
+                      placeholder="Title / Organization (e.g. CEO at TechNusa)"
                       value={newTestimonial.role}
                       onChange={(e) => setNewTestimonial({ ...newTestimonial, role: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white"
                     />
                     <textarea
                       rows={2}
-                      placeholder="Isi ulasan atau kutipan..."
+                      placeholder="Testimonial quote copy..."
                       value={newTestimonial.quote}
                       onChange={(e) => setNewTestimonial({ ...newTestimonial, quote: e.target.value })}
                       className="w-full px-3 py-1.5 bg-[#060b17] border border-white/10 rounded text-xs text-white resize-none"
@@ -1714,7 +1714,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       onClick={handleAddTestimonial}
                       className="w-full py-2 bg-[#3b82f6] text-white rounded text-xs font-bold hover:bg-[#2563eb] transition"
                     >
-                      + Simpan Testimoni
+                      + Save Testimonial
                     </button>
                   </div>
 
@@ -1741,7 +1741,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
               {editorSection === "contact" && (
                 <div className="space-y-4">
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Nomor WhatsApp (Contoh: 6281234567890)</label>
+                    <label className="text-xs text-slate-400 block mb-1">WhatsApp Number (e.g. 6281234567890)</label>
                     <input
                       type="text"
                       value={data.whatsapp}
@@ -1751,7 +1751,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Email Profesional</label>
+                    <label className="text-xs text-slate-400 block mb-1">Professional Email</label>
                     <input
                       type="email"
                       value={data.email}
@@ -1761,7 +1761,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Username Instagram (tanpa @)</label>
+                    <label className="text-xs text-slate-400 block mb-1">Instagram Handle (without @)</label>
                     <input
                       type="text"
                       value={data.instagram}
@@ -1772,7 +1772,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
                   <div className="grid grid-cols-2 gap-3">
                     <div>
-                      <label className="text-xs text-slate-400 block mb-1">Username LinkedIn</label>
+                      <label className="text-xs text-slate-400 block mb-1">LinkedIn Username</label>
                       <input
                         type="text"
                         value={data.linkedin}
@@ -1781,7 +1781,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       />
                     </div>
                     <div>
-                      <label className="text-xs text-slate-400 block mb-1">Username GitHub</label>
+                      <label className="text-xs text-slate-400 block mb-1">GitHub Username</label>
                       <input
                         type="text"
                         value={data.github}
@@ -1792,7 +1792,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                   </div>
 
                   <div>
-                    <label className="text-xs text-slate-400 block mb-1">Website Pribadi / Portofolio Lain</label>
+                    <label className="text-xs text-slate-400 block mb-1">Personal Website / Portfolio Link</label>
                     <input
                       type="text"
                       value={data.website}
@@ -1807,18 +1807,18 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
 
             {/* Config Backup / Restore Bar */}
             <div className="px-5 py-2.5 border-t border-white/10 bg-[#080c18] flex items-center justify-between text-xs text-slate-400">
-              <span className="text-[11px]">Simpan / Buka Proyek:</span>
+              <span className="text-[11px]">Save / Load Workspace:</span>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={handleExportJSON}
                   className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-slate-300 transition"
-                  title="Unduh backup data konfigurasi website (.json)"
+                  title="Download workspace configuration backup (.json)"
                 >
-                  Ekspor .json
+                  Export .json
                 </button>
                 <label className="px-2.5 py-1 bg-white/5 hover:bg-white/10 rounded border border-white/10 text-slate-300 transition cursor-pointer">
-                  Impor .json
+                  Import .json
                   <input type="file" accept=".json" onChange={handleImportJSON} className="hidden" />
                 </label>
               </div>
@@ -1880,11 +1880,11 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                       }}
                     >
                       <span className="w-1.5 h-1.5 rounded-full" style={{ backgroundColor: data.accentColor }} />
-                      <span>{data.tagline || "TERSEDIA UNTUK KOLABORASI"}</span>
+                      <span>{data.tagline || "AVAILABLE FOR COLLABORATION"}</span>
                     </div>
 
                     <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight">
-                      Halo, Saya {data.name}
+                      Hello, I'm {data.name}
                     </h1>
 
                     <div className="text-base sm:text-lg font-semibold" style={{ color: data.accentColor }}>
@@ -1902,7 +1902,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                         className="px-4 py-2 rounded-xl text-xs font-bold text-white transition shadow-md"
                         style={{ backgroundColor: data.accentColor }}
                       >
-                        Hubungi via WhatsApp →
+                        Contact via WhatsApp →
                       </button>
                       <button
                         type="button"
@@ -1913,7 +1913,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                           borderColor: `${curTheme.border}60`
                         }}
                       >
-                        Kirim Email
+                        Send Email
                       </button>
                     </div>
                   </div>
@@ -1958,7 +1958,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 {data.aboutDetail && (
                   <div className="space-y-2">
                     <h3 className="text-sm font-bold tracking-wider uppercase flex items-center gap-1.5" style={{ color: data.accentColor }}>
-                      Tentang Saya
+                      About Me
                     </h3>
                     <p className="text-xs leading-relaxed" style={{ color: curTheme.subtext }}>
                       {data.aboutDetail}
@@ -1970,7 +1970,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 {data.services && data.services.length > 0 && (
                   <div className="space-y-2.5">
                     <h3 className="text-sm font-bold tracking-wider uppercase" style={{ color: data.accentColor }}>
-                      Keahlian &amp; Layanan
+                      Expertise &amp; Capabilities
                     </h3>
                     <div className="flex flex-wrap gap-2">
                       {data.services.map((skill, idx) => (
@@ -1994,7 +1994,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 {data.projects && data.projects.length > 0 && (
                   <div className="space-y-3">
                     <h3 className="text-sm font-bold tracking-wider uppercase" style={{ color: data.accentColor }}>
-                      Proyek &amp; Karya Pilihan
+                      Featured Work &amp; Archive
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {data.projects.map((proj, idx) => (
@@ -2017,7 +2017,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                           </div>
                           {proj.link && (
                             <span className="text-[11px] font-bold flex items-center gap-1 mt-auto" style={{ color: data.accentColor }}>
-                              Lihat Karya <ExternalLink size={10} />
+                              View Details <ExternalLink size={10} />
                             </span>
                           )}
                         </div>
@@ -2030,7 +2030,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 {data.experiences && data.experiences.length > 0 && (
                   <div className="space-y-3">
                     <h3 className="text-sm font-bold tracking-wider uppercase" style={{ color: data.accentColor }}>
-                      Riwayat Karier
+                      Career Milestones
                     </h3>
                     <div className="border-l-2 pl-4 space-y-4" style={{ borderColor: `${curTheme.border}60` }}>
                       {data.experiences.map((exp, idx) => (
@@ -2051,7 +2051,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 {data.testimonials && data.testimonials.length > 0 && (
                   <div className="space-y-3">
                     <h3 className="text-sm font-bold tracking-wider uppercase" style={{ color: data.accentColor }}>
-                      Ulasan &amp; Testimoni
+                      Reviews &amp; Endorsements
                     </h3>
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                       {data.testimonials.map((t, idx) => (
@@ -2082,7 +2082,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
                 >
                   <span>© {new Date().getFullYear()} {data.name}</span>
                   <span className="font-bold" style={{ color: data.accentColor }}>
-                    Dibuat dengan FERNOVA Instant Web Studio
+                    Crafted with FERNOVA Instant Web Studio
                   </span>
                 </div>
               </div>
@@ -2095,7 +2095,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
           <div className="flex items-center gap-2 text-slate-400 text-xs">
             <ShieldCheck size={16} className="text-emerald-400" />
             <span className="hidden sm:inline">
-              Lisensi Komersial FERNOVA Studio — Siap Deploy &amp; Kustomisasi Resmi
+              FERNOVA Studio Commercial License — Production Deployment Ready
             </span>
           </div>
 
@@ -2106,7 +2106,7 @@ Official Studio & Deployment Support: https://wa.me/6281234567890
               className="px-3.5 py-2 bg-white/5 hover:bg-white/10 text-white border border-white/10 rounded-xl font-bold transition flex items-center gap-1.5"
             >
               {copied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} />}
-              <span>{copied ? "Kode Disalin!" : "Salin HTML"}</span>
+              <span>{copied ? "Code Copied!" : "Copy HTML"}</span>
             </button>
 
             <button

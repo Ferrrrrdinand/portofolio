@@ -44,10 +44,10 @@ export default function Error({
           <FernovaLogo size={52} />
         </div>
         <h2 style={{ fontSize: "21px", fontWeight: 700, margin: "0 0 10px", color: "#FFFFFF" }}>
-          Sistem Sedang Menyinkronkan Data
+          Synchronizing Interactive Modules
         </h2>
         <p style={{ fontSize: "13px", color: "#94A3B8", lineHeight: 1.6, margin: "0 0 24px" }}>
-          Telah terjadi pembaruan pada modul interaktif. Silakan klik tombol di bawah untuk menyegarkan tampilan studio FERNOVA.
+          The studio interface has been updated. Please click the button below to reload and refresh the FERNOVA experience.
         </p>
         <div style={{ display: "flex", gap: "10px", justifyContent: "center", flexWrap: "wrap" }}>
           <button
@@ -65,7 +65,7 @@ export default function Error({
               boxShadow: "0 4px 15px rgba(59, 130, 246, 0.4)"
             }}
           >
-            Muat Ulang Halaman
+            Reload Page
           </button>
           <a
             href="/"
@@ -80,7 +80,7 @@ export default function Error({
               border: "1px solid rgba(255, 255, 255, 0.15)"
             }}
           >
-            Kembali ke Beranda
+            Return to Home
           </a>
         </div>
       </div>
