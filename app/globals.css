@@ -534,6 +534,76 @@ main {
 
 .scroll-indicator svg { color: #ff5025; }
 .poster-sub-note { color: #666; }
+
+/* ==========================================================================
+   Flagship Feature: FERNOVA 1-Click Personal Website Generator
+   ========================================================================== */
+.web-builder-section {
+  padding: 90px 0 100px;
+  position: relative;
+  border-top: 1px solid rgba(59, 130, 246, 0.22);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.22);
+  background: 
+    radial-gradient(circle at 10% 25%, rgba(59, 130, 246, 0.16) 0%, transparent 45%),
+    radial-gradient(circle at 90% 75%, rgba(255, 138, 61, 0.14) 0%, transparent 45%),
+    rgba(7, 13, 26, 0.92);
+  backdrop-filter: blur(20px);
+}
+
+.web-builder-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.quick-generator-card {
+  padding: 34px 30px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(13, 22, 41, 0.94) 0%, rgba(7, 13, 26, 0.98) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.38);
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.75), 0 0 35px rgba(59, 130, 246, 0.18);
+  position: relative;
+  overflow: hidden;
+}
+
+.quick-generator-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6 0%, #60a5fa 50%, #ff8a3d 100%);
+}
+
+.builder-feature-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  color: #94a3b8;
+  padding: 7px 13px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.builder-feature-pill svg { color: #10b981; }
+
+.header-builder-btn {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;
+  color: #ffffff !important;
+  border-color: rgba(59, 130, 246, 0.7) !important;
+  box-shadow: 0 4px 18px rgba(59, 130, 246, 0.35);
+  font-weight: 700 !important;
+}
+
+.header-builder-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.55);
+}
+
 .intro-strip { border:1px solid var(--line); background:linear-gradient(100deg,rgba(255,113,56,.07),rgba(255,255,255,.025)); border-radius:13px; padding:24px 27px; display:grid; grid-template-columns:48px 1fr auto; align-items:center; gap:20px; }
 .strip-icon { width:43px;height:43px;border:1px solid rgba(255,113,56,.4);border-radius:10px;display:grid;place-items:center;color:var(--orange); }
 .intro-strip p { color:#b9b6b2; font-size:13px; line-height:1.7; margin:7px 0 0; max-width:720px; }
@@ -1846,12 +1916,15 @@ main {
 }
 @media (max-width: 1000px) {
   .nav-links { gap:15px; }.nav-links a { font-size:11px; }.brand-caption,.brand-divider { display:none; }
+  .web-builder-grid { grid-template-columns: 1fr; gap: 36px; }
   .fernova-header-block { grid-template-columns: 1fr; gap: 30px; }
   .fernova-services-grid { grid-template-columns: repeat(2, 1fr); }
   .philosophy-grid { grid-template-columns: repeat(2, 1fr); }
   .project-image { height:190px; }
 }
 @media (max-width: 760px) {
+  .web-builder-section { padding: 60px 0; }
+  .quick-generator-card { padding: 24px 18px; }
   .hero-poster-section { padding-top: 25px; padding-bottom: 40px; min-height: auto; }
   .poster-meta-header { font-size: 8px; flex-wrap: wrap; gap: 8px; padding-bottom: 14px; }
   .poster-stage {

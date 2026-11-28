@@ -13,6 +13,7 @@ import AddProjectModal from "@/components/AddProjectModal";
 import AddProductModal from "@/components/AddProductModal";
 import Toast from "@/components/Toast";
 import FernovaLogo from "@/components/FernovaLogo";
+import WebsiteBuilderModal from "@/components/WebsiteBuilderModal";
 import initialProductsData from "@/data/products.json";
 import initialPortfolioData from "@/data/portfolio.json";
 import { Product, PortfolioItem } from "@/lib/types";
@@ -136,13 +137,16 @@ export default function Home() {
   const [selectedProject, setSelectedProject] = useState<PortfolioItem | null>(null);
   const [isAddProjectOpen, setIsAddProjectOpen] = useState(false);
   const [isAddProductOpen, setIsAddProductOpen] = useState(false);
+  const [isBuilderOpen, setIsBuilderOpen] = useState(false);
+  const [quickBuilderName, setQuickBuilderName] = useState("");
+  const [quickBuilderCategory, setQuickBuilderCategory] = useState("developer");
   
   // Toast
   const [toastMessage, setToastMessage] = useState<string | null>(null);
 
   const nav = [
     ["Home", "#home"],
-    ["About Me", "#about"],
+    ["⚡ Buat Website", "#web-builder"],
     ["Portfolio", "#portfolio"],
     ["FERNOVA", "#fernova"],
     ["Store", "#store"],
@@ -186,6 +190,13 @@ export default function Home() {
       {toastMessage && (
         <Toast message={toastMessage} onClose={() => setToastMessage(null)} />
       )}
+
+      {/* FERNOVA 1-Click Website Builder Studio Modal */}
+      <WebsiteBuilderModal
+        isOpen={isBuilderOpen}
+        onClose={() => setIsBuilderOpen(false)}
+        initialData={quickBuilderName.trim() ? { name: quickBuilderName.trim() } : undefined}
+      />
 
       {/* Project Detail Modal */}
       <ProjectModal
@@ -234,9 +245,19 @@ export default function Home() {
           ))}
         </nav>
 
-        <a className="button button-small header-cta" href="#contact">
-          Let&apos;s Talk <ArrowRight size={15} />
-        </a>
+        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+          <button
+            type="button"
+            onClick={() => setIsBuilderOpen(true)}
+            className="button button-small header-builder-btn"
+            title="Buat website pribadi instan dalam 1 klik"
+          >
+            <Sparkles size={13} /> Buat Website 1-Klik
+          </button>
+          <a className="button button-small header-cta" href="#contact">
+            Let&apos;s Talk <ArrowRight size={15} />
+          </a>
+        </div>
       </header>
 
       {/* Hero Section - Cinematic Editorial Poster Layout */}
@@ -289,11 +310,25 @@ export default function Home() {
             </div>
 
             <div className="poster-actions-left">
-              <a className="button" href="#portfolio">
-                <Play size={15} fill="currentColor" /> Jelajahi Karya <ArrowRight size={16} />
+              <button
+                type="button"
+                onClick={() => setIsBuilderOpen(true)}
+                className="button"
+                style={{
+                  background: "linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)",
+                  boxShadow: "0 8px 25px rgba(59, 130, 246, 0.4)",
+                  borderColor: "rgba(59, 130, 246, 0.8)",
+                  color: "#ffffff",
+                  fontWeight: 700
+                }}
+              >
+                <Sparkles size={15} /> Buat Website 1-Klik <ArrowRight size={16} />
+              </button>
+              <a className="button button-outline" href="#portfolio">
+                <Play size={14} fill="currentColor" /> Lihat Karya
               </a>
               <a className="button button-outline" href="#fernova">
-                <span className="mini-f" style={{ color: "#3B82F6" }}>F</span> Ekosistem FERNOVA
+                <span className="mini-f" style={{ color: "#FF8A3D" }}>F</span> Ekosistem FERNOVA
               </a>
             </div>
           </div>
@@ -482,6 +517,170 @@ export default function Home() {
             </div>
           </div>
         </motion.div>
+      </section>
+
+      {/* Flagship Feature: FERNOVA 1-Click Personal Website Generator */}
+      <section className="web-builder-section" id="web-builder">
+        <div className="section-shell web-builder-grid">
+          {/* Left Column: Value Proposition & Information */}
+          <div>
+            <div className="eyebrow" style={{ borderColor: "rgba(59, 130, 246, 0.4)", background: "rgba(59, 130, 246, 0.08)", color: "#93c5fd" }}>
+              <span className="eyebrow-dot" style={{ background: "#3b82f6", boxShadow: "0 0 12px #3b82f6" }} />
+              LAYANAN UTAMA FERNOVA <span className="eyebrow-cross">×</span> 1-CLICK WEB STUDIO
+            </div>
+
+            <h2 style={{ fontSize: "clamp(34px, 4.2vw, 54px)", fontWeight: 800, lineHeight: 1.05, margin: "20px 0 16px", color: "#fff", letterSpacing: "-1.5px" }}>
+              Buat Website Pribadi Anda <br />
+              <span className="gradient-highlight" style={{ background: "linear-gradient(110deg, #3b82f6 0%, #60a5fa 35%, #ff8a3d 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" }}>
+                Hanya Dalam 1 Klik.
+              </span>
+            </h2>
+
+            <p style={{ color: "#94a3b8", fontSize: "14px", lineHeight: 1.8, maxWidth: "520px", margin: "0 0 24px" }}>
+              Layanan unggulan FERNOVA menghadirkan studio web cerdas. Cukup pilih kategori profesi Anda, masukkan nama, dan dapatkan website pribadi profesional berdesain responsif yang dapat Anda kustomisasi langsung serta diunduh secara gratis.
+            </p>
+
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "30px" }}>
+              <span className="builder-feature-pill">
+                <Check size={14} /> 100% Bebas Kustomisasi
+              </span>
+              <span className="builder-feature-pill">
+                <Check size={14} /> Pratinjau Real-Time (HP &amp; Laptop)
+              </span>
+              <span className="builder-feature-pill">
+                <Check size={14} /> Unduh File HTML Mandiri
+              </span>
+              <span className="builder-feature-pill">
+                <Check size={14} /> Siap Deploy / Custom Domain
+              </span>
+            </div>
+
+            <div style={{ display: "flex", alignItems: "center", gap: "14px", flexWrap: "wrap" }}>
+              <button
+                type="button"
+                onClick={() => setIsBuilderOpen(true)}
+                className="button"
+                style={{
+                  background: "linear-gradient(135deg, #FF8A3D 0%, #FF6A1A 100%)",
+                  boxShadow: "0 8px 28px rgba(255, 138, 61, 0.35)",
+                  borderColor: "rgba(255, 138, 61, 0.8)",
+                  color: "#0b1f44",
+                  fontWeight: 800
+                }}
+              >
+                <Sparkles size={16} /> Buka Studio Builder Lengkap <ArrowRight size={16} />
+              </button>
+              <a href="#services" className="button button-outline" style={{ fontSize: "12px" }}>
+                Pelajari 9 Layanan Web
+              </a>
+            </div>
+          </div>
+
+          {/* Right Column: Quick Interactive 1-Click Generator Box */}
+          <div className="quick-generator-card">
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "20px" }}>
+              <div>
+                <span style={{ fontSize: "9.5px", color: "#60A5FA", fontWeight: 700, letterSpacing: "1.5px", textTransform: "uppercase" }}>
+                  INTERACTIVE QUICK WIDGET
+                </span>
+                <h3 style={{ margin: "4px 0 0", fontSize: "18px", color: "#fff", fontWeight: 700, fontFamily: "'Space Grotesk', sans-serif" }}>
+                  Generate Website Instan
+                </h3>
+              </div>
+              <span style={{ padding: "4px 10px", borderRadius: "20px", background: "rgba(59, 130, 246, 0.15)", border: "1px solid rgba(59, 130, 246, 0.3)", color: "#93c5fd", fontSize: "10px", fontWeight: 700 }}>
+                GRATIS // INSTAN
+              </span>
+            </div>
+
+            {/* Step 1: Pick Category */}
+            <div style={{ marginBottom: "16px" }}>
+              <label style={{ display: "block", fontSize: "11px", color: "#94a3b8", marginBottom: "8px", fontWeight: 600 }}>
+                1. Pilih Kategori Profesi Anda:
+              </label>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "8px" }}>
+                {[
+                  { id: "developer", label: "💻 Developer", sub: "Web & Software" },
+                  { id: "designer", label: "🎨 UI/UX Designer", sub: "Creative & Brand" },
+                  { id: "creator", label: "🎥 Content Creator", sub: "Video & Media" },
+                  { id: "business", label: "💼 Bisnis / Owner", sub: "Konsultan & Toko" }
+                ].map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => setQuickBuilderCategory(item.id)}
+                    style={{
+                      padding: "10px 12px",
+                      borderRadius: "10px",
+                      textAlign: "left",
+                      cursor: "pointer",
+                      border: quickBuilderCategory === item.id ? "1px solid #3b82f6" : "1px solid rgba(255, 255, 255, 0.08)",
+                      background: quickBuilderCategory === item.id ? "rgba(59, 130, 246, 0.18)" : "rgba(255, 255, 255, 0.02)",
+                      transition: "all 0.2s ease"
+                    }}
+                  >
+                    <div style={{ fontSize: "12px", fontWeight: 700, color: quickBuilderCategory === item.id ? "#fff" : "#cbd5e1" }}>
+                      {item.label}
+                    </div>
+                    <div style={{ fontSize: "9.5px", color: "#64748b" }}>{item.sub}</div>
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Step 2: Name Input */}
+            <div style={{ marginBottom: "20px" }}>
+              <label style={{ display: "block", fontSize: "11px", color: "#94a3b8", marginBottom: "8px", fontWeight: 600 }}>
+                2. Masukkan Nama Lengkap Anda:
+              </label>
+              <input
+                type="text"
+                value={quickBuilderName}
+                onChange={(e) => setQuickBuilderName(e.target.value)}
+                placeholder="Contoh: Ferdinand Leandro / Nama Anda..."
+                style={{
+                  width: "100%",
+                  padding: "12px 14px",
+                  borderRadius: "10px",
+                  background: "#060b17",
+                  border: "1px solid rgba(59, 130, 246, 0.3)",
+                  color: "#ffffff",
+                  fontSize: "13px",
+                  outline: "none"
+                }}
+              />
+            </div>
+
+            {/* Step 3: Big 1-Click Launch Button */}
+            <button
+              type="button"
+              onClick={() => setIsBuilderOpen(true)}
+              style={{
+                width: "100%",
+                padding: "15px",
+                borderRadius: "12px",
+                background: "linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%)",
+                border: "1px solid rgba(59, 130, 246, 0.8)",
+                color: "#ffffff",
+                fontSize: "13px",
+                fontWeight: 800,
+                cursor: "pointer",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: "9px",
+                boxShadow: "0 10px 30px rgba(59, 130, 246, 0.35)",
+                transition: "transform 0.2s, box-shadow 0.2s"
+              }}
+            >
+              <Sparkles size={17} /> ⚡ Generate Website Saya Sekarang (1-Click)
+            </button>
+
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "14px", fontSize: "10px", color: "#64748b" }}>
+              <span>✓ Langsung Jadi &bull; Bebas Kustomisasi</span>
+              <span>✓ Powered by FERNOVA Web Studio</span>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Portfolio Section */}
