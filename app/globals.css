@@ -162,49 +162,31 @@ main {
 .orange { color:var(--orange); }
 
 /* ===================================================================
-   METROPOLIS FLOATING GLASS ISLAND HEADER & CITY CLOCK TICKER
+   FERNOVA CLEAN TRANSPARENT HEADER
    =================================================================== */
-.site-header-wrapper {
-  position: sticky;
-  top: 14px;
-  z-index: 50;
-  width: 100%;
-  padding: 0 16px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  pointer-events: none;
-  transition: all 0.3s ease;
-}
-
 .site-header {
-  height: 64px;
+  position: relative;
+  z-index: 50;
+  height: 72px;
   width: 100%;
-  max-width: 1220px;
-  padding: 0 24px;
+  max-width: 1240px;
+  padding: 0 28px;
   margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border: 1px solid rgba(59, 130, 246, 0.28);
-  border-radius: 9999px;
-  background: rgba(6, 11, 23, 0.82);
-  backdrop-filter: blur(28px);
-  -webkit-backdrop-filter: blur(28px);
-  box-shadow: 
-    0 20px 50px -10px rgba(0, 0, 0, 0.85),
-    0 0 25px rgba(59, 130, 246, 0.15),
-    inset 0 1px 0 rgba(255, 255, 255, 0.15);
-  pointer-events: auto;
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: none !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  transition: all 0.3s ease;
 }
 
 .site-header:hover {
-  border-color: rgba(59, 130, 246, 0.5);
-  box-shadow: 
-    0 24px 60px -8px rgba(0, 0, 0, 0.95),
-    0 0 35px rgba(59, 130, 246, 0.28),
-    inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 
 /* Metropolitan World Time & Studio Ticker Strip */
@@ -306,9 +288,7 @@ main {
 }
 
 @media (max-width: 900px) {
-  .metropolis-studio-bar { display: none; }
-  .site-header { border-radius: 16px; padding: 0 16px; }
-  .site-header-wrapper { top: 0; padding: 0; }
+  .site-header { padding: 0 16px; height: 64px; }
 }
 
 .brand-lockup-clean {

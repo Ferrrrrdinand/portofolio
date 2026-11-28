@@ -418,75 +418,40 @@ export default function Home() {
         }}
       />
 
-      {/* Floating Metropolis Glass Island Header */}
-      <div className="site-header-wrapper">
-        <header className="site-header">
-          <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
-            <FernovaLogo variant="horizontal" size={38} glow={false} />
-          </a>
+      {/* Clean Transparent Header */}
+      <header className="site-header">
+        <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
+          <FernovaLogo variant="horizontal" size={38} glow={false} />
+        </a>
 
-          <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
-            {menuOpen ? <X size={20} /> : <Menu size={20} />}
-          </button>
+        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
+          {menuOpen ? <X size={20} /> : <Menu size={20} />}
+        </button>
 
-          <nav className={menuOpen ? "nav-links open" : "nav-links"}>
-            {nav.map(([label, href]) => (
-              <a key={label} href={href} onClick={() => setMenuOpen(false)}>
-                {label}
-              </a>
-            ))}
-          </nav>
-
-          <div className="header-actions">
-            <button
-              type="button"
-              onClick={() => setIsBuilderOpen(true)}
-              className="header-btn-studio"
-              title="Launch 1-Click Web Studio"
-            >
-              <Sparkles size={13} className="text-[#3b82f6]" />
-              <span>1-Click Studio</span>
-            </button>
-            <a className="header-btn-primary" href="#contact">
-              <span>Let&apos;s Talk</span>
-              <ArrowRight size={13} />
+        <nav className={menuOpen ? "nav-links open" : "nav-links"}>
+          {nav.map(([label, href]) => (
+            <a key={label} href={href} onClick={() => setMenuOpen(false)}>
+              {label}
             </a>
-          </div>
-        </header>
+          ))}
+        </nav>
 
-        {/* Metropolis World Clocks & Studio Ticker */}
-        <div className="metropolis-studio-bar">
-          <div className="metropolis-hub-item">
-            <span className="hub-pulse" />
-            <span className="hub-label">FERNOVA METROPOLIS LAB</span>
-            <span className="hub-coord">JKT 06°12&apos;S 106°49&apos;E</span>
-          </div>
-
-          <div className="metropolis-clocks">
-            <span className="city-clock active">
-              <b className="city-code">JKT</b> 23:05
-            </span>
-            <span className="clock-sep">•</span>
-            <span className="city-clock">
-              <b className="city-code">TYO</b> 01:05
-            </span>
-            <span className="clock-sep">•</span>
-            <span className="city-clock">
-              <b className="city-code">LON</b> 16:05
-            </span>
-            <span className="clock-sep">•</span>
-            <span className="city-clock">
-              <b className="city-code">NYC</b> 11:05
-            </span>
-          </div>
-
-          <div className="metropolis-sys-badge">
-            <span className="sys-signal">● 144Hz ULTRA-FLUID</span>
-            <span className="text-white/20">|</span>
-            <span className="text-slate-400">ENGINE V2.6</span>
-          </div>
+        <div className="header-actions">
+          <button
+            type="button"
+            onClick={() => setIsBuilderOpen(true)}
+            className="header-btn-studio"
+            title="Launch 1-Click Web Studio"
+          >
+            <Sparkles size={13} className="text-[#3b82f6]" />
+            <span>1-Click Studio</span>
+          </button>
+          <a className="header-btn-primary" href="#contact">
+            <span>Let&apos;s Talk</span>
+            <ArrowRight size={13} />
+          </a>
         </div>
-      </div>
+      </header>
 
       {/* Hero Section - Clean, High-End Editorial 2-Column Showcase */}
       <section className="hero-poster-section section-shell" id="home">
