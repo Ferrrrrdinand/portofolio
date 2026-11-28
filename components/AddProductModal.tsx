@@ -119,7 +119,7 @@ export default function AddProductModal({ isOpen, onClose, onProductAdded }: Add
                 <input
                   type="text"
                   className="form-input"
-                  placeholder="Contoh: Rp 199.000 atau Gratis"
+                  placeholder="Contoh: Rp 199.000 atau Rp 299.000"
                   value={formData.price}
                   onChange={(e) => setFormData({ ...formData, price: e.target.value })}
                   required

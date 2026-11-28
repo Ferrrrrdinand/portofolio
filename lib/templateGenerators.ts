@@ -91,8 +91,8 @@ export function generateTemplateHtml(template: TemplateData): string {
       </nav>
 
       <div class="flex items-center gap-3">
-        <a href="#contact" class="px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 text-white text-xs font-bold tracking-wide shadow-lg shadow-blue-500/25 transition transform hover:-translate-y-0.5">
-          Konsultasi Gratis →
+        <a href="#contact" class="px-5 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-amber-500 hover:from-blue-500 hover:to-amber-400 text-white text-xs font-bold tracking-wide shadow-lg shadow-blue-500/25 transition transform hover:-translate-y-0.5">
+          Beli Lisensi Template →
         </a>
       </div>
     </div>

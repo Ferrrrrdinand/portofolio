@@ -618,7 +618,7 @@ export default function Home() {
             </h2>
 
             <p style={{ color: "#94a3b8", fontSize: "14px", lineHeight: 1.8, maxWidth: "520px", margin: "0 0 24px" }}>
-              Layanan unggulan FERNOVA menghadirkan studio web cerdas. Cukup pilih kategori profesi Anda, masukkan nama, dan dapatkan website pribadi profesional berdesain responsif yang dapat Anda kustomisasi langsung serta diunduh secara gratis.
+              Layanan unggulan FERNOVA menghadirkan studio web cerdas. Cukup pilih kategori profesi Anda, masukkan nama, dan dapatkan website pribadi profesional berdesain responsif yang siap dikustomisasi dan dipesan secara resmi melalui ekosistem FERNOVA.
             </p>
 
             <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", marginBottom: "30px" }}>
@@ -668,8 +668,8 @@ export default function Home() {
                   Generate Website Instan
                 </h3>
               </div>
-              <span style={{ padding: "4px 10px", borderRadius: "20px", background: "rgba(59, 130, 246, 0.15)", border: "1px solid rgba(59, 130, 246, 0.3)", color: "#93c5fd", fontSize: "10px", fontWeight: 700 }}>
-                GRATIS // INSTAN
+              <span style={{ padding: "4px 10px", borderRadius: "20px", background: "rgba(255, 138, 61, 0.15)", border: "1px solid rgba(255, 138, 61, 0.35)", color: "#FFA05C", fontSize: "10px", fontWeight: 700 }}>
+                PREMIUM // 1-KLIK GENERATOR
               </span>
             </div>
 
@@ -790,20 +790,24 @@ export default function Home() {
           </div>
 
           <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap" }}>
-            <button
-              onClick={handleDownloadMasterPack}
-              className="button button-primary-glow"
-              title="Download manifest dan spesifikasi lengkap 10 template pack"
-            >
-              <Download size={15} /> Unduh Master Pack (.json)
-            </button>
             <a
-              href="https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20Template%20Pack%2010-in-1"
+              href={`https://wa.me/6281234567890?text=${encodeURIComponent(
+                "Halo FERNOVA Studio! Saya ingin memesan FERNOVA Master 10-in-1 Website Template Pack seharga Rp 299.000."
+              )}`}
+              target="_blank"
+              rel="noreferrer"
+              className="button button-primary-glow"
+              title="Beli paket lengkap 10 template website berlisensi resmi"
+            >
+              Beli 10-in-1 Master Pack (Rp 299.000) →
+            </a>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20ingin%20konsultasi%20pembelian%20dan%20kustomisasi%20Website%20Template%20Pack"
               target="_blank"
               rel="noreferrer"
               className="button button-outline"
             >
-              Konsultasi Pack via WA <ArrowRight size={15} />
+              Tanya via WhatsApp <ArrowRight size={15} />
             </a>
           </div>
         </div>
@@ -814,13 +818,13 @@ export default function Home() {
             <span className="master-pack-tag">✦ ALL-IN-ONE BUNDLE ACCESS</span>
             <h3 className="master-pack-title">FERNOVA Master Website Template Pack (10-in-1)</h3>
             <p className="master-pack-desc">
-              Dapatkan akses langsung ke seluruh 10 template profesional: SaaS &amp; AI, Creative Agency, Executive Law/Finance, Modern E-Commerce, Creator Portfolio, Gourmet Dining, Luxury Real Estate, Medical Clinic, High-Energy Event, dan Online Academy.
+              Dapatkan akses komersial ke seluruh 10 template profesional: SaaS &amp; AI, Creative Agency, Executive Law/Finance, Modern E-Commerce, Creator Portfolio, Gourmet Dining, Luxury Real Estate, Medical Clinic, High-Energy Event, dan Online Academy.
             </p>
             <div className="master-pack-perks">
               <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 10 Standalone HTML5 Files</span>
               <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 100% Mobile &amp; Desktop Responsive</span>
-              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Commercial &amp; Personal License</span>
-              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Integrasi 1-Klik ke Builder</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Lisensi Komersial &amp; Bisnis Resmi</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Siap Langsung Dideploy / Dikustomisasi</span>
             </div>
           </div>
           <div className="master-pack-right">
@@ -830,17 +834,24 @@ export default function Home() {
                 <span className="stat-label">Template Niche</span>
               </div>
               <div className="master-pack-stat-badge">
-                <span className="stat-num">100%</span>
-                <span className="stat-label">Clean Code</span>
+                <span className="stat-num" style={{ color: "#34d399", fontSize: "21px" }}>Rp 299rb</span>
+                <span className="stat-label">Paket Hemat</span>
               </div>
             </div>
-            <button
-              onClick={handleDownloadMasterPack}
-              className="button button-small"
-              style={{ width: "100%", justifyContent: "center" }}
+            <div style={{ fontSize: "10.5px", color: "#94a3b8", textAlign: "center", marginTop: "-2px" }}>
+              <span style={{ textDecoration: "line-through", color: "#ef4444" }}>Rp 1.550.000</span> (Hemat 80%)
+            </div>
+            <a
+              href={`https://wa.me/6281234567890?text=${encodeURIComponent(
+                "Halo FERNOVA Studio! Saya ingin membeli FERNOVA Master 10-in-1 Website Template Pack seharga Rp 299.000 (Semua 10 Template Lengkap + Lisensi Komersial). Mohon info nomor rekening/metode pembayaran dan pengiriman paket ZIP lengkapnya."
+              )}`}
+              target="_blank"
+              rel="noreferrer"
+              className="button button-primary-glow"
+              style={{ width: "100%", justifyContent: "center", padding: "12px 14px", fontSize: "12px" }}
             >
-              <Download size={14} /> Download Bundle Spec
-            </button>
+              Order Master Pack Sekarang →
+            </a>
           </div>
         </div>
 
@@ -933,21 +944,35 @@ export default function Home() {
                       setQuickBuilderCategory(tpl.builderPreset);
                       setIsBuilderOpen(true);
                     }}
-                    className="button button-small"
-                    style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center", background: "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)" }}
+                    className="button button-small button-outline"
+                    style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
                     title="Buka template ini di FERNOVA Web Studio"
                   >
                     <Sparkles size={13} /> Kustom
                   </button>
 
-                  <button
-                    onClick={() => handleDownloadTemplateHtml(tpl)}
-                    className="button button-small button-outline"
-                    style={{ padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
-                    title="Unduh file HTML template ini langsung"
+                  <a
+                    href={`https://wa.me/6281234567890?text=${encodeURIComponent(
+                      `Halo FERNOVA Studio! Saya ingin membeli Lisensi Resmi Template "${tpl.name}" seharga ${tpl.price}. Mohon petunjuk pembayaran & pengiriman filenya.`
+                    )}`}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="button button-small"
+                    style={{
+                      flex: 1.4,
+                      padding: "8px 10px",
+                      fontSize: "11px",
+                      fontWeight: 700,
+                      justifyContent: "center",
+                      background: "linear-gradient(135deg, #FF8A3D 0%, #EA580C 100%)",
+                      color: "#ffffff",
+                      border: "none",
+                      boxShadow: "0 4px 14px rgba(255, 138, 61, 0.3)"
+                    }}
+                    title="Beli lisensi template resmi ini via WhatsApp"
                   >
-                    <Download size={13} />
-                  </button>
+                    Order ({tpl.price}) →
+                  </a>
                 </div>
               </div>
             </motion.div>

@@ -27,22 +27,26 @@ export default function TemplatePreviewModal({
   const htmlCode = generateTemplateHtml(template);
 
   const handleCopyCode = () => {
-    navigator.clipboard.writeText(htmlCode);
+    // Copy demo snippet with license disclaimer
+    const snippetWithLicense = `<!--
+================================================================================
+FERNOVA COMMERCIAL TEMPLATE — PROPRIETARY & CONFIDENTIAL
+Template: ${template.name} (${template.category})
+Price: ${template.price}
+Lisensi: Berbayar / Commercial License FERNOVA
+Pemesanan & Pembelian: https://wa.me/6281234567890
+Dilarang mendistribusikan ulang tanpa lisensi resmi FERNOVA Studio.
+================================================================================
+-->
+` + htmlCode;
+    navigator.clipboard.writeText(snippetWithLicense);
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
 
-  const handleDownloadHtml = () => {
-    const blob = new Blob([htmlCode], { type: "text/html;charset=utf-8" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `${template.slug}-template.html`;
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-    URL.revokeObjectURL(url);
-  };
+  const buyWhatsAppUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(
+    `Halo FERNOVA Studio! Saya ingin membeli Lisensi Resmi Template "${template.name}" seharga ${template.price}.\n\nMohon informasi nomor rekening/metode pembayaran dan pengiriman paket kode sumber lengkapnya.`
+  )}`;
 
   return (
     <div
@@ -132,31 +136,32 @@ export default function TemplatePreviewModal({
             <button
               onClick={handleCopyCode}
               className="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-white/10 text-xs font-semibold flex items-center gap-1.5 transition"
-              title="Salin kode HTML mandiri"
+              title="Salin kode HTML pratinjau"
             >
               {copied ? <Check size={13} className="text-emerald-400" /> : <Copy size={13} />}
-              <span>{copied ? "Tersalin!" : "Salin HTML"}</span>
+              <span>{copied ? "Tersalin!" : "Salin Kode Demo"}</span>
             </button>
 
-            <button
-              onClick={handleDownloadHtml}
-              className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-blue-600 to-amber-500 hover:opacity-90 text-white text-xs font-bold flex items-center gap-1.5 shadow-md transition"
-              title="Download file .html siap pakai"
+            <a
+              href={buyWhatsAppUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-white text-xs font-bold flex items-center gap-1.5 shadow-lg shadow-orange-500/25 transition transform hover:-translate-y-0.5"
+              title="Beli lisensi resmi template ini via WhatsApp"
             >
-              <Download size={13} />
-              <span className="hidden sm:inline">Download .html</span>
-            </button>
+              <span>Beli Lisensi ({template.price}) →</span>
+            </a>
 
             <button
               onClick={() => {
                 onClose();
                 onOpenBuilderPreset(template.builderPreset);
               }}
-              className="px-3 py-1.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 text-xs font-bold flex items-center gap-1.5 transition"
+              className="px-3 py-1.5 rounded-xl bg-blue-500/20 hover:bg-blue-500/30 text-blue-300 border border-blue-500/40 text-xs font-bold flex items-center gap-1.5 transition"
               title="Buka dan kustomisasi di FERNOVA Web Studio"
             >
               <Sparkles size={13} />
-              <span>Edit di Builder</span>
+              <span>Kustom di Builder</span>
             </button>
 
             <button
@@ -191,7 +196,7 @@ export default function TemplatePreviewModal({
           ) : (
             <div className="w-full h-full flex flex-col bg-slate-950 rounded-xl border border-white/10 overflow-hidden">
               <div className="flex items-center justify-between px-4 py-2.5 bg-slate-900 border-b border-white/10 text-xs text-slate-400 font-mono">
-                <span>{template.slug}.html • 100% Standalone (Tailwind CSS CDN Ready)</span>
+                <span>{template.slug}.html • Lisensi Berbayar FERNOVA ({template.price})</span>
                 <span>{htmlCode.length} karakter</span>
               </div>
               <pre className="flex-1 p-4 overflow-auto text-xs font-mono text-slate-300 selection:bg-blue-600 leading-relaxed bg-[#050811]">
@@ -201,19 +206,24 @@ export default function TemplatePreviewModal({
           )}
         </div>
 
-        {/* Bottom Specs Ticker */}
-        <div className="px-6 py-2.5 bg-[#090e1c] border-t border-white/10 flex flex-wrap items-center justify-between text-xs text-slate-400 gap-2">
+        {/* Bottom Commercial Bar */}
+        <div className="px-6 py-3 bg-[#090e1c] border-t border-white/10 flex flex-wrap items-center justify-between text-xs text-slate-300 gap-3">
           <div className="flex items-center gap-3">
-            <span className="text-white font-medium">⚡ Tech Stack:</span>
-            {template.techStack.map((tech) => (
-              <span key={tech} className="px-2 py-0.5 rounded bg-slate-800/80 text-[11px] text-slate-300 font-mono">
-                {tech}
-              </span>
-            ))}
+            <span className="text-amber-400 font-bold flex items-center gap-1.5">
+              💎 Lisensi Komersial: <b>{template.price}</b>
+            </span>
+            <span className="text-slate-500">•</span>
+            <span className="text-slate-400">Termasuk Source Code Lengkap, Aset Grafis &amp; Hak Penggunaan Komersial</span>
           </div>
-          <div className="flex items-center gap-4 text-[11px]">
-            <span>✅ Commercial & Personal License</span>
-            <span>✅ No-Code & Developer Ready</span>
+          <div className="flex items-center gap-3">
+            <a
+              href={buyWhatsAppUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="px-4 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex items-center gap-1.5 transition"
+            >
+              Order via WhatsApp Sekarang →
+            </a>
           </div>
         </div>
       </div>

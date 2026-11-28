@@ -1107,7 +1107,7 @@ export default function WebsiteBuilderModal({
                 </span>
               </div>
               <p className="text-[10.5px] text-slate-400 hidden sm:block">
-                Platform instan untuk merancang, mengkostumisasi, dan mengunduh website pribadi Anda secara gratis
+                Platform studio resmi untuk merancang, mengkostumisasi, dan mendeploy website pribadi Anda bersama FERNOVA
               </p>
             </div>
           </div>
