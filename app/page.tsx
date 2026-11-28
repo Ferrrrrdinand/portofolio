@@ -494,20 +494,20 @@ export default function Home() {
               <span className="pill-hanzi">费迪南 · 莱安德罗</span>
             </div>
 
-            {/* Action Buttons */}
+            {/* Clean Hero Action Buttons */}
             <div className="hero-actions-group">
               <button
                 type="button"
                 onClick={() => setIsBuilderOpen(true)}
-                className="button button-primary-glow"
+                className="hero-btn-primary"
               >
-                <Sparkles size={16} /> Buat Website 1-Klik <ArrowRight size={16} />
+                <Sparkles size={16} />
+                <span>Buat Website 1-Klik</span>
+                <ArrowRight size={15} />
               </button>
-              <a className="button button-outline" href="#portfolio">
-                <Play size={14} fill="currentColor" /> Eksplor Karya
-              </a>
-              <a className="button button-outline" href="#fernova">
-                <span className="mini-f" style={{ color: "#FF8A3D" }}>F</span> Ekosistem FERNOVA
+              <a className="hero-btn-secondary" href="#portfolio">
+                <Play size={13} fill="currentColor" />
+                <span>Eksplor Karya</span>
               </a>
             </div>
 
