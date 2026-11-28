@@ -221,10 +221,15 @@ export default function Home() {
       {/* Header */}
       <header className="site-header">
         <a href="#home" className="brand-lockup" aria-label="FERNOVA home">
-          <FernovaLogo size={34} />
+          <FernovaLogo size={36} />
           <div className="brand-text-col">
             <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              <span className="brand-name font-bold tracking-wider">FERNOV<span style={{ color: "#FF8A3D" }}>▲</span></span>
+              <span className="brand-name font-bold tracking-wider" style={{ letterSpacing: "1.5px" }}>
+                FERNOV<span style={{ color: "#FF8A3D", position: "relative", display: "inline-block" }}>
+                  <span style={{ fontSize: "16px", lineHeight: 1 }}>∧</span>
+                  <span style={{ position: "absolute", left: "50%", bottom: "0px", transform: "translateX(-50%)", fontSize: "7px", color: "#FF8A3D", lineHeight: 1 }}>✦</span>
+                </span>
+              </span>
               <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700, letterSpacing: "1px" }}>EST. 2025</span>
             </div>
             <span className="brand-chinese-sub" style={{ fontSize: "8px", letterSpacing: "1.8px", color: "#93C5FD" }}>IDEAS • CRAFT • EVOLVE</span>
@@ -349,16 +354,25 @@ export default function Home() {
             {/* Glowing Backlight Ring */}
             <div className="card-crimson-halo" />
 
-            {/* Image Container with Ferdinand's Photo */}
-            <div className="poster-img-wrapper">
+            {/* Image Container with Ferdinand's Dual Photos (Hover Crossfade + Color Blend) */}
+            <div className="poster-img-wrapper group">
               <img
                 src="/images/avatar/ferdinand.jpg"
                 alt="Ferdinand Leandro - Founder of FERNOVA"
-                className="poster-portrait-img"
+                className="poster-portrait-img primary"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
                 }}
               />
+              <img
+                src="/images/avatar/ferdinand_red.jpg"
+                alt="Ferdinand Leandro - Red Studio Atmosphere"
+                className="poster-portrait-img secondary"
+                onError={(e) => {
+                  (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
+                }}
+              />
+              <div className="poster-blend-layer" />
               <div className="poster-vignette" />
             </div>
 
@@ -366,7 +380,7 @@ export default function Home() {
             <div className="poster-hud-top">
               <div className="hud-status">
                 <span className="hud-rec-dot" />
-                <span>REC // ONLINE</span>
+                <span>REC // HOVER POSE</span>
               </div>
               <div className="hud-code">
                 <span>FERNOVA-01 // FL-2025</span>
@@ -469,18 +483,27 @@ export default function Home() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          {/* Holographic Portrait Card */}
-          <div className="dossier-photo-wrap">
+          {/* Holographic Portrait Card with Dual Photo Hover */}
+          <div className="dossier-photo-wrap group">
             <img
               src="/images/avatar/ferdinand.jpg"
               alt="Ferdinand Leandro"
+              className="dossier-img-primary"
               onError={(e) => {
                 (e.target as HTMLImageElement).src = "/images/portfolio/placeholder.svg";
               }}
             />
+            <img
+              src="/images/avatar/ferdinand_red.jpg"
+              alt="Ferdinand Leandro - Red Studio Pose"
+              className="dossier-img-secondary"
+              onError={(e) => {
+                (e.target as HTMLImageElement).src = "/images/avatar/ferdinand.jpg";
+              }}
+            />
             <div className="dossier-scan-beam" />
             <div className="dossier-status">
-              <span className="dot pulse-cyan" /> CREATOR // ONLINE
+              <span className="dot pulse-cyan" /> CREATOR // HOVER SWITCH
             </div>
           </div>
 
@@ -812,12 +835,14 @@ export default function Home() {
                 </span>
               </div>
 
-              <div className="fernova-title">
-                <FernovaLogo size={50} />
-                <h2>
-                  Lebih dari Sekadar Toko,<br />
-                  <span className="gradient-fernova">Ini Adalah Ruang untuk Berkembang.</span>
-                </h2>
+              <div className="fernova-title" style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+                <FernovaLogo size={56} />
+                <div>
+                  <h2 style={{ margin: 0 }}>
+                    Lebih dari Sekadar Toko,<br />
+                    <span className="gradient-fernova">Ini Adalah Ruang untuk Berkembang.</span>
+                  </h2>
+                </div>
               </div>
 
               <div className="fernova-quote-box">
@@ -844,8 +869,24 @@ export default function Home() {
 
             {/* Brand Philosophy Box (Filosofi Logo) */}
             <div className="philosophy-section">
+              {/* Official Brand Logo Display */}
+              <div style={{ marginBottom: "16px", padding: "12px", background: "rgba(10, 16, 30, 0.65)", borderRadius: "12px", border: "1px solid rgba(59, 130, 246, 0.2)", textAlign: "center" }}>
+                <img
+                  src="/images/fernova/fernova_logo_full.png"
+                  alt="FERNOVA Official Brand Identity"
+                  style={{
+                    maxHeight: "120px",
+                    width: "auto",
+                    margin: "0 auto",
+                    objectFit: "contain",
+                    borderRadius: "8px",
+                    filter: "drop-shadow(0 4px 16px rgba(59, 130, 246, 0.35))",
+                  }}
+                />
+              </div>
+
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "12px" }}>
-                <span className="kicker" style={{ color: "#3B82F6", fontSize: "10px" }}>FILOSOFI IDENTITAS LOGO</span>
+                <span className="kicker" style={{ color: "#3B82F6", fontSize: "10px" }}>FILOSOFI IDENTITAS LOGO RESMI</span>
                 <span style={{ fontSize: "10px", color: "#60A5FA", fontFamily: "'Space Grotesk', monospace" }}>BRAND CORE</span>
               </div>
               <div className="philosophy-grid">
@@ -1067,10 +1108,15 @@ export default function Home() {
       {/* Footer */}
       <footer className="footer section-shell">
         <a href="#home" className="brand-lockup">
-          <FernovaLogo size={36} />
+          <FernovaLogo size={38} />
           <div className="brand-text-col">
             <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              <span className="brand-name font-bold">FERNOV<span style={{ color: "#FF8A3D" }}>▲</span></span>
+              <span className="brand-name font-bold tracking-wider">
+                FERNOV<span style={{ color: "#FF8A3D", position: "relative", display: "inline-block" }}>
+                  <span style={{ fontSize: "16px", lineHeight: 1 }}>∧</span>
+                  <span style={{ position: "absolute", left: "50%", bottom: "0px", transform: "translateX(-50%)", fontSize: "7px", color: "#FF8A3D", lineHeight: 1 }}>✦</span>
+                </span>
+              </span>
               <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700 }}>EST. 2025</span>
             </div>
             <span className="brand-chinese-sub" style={{ fontSize: "8px", color: "#93C5FD", letterSpacing: "1.5px" }}>IDEAS • CRAFT • EVOLVE</span>
