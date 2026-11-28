@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import { motion } from "framer-motion";
 import {
   ArrowDownRight, ArrowRight, BriefcaseBusiness, CalendarDays, Code2,
@@ -13,10 +14,15 @@ import AddProjectModal from "@/components/AddProjectModal";
 import AddProductModal from "@/components/AddProductModal";
 import Toast from "@/components/Toast";
 import FernovaLogo from "@/components/FernovaLogo";
-import WebsiteBuilderModal from "@/components/WebsiteBuilderModal";
 import initialProductsData from "@/data/products.json";
 import initialPortfolioData from "@/data/portfolio.json";
 import { Product, PortfolioItem } from "@/lib/types";
+
+// Dynamic import with SSR false to prevent any hydration mismatch or client crash
+const WebsiteBuilderModal = dynamic(() => import("@/components/WebsiteBuilderModal"), {
+  ssr: false,
+  loading: () => null
+});
 
 // Layanan Utama dari Brand Identity Resmi FERNOVA
 const services = [
@@ -193,32 +199,41 @@ export default function Home() {
       )}
 
       {/* FERNOVA 1-Click Website Builder Studio Modal */}
-      <WebsiteBuilderModal
-        isOpen={isBuilderOpen}
-        onClose={() => setIsBuilderOpen(false)}
-        initialData={quickBuilderName.trim() ? { name: quickBuilderName.trim() } : undefined}
-        initialCategory={quickBuilderCategory}
-      />
+      {isBuilderOpen && (
+        <WebsiteBuilderModal
+          key={`${quickBuilderCategory}-${quickBuilderName}`}
+          isOpen={isBuilderOpen}
+          onClose={() => setIsBuilderOpen(false)}
+          initialData={quickBuilderName.trim() ? { name: quickBuilderName.trim() } : undefined}
+          initialCategory={quickBuilderCategory}
+        />
+      )}
 
       {/* Project Detail Modal */}
-      <ProjectModal
-        project={selectedProject}
-        onClose={() => setSelectedProject(null)}
-      />
+      {selectedProject && (
+        <ProjectModal
+          project={selectedProject}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
 
       {/* Add Project to Database Modal */}
-      <AddProjectModal
-        isOpen={isAddProjectOpen}
-        onClose={() => setIsAddProjectOpen(false)}
-        onProjectAdded={handleProjectAdded}
-      />
+      {isAddProjectOpen && (
+        <AddProjectModal
+          isOpen={isAddProjectOpen}
+          onClose={() => setIsAddProjectOpen(false)}
+          onProjectAdded={handleProjectAdded}
+        />
+      )}
 
       {/* Add Product to Database Modal */}
-      <AddProductModal
-        isOpen={isAddProductOpen}
-        onClose={() => setIsAddProductOpen(false)}
-        onProductAdded={handleProductAdded}
-      />
+      {isAddProductOpen && (
+        <AddProductModal
+          isOpen={isAddProductOpen}
+          onClose={() => setIsAddProductOpen(false)}
+          onProductAdded={handleProductAdded}
+        />
+      )}
 
       {/* Header */}
       <header className="site-header">

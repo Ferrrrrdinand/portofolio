@@ -363,10 +363,10 @@ export default function WebsiteBuilderModal({
   initialCategory = "developer"
 }: WebsiteBuilderModalProps) {
   const [data, setData] = useState<WebsiteData>(() => {
-    const basePreset = presets[initialCategory] || presets.developer;
+    const basePreset = (initialCategory && presets[initialCategory]) ? presets[initialCategory] : presets.developer;
     return {
       ...basePreset,
-      ...initialData
+      name: initialData?.name || basePreset.name
     };
   });
 
@@ -384,30 +384,17 @@ export default function WebsiteBuilderModal({
   const [newTestimonial, setNewTestimonial] = useState({ name: "", role: "", quote: "" });
 
   useEffect(() => {
-    if (!isOpen) return;
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") onClose();
     };
     window.addEventListener("keydown", handleKeyDown);
+    const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "unset";
+      document.body.style.overflow = prevOverflow || "unset";
     };
-  }, [isOpen, onClose]);
-
-  // Update if initialData or initialCategory changes (guarded to prevent infinite re-renders)
-  useEffect(() => {
-    if (!isOpen) return;
-    if (initialCategory && presets[initialCategory]) {
-      setData((prev) => ({
-        ...presets[initialCategory],
-        name: initialData?.name || presets[initialCategory].name
-      }));
-    } else if (initialData?.name) {
-      setData((prev) => ({ ...prev, name: initialData.name! }));
-    }
-  }, [isOpen, initialCategory, initialData?.name]);
+  }, [onClose]);
 
   if (!isOpen) return null;
 
