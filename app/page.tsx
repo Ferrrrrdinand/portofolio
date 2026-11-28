@@ -5,21 +5,125 @@ import { motion } from "framer-motion";
 import {
   ArrowDownRight, ArrowRight, BriefcaseBusiness, CalendarDays, Code2,
   Instagram, Layers3, Mail, Menu, Play, ShoppingBag, Video, X,
-  Plus, Trash2, ExternalLink, Check, FolderKanban, ShieldCheck
+  Plus, Trash2, ExternalLink, Check, FolderKanban, ShieldCheck,
+  BookOpen, Palette, Gamepad2, Sparkles, Globe, Repeat
 } from "lucide-react";
 import ProjectModal from "@/components/ProjectModal";
 import AddProjectModal from "@/components/AddProjectModal";
 import AddProductModal from "@/components/AddProductModal";
 import Toast from "@/components/Toast";
+import FernovaLogo from "@/components/FernovaLogo";
 import initialProductsData from "@/data/products.json";
 import initialPortfolioData from "@/data/portfolio.json";
 import { Product, PortfolioItem } from "@/lib/types";
 
+// Layanan Utama dari Brand Identity Resmi FERNOVA
 const services = [
-  { icon: Code2, title: "Web & App Development", desc: "Website, landing page, and digital platform with modern architecture." },
-  { icon: Video, title: "Multimedia Production", desc: "Video editing, 3D CGI visuals, motion typography, and sound design." },
-  { icon: Layers3, title: "Creative Design", desc: "Visual identity, design systems, brand guidelines, and UI/UX presentation." },
-  { icon: CalendarDays, title: "Event Organizer", desc: "Stage production, LED mapping, technical rider, and live event direction." }
+  {
+    icon: Code2,
+    title: "Website Development",
+    desc: "Pembuatan website modern, landing page, sistem web app, dan arsitektur digital berkinerja tinggi.",
+    index: "01",
+    tag: "Tech & Code",
+    accent: "blue"
+  },
+  {
+    icon: BookOpen,
+    title: "Modul Digital",
+    desc: "Penyusunan modul pembelajaran, materi kurikulum digital, dokumentasi teknis, dan e-book siap pakai.",
+    index: "02",
+    tag: "Education",
+    accent: "orange"
+  },
+  {
+    icon: Palette,
+    title: "Desain & Editing",
+    desc: "Visual identity, brand guidelines, desain grafis, editing foto profesional, dan UI/UX presentation.",
+    index: "03",
+    tag: "Creative",
+    accent: "blue"
+  },
+  {
+    icon: Video,
+    title: "Multimedia & Bumper",
+    desc: "Produksi video sinematik, bumper opening/closing, motion graphics, 3D CGI visuals, dan sound design.",
+    index: "04",
+    tag: "Audiovisual",
+    accent: "orange"
+  },
+  {
+    icon: CalendarDays,
+    title: "Event Organizer",
+    desc: "Konsep tata panggung, visual LED mapping, technical rider, rundown teknis, dan live show direction.",
+    index: "05",
+    tag: "Live Event",
+    accent: "blue"
+  },
+  {
+    icon: ShoppingBag,
+    title: "Produk Digital",
+    desc: "Template website siap pakai, UI kit, source code pilihan, preset kreatif, dan aset digital berlisensi.",
+    index: "06",
+    tag: "Marketplace",
+    accent: "orange"
+  },
+  {
+    icon: Gamepad2,
+    title: "Top Up & Game Service",
+    desc: "Layanan kebutuhan game, voucher digital, dan solusi gaming terpercaya dengan proses cepat & aman.",
+    index: "07",
+    tag: "Gaming",
+    accent: "blue"
+  },
+  {
+    icon: ShieldCheck,
+    title: "Jual Beli Akun, dll.",
+    desc: "Transaksi akun digital, marketplace creator, dan aset digital terverifikasi dengan proteksi keamanan penuh.",
+    index: "08",
+    tag: "Secured",
+    accent: "orange"
+  },
+  {
+    icon: Sparkles,
+    title: "Dan Banyak Lainnya",
+    desc: "Konsultasi inovasi digital, solusi custom berbasis kebutuhan spesifik, dan pengembangan ekosistem kreatif.",
+    index: "09",
+    tag: "Ecosystem",
+    accent: "blue"
+  }
+];
+
+// Filosofi Logo dari Brand Identity Resmi FERNOVA
+const logoPhilosophy = [
+  {
+    title: "Huruf F",
+    desc: "Melambangkan identitas, fondasi yang kuat, dan arah yang jelas.",
+    color: "#3B82F6"
+  },
+  {
+    title: "Daun / Sayap",
+    desc: "Pertumbuhan, perkembangan, dan kebebasan untuk berkreasi.",
+    color: "#60A5FA"
+  },
+  {
+    title: "Arah ke Depan",
+    desc: "Semangat, energi, peluang baru, dan keberanian untuk melangkah.",
+    color: "#FF8A3D"
+  },
+  {
+    title: "Bintang Inovasi",
+    desc: "Visi besar, inovasi berkelanjutan, dan dampak positif untuk banyak orang.",
+    color: "#38BDF8"
+  }
+];
+
+// Palet Warna Resmi FERNOVA
+const brandPalette = [
+  { name: "Midnight Blue", hex: "#0B1F44", desc: "Profesional • Kepercayaan • Stabilitas", bg: "#0B1F44" },
+  { name: "Nova Blue", hex: "#3B82F6", desc: "Inovasi • Teknologi • Kreativitas", bg: "#3B82F6" },
+  { name: "Soft Orange", hex: "#FF8A3D", desc: "Energi • Semangat • Peluang Baru", bg: "#FF8A3D" },
+  { name: "Light Gray", hex: "#E5E7EB", desc: "Keseimbangan • Modern • Fleksibilitas", bg: "#E5E7EB" },
+  { name: "Charcoal", hex: "#1F2937", desc: "Kekuatan • Elegan • Serius", bg: "#1F2937" }
 ];
 
 export default function Home() {
@@ -106,13 +210,16 @@ export default function Home() {
       {/* Header */}
       <header className="site-header">
         <a href="#home" className="brand-lockup" aria-label="FERNOVA home">
-          <span className="brand-symbol">F</span>
+          <FernovaLogo size={34} />
           <div className="brand-text-col">
-            <span className="brand-name">FERNOVA<span className="orange">.</span></span>
-            <span className="brand-chinese-sub">费迪南 · 个人作品集</span>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
+              <span className="brand-name font-bold tracking-wider">FERNOV<span style={{ color: "#FF8A3D" }}>▲</span></span>
+              <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700, letterSpacing: "1px" }}>EST. 2025</span>
+            </div>
+            <span className="brand-chinese-sub" style={{ fontSize: "8px", letterSpacing: "1.8px", color: "#93C5FD" }}>IDEAS • CRAFT • EVOLVE</span>
           </div>
           <span className="brand-divider" />
-          <span className="brand-caption">PORTOFOLIO PRIBADI</span>
+          <span className="brand-caption" style={{ color: "#FF8A3D" }}>SATU NAMA, BANYAK KEMUNGKINAN</span>
         </a>
 
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
@@ -146,7 +253,7 @@ export default function Home() {
         <div className="poster-meta-header">
           <div className="poster-meta-tag">
             <span className="meta-pulse" />
-            <span>SYS.LIVE // FERNOVA LABS 2026</span>
+            <span>SYS.LIVE // FERNOVA DIGITAL ECOSYSTEM • EST. 2025</span>
           </div>
           <div className="poster-meta-chinese">
             <span>费迪南 · 个人官方作品集</span>
@@ -161,17 +268,17 @@ export default function Home() {
           {/* Left Wing: Bio, Title & Actions */}
           <div className="poster-wing wing-left">
             <div className="poster-kicker">
-              <span className="kicker-line" />
-              <span>CREATIVE TECHNOLOGIST</span>
+              <span className="kicker-line" style={{ background: "#FF8A3D" }} />
+              <span style={{ color: "#FF8A3D" }}>IDEAS • CRAFT • EVOLVE</span>
             </div>
 
             <h2 className="poster-intro-heading">
-              Merancang Karya <br />
-              <span className="gradient-highlight">Digital Sinematik</span>
+              Your Ideas Today, <br />
+              <span className="gradient-highlight">A Brighter Tomorrow.</span>
             </h2>
 
             <p className="poster-lead">
-              Kreator Multimedia, Pengembang Web, dan Produser Acara yang memadukan teknologi modern dan seni visual ke dalam pengalaman digital berkelas.
+              Kreator Multimedia, Pengembang Web, dan Produser Acara yang memadukan teknologi modern dan seni visual ke dalam ekosistem digital <strong>FERNOVA</strong>.
             </p>
 
             <div className="poster-bilingual-pill">
@@ -186,7 +293,7 @@ export default function Home() {
                 <Play size={15} fill="currentColor" /> Jelajahi Karya <ArrowRight size={16} />
               </a>
               <a className="button button-outline" href="#fernova">
-                <span className="mini-f">F</span> Studio FERNOVA
+                <span className="mini-f" style={{ color: "#3B82F6" }}>F</span> Ekosistem FERNOVA
               </a>
             </div>
           </div>
@@ -227,7 +334,7 @@ export default function Home() {
                 <span>REC // ONLINE</span>
               </div>
               <div className="hud-code">
-                <span>FIG. 01 — ID: FL-2026</span>
+                <span>FERNOVA-01 // FL-2025</span>
               </div>
             </div>
 
@@ -244,7 +351,7 @@ export default function Home() {
             {/* Dramatic Editorial Nameplate Banner */}
             <div className="poster-nameplate">
               <div className="nameplate-eyebrow">
-                <span className="accent-bar" />
+                <span className="accent-bar" style={{ background: "#FF8A3D" }} />
                 <span>FOUNDER &amp; OWNER OF FERNOVA</span>
               </div>
               <h1 className="nameplate-title">
@@ -252,7 +359,7 @@ export default function Home() {
               </h1>
               <div className="nameplate-chinese-row">
                 <span className="chinese-hanzi">费迪南 · 莱安德罗</span>
-                <span className="nameplate-year">EST. 2026 // CREATIVE STUDIO</span>
+                <span className="nameplate-year">EST. 2025 // CREATIVE STUDIO</span>
               </div>
             </div>
           </motion.div>
@@ -272,13 +379,15 @@ export default function Home() {
             </div>
 
             <div className="poster-stat-card highlight">
-              <div className="stat-num">04<span>/4</span></div>
-              <div className="stat-label">Disiplin Kreatif Terpadu</div>
+              <div className="stat-num">09<span>/9</span></div>
+              <div className="stat-label">Layanan Ekosistem Digital</div>
               <div className="stat-tags">
                 <span>Web Dev</span>
-                <span>Video Prod</span>
-                <span>Event Show</span>
-                <span>Visual 3D</span>
+                <span>Modul</span>
+                <span>Desain</span>
+                <span>Video</span>
+                <span>Event EO</span>
+                <span>Gaming</span>
               </div>
             </div>
 
@@ -295,7 +404,7 @@ export default function Home() {
             <span>SCROLL TO EXPLORE ARCHIVE</span>
           </div>
           <div className="poster-sub-note">
-            <span>MULTIMEDIA // CODE // AUDIOVISUAL // FERNOVA STUDIO</span>
+            <span>WEBSITE • DIGITAL PRODUCT • CREATIVE MEDIA • EVENT ORGANIZER • MARKETPLACE</span>
           </div>
         </div>
       </section>
@@ -305,12 +414,12 @@ export default function Home() {
         <div className="marquee-content">
           {[1, 2].map((k) => (
             <div key={k} style={{ display: "flex", gap: "36px" }}>
-              <span className="marquee-item"><span className="spark">✦</span> CREATIVE TECHNOLOGIST</span>
-              <span className="marquee-item"><span className="spark">✦</span> 3D MOTION & WEB DEVELOPMENT</span>
-              <span className="marquee-item"><span className="spark">✦</span> MULTIMEDIA PRODUCTION</span>
+              <span className="marquee-item"><span className="spark">✦</span> FERNOVA DIGITAL ECOSYSTEM</span>
+              <span className="marquee-item"><span className="spark">✦</span> YOUR IDEAS TODAY, A BRIGHTER TOMORROW</span>
+              <span className="marquee-item"><span className="spark">✦</span> IDEAS • CRAFT • EVOLVE</span>
+              <span className="marquee-item"><span className="spark">✦</span> SATU NAMA, BANYAK KEMUNGKINAN</span>
+              <span className="marquee-item"><span className="spark">✦</span> DIGITAL IDEAS, REAL IMPACT</span>
               <span className="marquee-item"><span className="spark">✦</span> 费迪南 · 莱安德罗</span>
-              <span className="marquee-item"><span className="spark">✦</span> EVENT SCENOGRAPHY</span>
-              <span className="marquee-item"><span className="spark">✦</span> FERNOVA DIGITAL LABS</span>
             </div>
           ))}
         </div>
@@ -364,7 +473,7 @@ export default function Home() {
               </div>
               <div className="dossier-stat-item">
                 <span>Peran &amp; Studio</span>
-                <strong>Owner of FERNOVA</strong>
+                <strong>Founder &amp; Creative Director</strong>
               </div>
               <div className="dossier-stat-item">
                 <span>Lokasi Operasional</span>
@@ -489,36 +598,132 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FERNOVA Studio Section */}
+      {/* FERNOVA Digital Ecosystem Section */}
       <section className="fernova-section" id="fernova">
         <div className="section-shell fernova-inner">
-          <div className="fernova-copy">
-            <span className="kicker">02 / THE STUDIO BEHIND THE WORK</span>
-            <div className="fernova-title">
-              <span className="brand-symbol large">F</span>
-              <h2>FERNOVA<span className="orange">.</span></h2>
+          {/* Header Block: About FERNOVA */}
+          <div className="fernova-header-block">
+            <div className="fernova-copy">
+              <div className="fernova-badge-row">
+                <span className="fernova-tag-pill">
+                  <span className="meta-pulse" /> FERNOVA — EST. 2025
+                </span>
+                <span className="fernova-tag-pill orange">
+                  IDEAS • CRAFT • EVOLVE
+                </span>
+              </div>
+
+              <div className="fernova-title">
+                <FernovaLogo size={50} />
+                <h2>
+                  Lebih dari Sekadar Toko,<br />
+                  <span className="gradient-fernova">Ini Adalah Ruang untuk Berkembang.</span>
+                </h2>
+              </div>
+
+              <div className="fernova-quote-box">
+                &ldquo;Your Ideas Today, A Brighter Tomorrow.&rdquo;
+                <span>Satu Nama, Banyak Kemungkinan.</span>
+              </div>
+
+              <p className="fernova-body-copy">
+                <strong>FERNOVA</strong> adalah ekosistem digital yang menghadirkan berbagai layanan dan produk, mulai dari pembuatan website, modul digital, desain, editing, multimedia, event organizer, hingga berbagai kebutuhan digital lainnya.
+              </p>
+              <p className="fernova-body-copy" style={{ marginTop: "-8px" }}>
+                Dengan pengalaman, kreativitas, dan inovasi, FERNOVA hadir untuk menjadi solusi yang relevan, praktis, dan bernilai bagi setiap individu maupun bisnis.
+              </p>
+
+              <div style={{ display: "flex", gap: "12px", flexWrap: "wrap", marginTop: "18px" }}>
+                <a href="#services" className="button">
+                  Jelajahi 9 Layanan Utama <ArrowRight size={16} />
+                </a>
+                <a href="#store" className="button button-outline">
+                  <ShoppingBag size={15} /> Kunjungi Toko Digital
+                </a>
+              </div>
             </div>
-            <p className="fernova-subtitle">Your ideas. Our creative playground.</p>
-            <p className="body-copy">
-              FERNOVA is my digital creative studio — a place where development, multimedia, design, and event production come together to build purposeful experiences.
-            </p>
-            <a href="#services" className="button">
-              Discover the studio <ArrowRight size={16} />
-            </a>
+
+            {/* Brand Philosophy Box (Filosofi Logo) */}
+            <div className="philosophy-section">
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "12px" }}>
+                <span className="kicker" style={{ color: "#3B82F6", fontSize: "10px" }}>FILOSOFI IDENTITAS LOGO</span>
+                <span style={{ fontSize: "10px", color: "#60A5FA", fontFamily: "'Space Grotesk', monospace" }}>BRAND CORE</span>
+              </div>
+              <div className="philosophy-grid">
+                {logoPhilosophy.map((item) => (
+                  <div className="philosophy-card" key={item.title}>
+                    <h5>
+                      <span style={{ color: item.color }}>✦</span> {item.title}
+                    </h5>
+                    <p>{item.desc}</p>
+                  </div>
+                ))}
+              </div>
+
+              {/* Color Palette (Palet Warna) */}
+              <div className="brand-palette-section" style={{ marginTop: "18px" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                  <span className="kicker" style={{ fontSize: "9px", color: "#FF8A3D" }}>PALET WARNA RESMI</span>
+                  <span style={{ fontSize: "9px", color: "#64748B", fontFamily: "monospace" }}>HEX PALETTE</span>
+                </div>
+                <div className="palette-swatches">
+                  {brandPalette.map((col) => (
+                    <div className="palette-chip" key={col.name}>
+                      <span className="chip-color" style={{ backgroundColor: col.bg }} />
+                      <span className="chip-name">{col.name}</span>
+                      <span className="chip-hex">{col.hex}</span>
+                      <span className="chip-desc">{col.desc}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
 
-          <div className="service-list" id="services">
-            {services.map(({ icon: Icon, title, desc }, i) => (
-              <div className="service-row" key={title}>
-                <span className="service-index">0{i + 1}</span>
-                <Icon />
-                <div>
-                  <h3>{title}</h3>
-                  <p>{desc}</p>
-                </div>
-                <ArrowUpRightIcon />
+          {/* 9 Core Services (Layanan Utama) Grid */}
+          <div className="fernova-services-section" id="services">
+            <div className="services-heading-bar">
+              <div>
+                <span className="kicker" style={{ color: "#FF8A3D" }}>LAYANAN UTAMA FERNOVA</span>
+                <h3>Solusi Komprehensif Ekosistem Digital</h3>
               </div>
-            ))}
+              <span style={{ fontSize: "11px", color: "#94A3B8" }}>
+                09 Layanan Terintegrasi Siap Kolaborasi
+              </span>
+            </div>
+
+            <div className="fernova-services-grid">
+              {services.map(({ icon: Icon, title, desc, index, tag, accent }) => (
+                <motion.div
+                  className={`service-card ${accent === "orange" ? "orange-tint" : ""}`}
+                  key={title}
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                >
+                  <div>
+                    <div className="service-card-top">
+                      <div className="service-icon-box">
+                        <Icon size={20} />
+                      </div>
+                      <span className="service-index-tag">{index} // {tag}</span>
+                    </div>
+                    <h4>{title}</h4>
+                    <p>{desc}</p>
+                  </div>
+                  <div style={{ marginTop: "16px", paddingTop: "12px", borderTop: "1px solid rgba(255, 255, 255, 0.06)", display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+                    <span style={{ fontSize: "10px", color: accent === "orange" ? "#FF8A3D" : "#60A5FA", fontWeight: 600 }}>FERNOVA SOLUTION</span>
+                    <ArrowUpRightIcon />
+                  </div>
+                </motion.div>
+              ))}
+            </div>
+          </div>
+
+          {/* Bottom Official Category Ribbon */}
+          <div className="category-ribbon">
+            <span>WEBSITE &bull; DIGITAL PRODUCT &bull; CREATIVE MEDIA &bull; EVENT ORGANIZER &bull; DIGITAL MARKETPLACE &bull; AND MORE</span>
+            <strong>&ldquo;Satu Nama, Banyak Kemungkinan.&rdquo;</strong>
           </div>
         </div>
       </section>
@@ -663,18 +868,26 @@ export default function Home() {
       {/* Footer */}
       <footer className="footer section-shell">
         <a href="#home" className="brand-lockup">
-          <span className="brand-symbol">F</span>
+          <FernovaLogo size={36} />
           <div className="brand-text-col">
-            <span className="brand-name">FERNOVA<span className="orange">.</span></span>
-            <span className="brand-chinese-sub">费迪南 · 莱安德罗</span>
+            <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
+              <span className="brand-name font-bold">FERNOV<span style={{ color: "#FF8A3D" }}>▲</span></span>
+              <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700 }}>EST. 2025</span>
+            </div>
+            <span className="brand-chinese-sub" style={{ fontSize: "8px", color: "#93C5FD", letterSpacing: "1.5px" }}>IDEAS • CRAFT • EVOLVE</span>
           </div>
         </a>
-        <p>Portofolio Pribadi (个人主页) × Studio Kreatif Digital</p>
+        <div style={{ textAlign: "center" }}>
+          <p style={{ margin: 0, fontWeight: 700, color: "#fff", fontSize: "12px" }}>&ldquo;Your Ideas Today, A Brighter Tomorrow.&rdquo;</p>
+          <small style={{ color: "#94A3B8", display: "block", marginTop: "4px", fontSize: "9.5px" }}>
+            Ferdinand Leandro (费迪南 · 莱安德罗) — Founder &amp; Creative Director of FERNOVA
+          </small>
+        </div>
         <div className="social-links">
           <a href="https://instagram.com/" aria-label="Instagram"><Instagram size={17} /></a>
           <a href="mailto:hello@fernova.id" aria-label="Email"><Mail size={17} /></a>
         </div>
-        <small>© {new Date().getFullYear()} Ferdinand Leandro (费迪南 · 莱安德罗). Hak cipta dilindungi undang-undang.</small>
+        <small>© {new Date().getFullYear()} FERNOVA Digital Ecosystem. &ldquo;Satu Nama, Banyak Kemungkinan.&rdquo; All rights reserved.</small>
       </footer>
     </main>
   );
