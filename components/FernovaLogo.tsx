@@ -6,17 +6,17 @@ interface FernovaLogoProps {
   size?: number;
   className?: string;
   showText?: boolean;
-  variant?: "icon" | "full" | "wordmark";
+  variant?: "icon" | "full" | "wordmark" | "horizontal";
   textClassName?: string;
   glow?: boolean;
 }
 
 /**
- * Authentic FERNOVA Brand Logo
+ * Authentic Clean FERNOVA Brand Logo
  * Grounded 100% on the official Brand Identity Guide (FERNOVA_Brand_Identity_HD.pdf).
  * Features:
  * - Dual-tone upper wing: Chrome Silver white curving into Nova Blue (#0B1F44 -> #3B82F6).
- * - Dual-tone lower swoop: White tapering into Soft Orange (#FF8A3D).
+ * - Dual-tone lower swoop: Gold curving into Soft Orange (#FF8A3D).
  * - Central 4-point diamond star in Nova Blue.
  * - Wordmark with chevron '∧' holding the orange star inside.
  * - Tagline: "IDEAS • CRAFT • EVOLVE".
@@ -29,6 +29,25 @@ export default function FernovaLogo({
   textClassName = "",
   glow = true,
 }: FernovaLogoProps) {
+  // If horizontal lockup requested
+  if (variant === "horizontal") {
+    return (
+      <div className={`inline-flex items-center select-none ${className}`}>
+        <img
+          src="/images/fernova/fernova_horizontal_hd.png"
+          alt="FERNOVA — IDEAS • CRAFT • EVOLVE"
+          style={{ height: `${size}px`, width: "auto" }}
+          className={`object-contain ${
+            glow ? "filter drop-shadow-[0_4px_16px_rgba(59,130,246,0.35)]" : ""
+          }`}
+          onError={(e) => {
+            (e.target as HTMLImageElement).src = "/images/fernova/fernova_icon.png";
+          }}
+        />
+      </div>
+    );
+  }
+
   // If full logo requested or showText is true
   if (variant === "full" || showText) {
     return (
@@ -41,7 +60,6 @@ export default function FernovaLogo({
             glow ? "filter drop-shadow-[0_4px_16px_rgba(59,130,246,0.35)]" : ""
           }`}
           onError={(e) => {
-            // Fallback to icon + text if full logo fails
             (e.target as HTMLImageElement).src = "/images/fernova/fernova_icon.png";
           }}
         />
@@ -65,15 +83,15 @@ export default function FernovaLogo({
     );
   }
 
-  // Default: Authentic Emblem Mark (F icon with star)
+  // Default: Authentic Emblem Mark (F icon with star) with natural proportions
   return (
     <div className={`inline-flex items-center justify-center select-none ${className}`}>
       <img
         src="/images/fernova/fernova_icon.png"
         alt="FERNOVA Emblem"
-        style={{ width: `${size}px`, height: `${size}px` }}
-        className={`object-contain rounded-lg flex-shrink-0 ${
-          glow ? "filter drop-shadow-[0_3px_12px_rgba(59,130,246,0.45)]" : ""
+        style={{ height: `${size}px`, width: "auto" }}
+        className={`object-contain flex-shrink-0 ${
+          glow ? "filter drop-shadow-[0_3px_14px_rgba(59,130,246,0.45)]" : ""
         }`}
       />
     </div>
