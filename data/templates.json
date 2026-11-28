@@ -1,0 +1,202 @@
+[
+  {
+    "id": "tpl-saas",
+    "slug": "novasaas-tech-startup",
+    "name": "NovaSaaS — AI & Tech Startup",
+    "category": "Startup & Tech",
+    "tag": "SaaS • AI • Modern Dark",
+    "badge": "Popular",
+    "description": "Template landing page mutakhir untuk produk digital, SaaS, dan aplikasi berbasis AI dengan dark aesthetic, pricing tier interaktif, dan CTA berkonversi tinggi.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Lucide Icons", "Responsive"],
+    "highlights": [
+      "Hero dashboard preview dengan animasi ambient glow",
+      "Interactive 3-tier pricing toggle (Bulanan / Tahunan)",
+      "Bento-grid fitur produk & integrasi API",
+      "Testimoni klien & lead capture form"
+    ],
+    "builderPreset": "developer",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://novasaas.fernova.site"
+  },
+  {
+    "id": "tpl-agency",
+    "slug": "aurastudio-creative-agency",
+    "name": "AuraStudio — Luxe Creative Agency",
+    "category": "Agency & Kreatif",
+    "tag": "Design Agency • 3D • Editorial",
+    "badge": "Awwwards Style",
+    "description": "Situs showcase prestisius untuk studio desain, agensi branding, dan rumah produksi visual dengan tipografi bold, filter portofolio, dan inquiry form.",
+    "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Grid Showcase", "Responsive"],
+    "highlights": [
+      "Header editorial dengan marquee text animasi",
+      "Masonry grid portofolio dengan hover detail",
+      "Daftar layanan komprehensif & workflow 4-step",
+      "Tombol booking konsultasi & project inquiry"
+    ],
+    "builderPreset": "designer",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://aurastudio.fernova.site"
+  },
+  {
+    "id": "tpl-corporate",
+    "slug": "lexisconsult-executive-advisory",
+    "name": "LexisConsult — Corporate & Advisory",
+    "category": "Bisnis & Konsultan",
+    "tag": "Corporate • Law • Finance",
+    "badge": "Executive",
+    "description": "Website korporat berkelas tinggi untuk firma hukum, konsultan bisnis, akuntan publik, dan penasihat keuangan dengan nuansa Midnight Blue dan kredibilitas tinggi.",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Clean Corporate", "Responsive"],
+    "highlights": [
+      "Struktur profil perusahaan & track record statistik",
+      "Area keahlian hukum / finansial terperinci",
+      "Direktori partner & konsultan senior",
+      "Formulir penjadwalan appointment & lokasi kantor"
+    ],
+    "builderPreset": "business",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://lexisconsult.fernova.site"
+  },
+  {
+    "id": "tpl-ecommerce",
+    "slug": "kinetik-digital-storefront",
+    "name": "KinetiK — Modern E-Commerce Store",
+    "category": "E-Commerce",
+    "tag": "Store • Streetwear • Digital Goods",
+    "badge": "High Conversion",
+    "description": "Template toko online modern dan minimalis untuk brand fashion, streetwear, aksesoris, atau produk digital siap pakai dengan cart drawer preview dan katalog responsif.",
+    "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Shopping Cart UI", "Responsive"],
+    "highlights": [
+      "Katalog produk dengan filter kategori & badge diskon",
+      "Drawer keranjang belanja interaktif & checkout WhatsApp",
+      "Banner promosi seasonal & countdown flash sale",
+      "Customer reviews & garansi keamanan pembayaran"
+    ],
+    "builderPreset": "business",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://kinetikstore.fernova.site"
+  },
+  {
+    "id": "tpl-creator",
+    "slug": "apexcreator-personal-portfolio",
+    "name": "ApexDirector — Signature Portfolio",
+    "category": "Personal & Creator",
+    "tag": "Creator • Director • Multimedia",
+    "badge": "Signature",
+    "description": "Portofolio pribadi bertaraf internasional untuk creative director, videografer, fotografer, dan pembuat konten dengan layout editorial serta audio-visual focus.",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Media Player UI", "Responsive"],
+    "highlights": [
+      "Dual-lighting hero card dengan hover pose switch",
+      "Showcase video reel YouTube / Vimeo embed support",
+      "Timeline riwayat karir & penghargaan bergengsi",
+      "Direct WhatsApp & media kit download button"
+    ],
+    "builderPreset": "creator",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://apexcreator.fernova.site"
+  },
+  {
+    "id": "tpl-culinary",
+    "slug": "solstice-dining-restaurant-cafe",
+    "name": "Solstice Dining — Gourmet Restaurant & Bar",
+    "category": "Hospitality & F&B",
+    "tag": "Restoran • Kafe • Fine Dining",
+    "badge": "Elegance",
+    "description": "Website mewah untuk restoran fine dining, kafe artisan, bistro, dan lounge dengan menu digital interaktif, galeri foto estetis, serta sistem reservasi meja.",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Reservation UI", "Responsive"],
+    "highlights": [
+      "Digital Menu dengan kategori (Appetizer, Main, Dessert, Drink)",
+      "Formulir reservasi meja langsung terhubung ke WhatsApp / Reservasi",
+      "Galeri suasana restoran & profil Head Chef",
+      "Peta lokasi interaktif, jam buka, dan dress code guide"
+    ],
+    "builderPreset": "business",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://solsticedining.fernova.site"
+  },
+  {
+    "id": "tpl-realestate",
+    "slug": "vanguard-estates-luxury-villa",
+    "name": "Vanguard Estates — Luxury Architecture & Villa",
+    "category": "Properti & Arsitektur",
+    "tag": "Real Estate • Villa • Architecture",
+    "badge": "Luxury",
+    "description": "Situs showcase properti mewah, pengembang residensial premium, dan arsitek lanskap dengan spesifikasi unit detail, floor plan, dan kalkulator cicilan.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Property Specs", "Responsive"],
+    "highlights": [
+      "Showcase listing villa & unit hunian dengan tag status",
+      "Spesifikasi rinci (Kamar tidur, luas tanah, pool, fasilitas)",
+      "Virtual tour preview & downloadable e-brochure",
+      "Kontak sales VIP & jadwal private showing"
+    ],
+    "builderPreset": "architect",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://vanguardestates.fernova.site"
+  },
+  {
+    "id": "tpl-health",
+    "slug": "vitalis-clinic-wellness-spa",
+    "name": "Vitalis Clinic — Medical & Wellness Portal",
+    "category": "Kesehatan & Wellness",
+    "tag": "Klinik • Dokter • Aesthetic & Spa",
+    "badge": "Healthcare",
+    "description": "Portal kesehatan terpercaya untuk klinik medis, dokter spesialis, klinik kecantikan/aesthetic, dan pusat fisioterapi dengan booking appointment instan.",
+    "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Appointment Scheduler", "Responsive"],
+    "highlights": [
+      "Daftar layanan medis, treatment kecantikan & paket kesehatan",
+      "Jadwal dokter jaga & profil kualifikasi spesialis",
+      "Formulir booking jadwal konsultasi online",
+      "Panduan protokol kesehatan & FAQ pasien baru"
+    ],
+    "builderPreset": "consultant",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://vitalisclinic.fernova.site"
+  },
+  {
+    "id": "tpl-event",
+    "slug": "horizonfest-conference-festival",
+    "name": "HorizonFest — Tech Conference & Festival",
+    "category": "Event & Launch",
+    "tag": "Konferensi • Seminar • Konser",
+    "badge": "High Energy",
+    "description": "Template dinamis untuk festival musik, pameran expo, turnamen esports, dan seminar teknologi dengan countdown timer langsung dan integrasi tiket masuk.",
+    "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Agenda Timeline", "Responsive"],
+    "highlights": [
+      "Live Countdown Timer menuju hari acara",
+      "Daftar Keynote Speakers / Lineup Artis dengan foto & bio",
+      "Rundown jadwal acara interaktif (Day 1 / Day 2)",
+      "Tabel kategori tiket (Early Bird, VIP, Regular) & link checkout"
+    ],
+    "builderPreset": "creator",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://horizonfest.fernova.site"
+  },
+  {
+    "id": "tpl-academy",
+    "slug": "eduspark-digital-learning-academy",
+    "name": "EduSpark — Online Course & Bootcamp",
+    "category": "Edukasi & Akademi",
+    "tag": "E-Learning • Bootcamp • Kursus",
+    "badge": "LMS Ready",
+    "description": "Website profesional untuk lembaga kursus, platform e-learning, mentor privat, dan bootcamp dengan silabus kurikulum modular dan rating kelulusan.",
+    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80",
+    "techStack": ["HTML5", "Tailwind CSS", "Course Curriculum", "Responsive"],
+    "highlights": [
+      "Silabus kurikulum interaktif dengan modul mingguan",
+      "Profil instruktur utama & testimoni alumni sukses",
+      "Statistik lulusan (Tingkat penempatan kerja, gaji rata-rata)",
+      "Form pendaftaran batch baru & diskon beasiswa"
+    ],
+    "builderPreset": "developer",
+    "price": "Gratis / Pro Pack",
+    "demoUrl": "https://eduspark.fernova.site"
+  }
+]

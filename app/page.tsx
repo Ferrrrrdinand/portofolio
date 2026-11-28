@@ -7,7 +7,8 @@ import {
   ArrowDownRight, ArrowRight, BriefcaseBusiness, CalendarDays, Code2,
   Instagram, Layers3, Mail, Menu, Play, ShoppingBag, Video, X,
   Plus, Trash2, ExternalLink, Check, FolderKanban, ShieldCheck,
-  BookOpen, Palette, Gamepad2, Sparkles, Globe, Repeat
+  BookOpen, Palette, Gamepad2, Sparkles, Globe, Repeat,
+  Download, Eye, Package, FileCode, CheckCircle2
 } from "lucide-react";
 import ProjectModal from "@/components/ProjectModal";
 import AddProjectModal from "@/components/AddProjectModal";
@@ -16,10 +17,17 @@ import Toast from "@/components/Toast";
 import FernovaLogo from "@/components/FernovaLogo";
 import initialProductsData from "@/data/products.json";
 import initialPortfolioData from "@/data/portfolio.json";
+import initialTemplatesData from "@/data/templates.json";
 import { Product, PortfolioItem } from "@/lib/types";
+import { TemplateData, generateTemplateHtml } from "@/lib/templateGenerators";
 
 // Dynamic import with SSR false to prevent any hydration mismatch or client crash
 const WebsiteBuilderModal = dynamic(() => import("@/components/WebsiteBuilderModal"), {
+  ssr: false,
+  loading: () => null
+});
+
+const TemplatePreviewModal = dynamic(() => import("@/components/TemplatePreviewModal"), {
   ssr: false,
   loading: () => null
 });
@@ -139,8 +147,10 @@ export default function Home() {
   const [products, setProducts] = useState<Product[]>(initialProductsData as Product[]);
   const [activeFilter, setActiveFilter] = useState<string>("all");
   
-  // Modals
+  // Modals & Active Selections
   const [selectedProject, setSelectedProject] = useState<PortfolioItem | null>(null);
+  const [selectedTemplate, setSelectedTemplate] = useState<TemplateData | null>(null);
+  const [activeTemplateCategory, setActiveTemplateCategory] = useState<string>("all");
   const [isAddProjectOpen, setIsAddProjectOpen] = useState(false);
   const [isAddProductOpen, setIsAddProductOpen] = useState(false);
   const [isBuilderOpen, setIsBuilderOpen] = useState(false);
@@ -154,11 +164,72 @@ export default function Home() {
   const nav = [
     ["Home", "#home"],
     ["⚡ Buat Website", "#web-builder"],
+    ["📦 10 Template Pack", "#templates"],
     ["Portfolio", "#portfolio"],
     ["FERNOVA", "#fernova"],
     ["Store", "#store"],
     ["Contact", "#contact"]
   ];
+
+  const templateCategories = [
+    { key: "all", label: "Semua Template (10)" },
+    { key: "Startup & Tech", label: "Startup & SaaS" },
+    { key: "Agency & Kreatif", label: "Agency & Kreatif" },
+    { key: "Bisnis & Konsultan", label: "Corporate & Law" },
+    { key: "E-Commerce", label: "E-Commerce Store" },
+    { key: "Personal & Creator", label: "Personal Brand" },
+    { key: "Hospitality & F&B", label: "F&B & Resto" },
+    { key: "Properti & Arsitektur", label: "Properti & Arsitektur" },
+    { key: "Kesehatan & Wellness", label: "Klinik & Medis" },
+    { key: "Event & Launch", label: "Event & Festival" },
+    { key: "Edukasi & LMS", label: "Edukasi & Kursus" }
+  ];
+
+  const filteredTemplates = initialTemplatesData.filter((t) => {
+    if (activeTemplateCategory === "all") return true;
+    return t.category === activeTemplateCategory;
+  });
+
+  const handleDownloadTemplateHtml = (template: TemplateData) => {
+    const html = generateTemplateHtml(template);
+    const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `${template.slug}-template.html`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    setToastMessage(`Template "${template.name}" berhasil diunduh (.html)!`);
+  };
+
+  const handleDownloadMasterPack = () => {
+    const packManifest = {
+      bundle: "FERNOVA Ultimate 10-in-1 Website Template Pack",
+      version: "2026.1",
+      creator: "Ferdinand Leandro // FERNOVA Studio",
+      license: "Commercial & Personal Unlimited License",
+      includedTemplates: initialTemplatesData.map((t) => ({
+        id: t.id,
+        name: t.name,
+        category: t.category,
+        techStack: t.techStack,
+        highlights: t.highlights,
+        demoUrl: t.demoUrl
+      }))
+    };
+    const blob = new Blob([JSON.stringify(packManifest, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "FERNOVA-Master-10-Template-Pack.json";
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    setToastMessage("Manifest Master 10 Template Pack berhasil diunduh!");
+  };
 
   const filteredProjects = portfolioItems.filter((project) => {
     if (activeFilter === "all") return true;
@@ -206,6 +277,18 @@ export default function Home() {
           onClose={() => setIsBuilderOpen(false)}
           initialData={quickBuilderName.trim() ? { name: quickBuilderName.trim() } : undefined}
           initialCategory={quickBuilderCategory}
+        />
+      )}
+
+      {/* FERNOVA Template Preview & Code Modal */}
+      {selectedTemplate && (
+        <TemplatePreviewModal
+          template={selectedTemplate}
+          onClose={() => setSelectedTemplate(null)}
+          onOpenBuilderPreset={(presetKey) => {
+            setQuickBuilderCategory(presetKey);
+            setIsBuilderOpen(true);
+          }}
         />
       )}
 
@@ -680,6 +763,195 @@ export default function Home() {
               <span>✓ Powered by FERNOVA Web Studio</span>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* ===================================================================
+          10-IN-1 PRO WEBSITE TEMPLATE PACK SHOWCASE
+          =================================================================== */}
+      <section className="section-shell template-pack-section" id="templates" style={{ paddingTop: "70px", paddingBottom: "50px" }}>
+        {/* Ambient Aura */}
+        <div className="template-ambient-aura" aria-hidden="true" />
+
+        {/* Section Heading */}
+        <div className="section-heading" style={{ marginBottom: "28px" }}>
+          <div>
+            <div className="category-badge-pill" style={{ display: "inline-flex", alignItems: "center", gap: "6px", marginBottom: "12px", background: "rgba(255, 138, 61, 0.12)", border: "1px solid rgba(255, 138, 61, 0.35)", padding: "5px 12px", borderRadius: "20px", fontSize: "11px", fontWeight: 700, color: "#FFA05C" }}>
+              <Package size={13} />
+              <span>FERNOVA TEMPLATE PACK // 10-IN-1 MASTER BUNDLE</span>
+            </div>
+            <h2 style={{ fontSize: "38px", fontWeight: 800, letterSpacing: "-1px", lineHeight: 1.15, margin: "0 0 10px" }}>
+              10 Template Website Bebas <br />
+              <span className="gradient-text">Profesional Siap Pakai.</span>
+            </h2>
+            <p style={{ color: "#94a3b8", fontSize: "14px", maxWidth: "680px", lineHeight: "1.7", margin: 0 }}>
+              Selain membuat website dari nol, FERNOVA menyediakan <strong>Koleksi Template Siap Pakai</strong> untuk berbagai industri. 100% responsif, kode mandiri HTML5 + Tailwind CSS, siap diunduh, atau langsung dikustomisasi dalam 1 klik.
+            </p>
+          </div>
+
+          <div style={{ display: "flex", gap: "10px", alignItems: "center", flexWrap: "wrap" }}>
+            <button
+              onClick={handleDownloadMasterPack}
+              className="button button-primary-glow"
+              title="Download manifest dan spesifikasi lengkap 10 template pack"
+            >
+              <Download size={15} /> Unduh Master Pack (.json)
+            </button>
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20Template%20Pack%2010-in-1"
+              target="_blank"
+              rel="noreferrer"
+              className="button button-outline"
+            >
+              Konsultasi Pack via WA <ArrowRight size={15} />
+            </a>
+          </div>
+        </div>
+
+        {/* Master Pack Highlight Banner */}
+        <div className="master-pack-banner">
+          <div className="master-pack-left">
+            <span className="master-pack-tag">✦ ALL-IN-ONE BUNDLE ACCESS</span>
+            <h3 className="master-pack-title">FERNOVA Master Website Template Pack (10-in-1)</h3>
+            <p className="master-pack-desc">
+              Dapatkan akses langsung ke seluruh 10 template profesional: SaaS &amp; AI, Creative Agency, Executive Law/Finance, Modern E-Commerce, Creator Portfolio, Gourmet Dining, Luxury Real Estate, Medical Clinic, High-Energy Event, dan Online Academy.
+            </p>
+            <div className="master-pack-perks">
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 10 Standalone HTML5 Files</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> 100% Mobile &amp; Desktop Responsive</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Commercial &amp; Personal License</span>
+              <span><CheckCircle2 size={13} style={{ color: "#34d399" }} /> Integrasi 1-Klik ke Builder</span>
+            </div>
+          </div>
+          <div className="master-pack-right">
+            <div className="master-pack-stats-row">
+              <div className="master-pack-stat-badge">
+                <span className="stat-num">10</span>
+                <span className="stat-label">Template Niche</span>
+              </div>
+              <div className="master-pack-stat-badge">
+                <span className="stat-num">100%</span>
+                <span className="stat-label">Clean Code</span>
+              </div>
+            </div>
+            <button
+              onClick={handleDownloadMasterPack}
+              className="button button-small"
+              style={{ width: "100%", justifyContent: "center" }}
+            >
+              <Download size={14} /> Download Bundle Spec
+            </button>
+          </div>
+        </div>
+
+        {/* Category Filters for 10 Templates */}
+        <div className="filter-bar" style={{ marginTop: "30px", marginBottom: "24px" }}>
+          {templateCategories.map((cat) => (
+            <button
+              key={cat.key}
+              className={`filter-btn ${activeTemplateCategory === cat.key ? "active" : ""}`}
+              onClick={() => setActiveTemplateCategory(cat.key)}
+            >
+              {cat.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Grid of 10 Professional Templates */}
+        <div className="template-grid">
+          {filteredTemplates.map((tpl) => (
+            <motion.div
+              key={tpl.id}
+              className="template-card"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4 }}
+            >
+              {/* Template Image with Hover Overlay */}
+              <div className="template-card-img-wrap">
+                <img
+                  src={tpl.image}
+                  alt={tpl.name}
+                  className="template-card-img"
+                  loading="lazy"
+                />
+                <div className="template-card-overlay">
+                  <button
+                    onClick={() => setSelectedTemplate(tpl)}
+                    className="template-preview-btn"
+                  >
+                    <Eye size={15} /> Live Interactive Preview
+                  </button>
+                </div>
+                <span className="template-badge-pill">{tpl.badge}</span>
+                <span className="template-cat-pill">{tpl.category}</span>
+              </div>
+
+              {/* Template Info */}
+              <div className="template-card-body">
+                <div className="template-meta-row">
+                  <span className="template-tag-name">{tpl.tag}</span>
+                  <span className="template-price-tag">{tpl.price}</span>
+                </div>
+
+                <h3 className="template-title">{tpl.name}</h3>
+                <p className="template-desc">{tpl.description}</p>
+
+                {/* Highlights */}
+                <div className="template-highlights">
+                  {tpl.highlights.slice(0, 3).map((h, i) => (
+                    <div key={i} className="template-highlight-item">
+                      <span className="highlight-bullet">✦</span>
+                      <span>{h}</span>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Tech Badges */}
+                <div className="template-tech-row">
+                  {tpl.techStack.map((tech) => (
+                    <span key={tech} className="template-tech-badge">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+
+                {/* Actions Row */}
+                <div className="template-actions-row">
+                  <button
+                    onClick={() => setSelectedTemplate(tpl)}
+                    className="button button-small button-outline"
+                    style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
+                    title="Pratinjau langsung di berbagai ukuran layar"
+                  >
+                    <Eye size={13} /> Preview
+                  </button>
+
+                  <button
+                    onClick={() => {
+                      setQuickBuilderCategory(tpl.builderPreset);
+                      setIsBuilderOpen(true);
+                    }}
+                    className="button button-small"
+                    style={{ flex: 1, padding: "8px 10px", fontSize: "11px", justifyContent: "center", background: "linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%)" }}
+                    title="Buka template ini di FERNOVA Web Studio"
+                  >
+                    <Sparkles size={13} /> Kustom
+                  </button>
+
+                  <button
+                    onClick={() => handleDownloadTemplateHtml(tpl)}
+                    className="button button-small button-outline"
+                    style={{ padding: "8px 10px", fontSize: "11px", justifyContent: "center" }}
+                    title="Unduh file HTML template ini langsung"
+                  >
+                    <Download size={13} />
+                  </button>
+                </div>
+              </div>
+            </motion.div>
+          ))}
         </div>
       </section>
 

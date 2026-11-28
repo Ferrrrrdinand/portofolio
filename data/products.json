@@ -1,5 +1,22 @@
 [
   {
+    "id": "prod-template-pack-10",
+    "name": "FERNOVA Pro Website Template Pack (10-in-1 Bundle)",
+    "type": "Full Website Template Pack",
+    "price": "Rp 299.000",
+    "description": "Bundle lengkap 10 template website profesional siap pakai (SaaS, Agency, Corporate, E-Commerce, Creator, Kuliner, Properti, Kesehatan, Event, LMS) dengan kode bersih HTML5 + Tailwind CSS, 100% responsif, dan siap dikustomisasi.",
+    "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80",
+    "status": "available",
+    "features": [
+      "10 Master Template Website Profesional Berbagai Niche",
+      "Full Standalone HTML5 + Tailwind CSS + Responsive JS",
+      "Termasuk Lisensi Komersial & Personal Tanpa Batas",
+      "Integrasi 1-Klik ke FERNOVA Web Studio Builder"
+    ],
+    "link": "https://wa.me/6281234567890?text=Halo%20FERNOVA,%20saya%20tertarik%20dengan%20FERNOVA%2010-in-1%20Website%20Template%20Pack",
+    "createdAt": "2026-11-28"
+  },
+  {
     "id": "prod-01",
     "name": "Fernova Dark Portfolio Template",
     "type": "Next.js & Three.js Theme",
