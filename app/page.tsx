@@ -252,10 +252,10 @@ export default function Home() {
 
   const nav = [
     ["Home", "#home"],
-    ["⚡ Buat Website", "#web-builder"],
-    ["📦 10 Template Pack", "#templates"],
+    ["Web Studio", "#web-builder"],
+    ["Templates", "#templates"],
     ["Portfolio", "#portfolio"],
-    ["FERNOVA", "#fernova"],
+    ["Ekosistem", "#fernova"],
     ["Store", "#store"],
     ["Contact", "#contact"]
   ];
@@ -420,24 +420,12 @@ export default function Home() {
 
       {/* Header */}
       <header className="site-header">
-        <a href="#home" className="brand-lockup" aria-label="FERNOVA home">
-          <FernovaLogo size={36} />
-          <div className="brand-text-col">
-            <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              <span className="brand-name font-bold tracking-wider" style={{ letterSpacing: "1.5px" }}>
-                FERNOV<span style={{ color: "#FF8A3D", position: "relative", display: "inline-block" }}>
-                  <span style={{ fontSize: "16px", lineHeight: 1 }}>∧</span>
-                  <span style={{ position: "absolute", left: "50%", bottom: "0px", transform: "translateX(-50%)", fontSize: "7px", color: "#FF8A3D", lineHeight: 1 }}>✦</span>
-                </span>
-              </span>
-              <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700, letterSpacing: "1px" }}>EST. 2025</span>
-            </div>
-            <span className="brand-chinese-sub" style={{ fontSize: "8px", letterSpacing: "1.8px", color: "#93C5FD" }}>IDEAS • CRAFT • EVOLVE</span>
-          </div>
+        <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
+          <FernovaLogo variant="horizontal" size={38} glow={false} />
         </a>
 
         <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle menu">
-          {menuOpen ? <X /> : <Menu />}
+          {menuOpen ? <X size={20} /> : <Menu size={20} />}
         </button>
 
         <nav className={menuOpen ? "nav-links open" : "nav-links"}>
@@ -448,17 +436,19 @@ export default function Home() {
           ))}
         </nav>
 
-        <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+        <div className="header-actions">
           <button
             type="button"
             onClick={() => setIsBuilderOpen(true)}
-            className="button button-small header-builder-btn"
-            title="Buat website pribadi instan dalam 1 klik"
+            className="header-btn-studio"
+            title="Buka Studio Web 1-Klik"
           >
-            <Sparkles size={13} /> Buat Website 1-Klik
+            <Sparkles size={13} className="text-[#3b82f6]" />
+            <span>Studio 1-Klik</span>
           </button>
-          <a className="button button-small header-cta" href="#contact">
-            Let&apos;s Talk <ArrowRight size={15} />
+          <a className="header-btn-primary" href="#contact">
+            <span>Konsultasi</span>
+            <ArrowRight size={13} />
           </a>
         </div>
       </header>
@@ -1580,20 +1570,8 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="footer section-shell">
-        <a href="#home" className="brand-lockup">
-          <FernovaLogo size={38} />
-          <div className="brand-text-col">
-            <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
-              <span className="brand-name font-bold tracking-wider">
-                FERNOV<span style={{ color: "#FF8A3D", position: "relative", display: "inline-block" }}>
-                  <span style={{ fontSize: "16px", lineHeight: 1 }}>∧</span>
-                  <span style={{ position: "absolute", left: "50%", bottom: "0px", transform: "translateX(-50%)", fontSize: "7px", color: "#FF8A3D", lineHeight: 1 }}>✦</span>
-                </span>
-              </span>
-              <span style={{ fontSize: "8.5px", color: "#60A5FA", background: "rgba(59, 130, 246, 0.15)", padding: "1px 5px", borderRadius: "4px", fontWeight: 700 }}>EST. 2025</span>
-            </div>
-            <span className="brand-chinese-sub" style={{ fontSize: "8px", color: "#93C5FD", letterSpacing: "1.5px" }}>IDEAS • CRAFT • EVOLVE</span>
-          </div>
+        <a href="#home" className="brand-lockup-clean" aria-label="FERNOVA home">
+          <FernovaLogo variant="horizontal" size={36} glow={false} />
         </a>
         <div style={{ textAlign: "center" }}>
           <p style={{ margin: 0, fontWeight: 700, color: "#fff", fontSize: "12px" }}>&ldquo;Your Ideas Today, A Brighter Tomorrow.&rdquo;</p>
